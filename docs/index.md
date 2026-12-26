@@ -1,7 +1,14 @@
 # Thai and Lanna Temple Figures
 
 <!-- Photo link example format:
-<a href="/images/photo_orig.jpg" target="_blank">
-<img alt="Photo description" src="/images/photo_960px.jpg">
-</a>
+<div class="figure">
+ <div class="figure-body"
+ <a href="/images/photo.jpg" target="_blank">
+  <img alt="Short photo description" src="/images/photo.jpg">
+  </a>
+ </div>
+ <div class="figure-caption">
+   Figure NN.
+ </div>
+</div>
 -->
