@@ -25,55 +25,92 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
 
 #### 1. Flame finial · พระเกตุมาลาประกอบพระรัศมีเปลว
 
-Two elements are distinguished here: the *ketumala* (เกตุมาลา), the raised protuberance on the top of the Buddha’s head, and the *phra ratsami* flame (พระรัศมีเปลว) rising above it. The flame is associated with enlightenment and spiritual radiance, and is particularly characteristic of Sukhothai Buddha images.
-
+<div class="note" markdown="1">
+Two elements are distinguished here: the *ketumala* (เกตุมาลา), the raised protuberance on the top of the Buddha’s head, and the *phra ratsami* flame (พระรัศมีเปลว) rising above it. The flame is associated with enlightenment and spiritual radiance, and is particularly characteristic of Sukhothai Buddha images.<br>
 *Sources:* [Hiram W. Woodward, “The Buddha’s Radiance”, Journal of the Siam Society 61.1 (1973)](https://thesiamsociety.org/wp-content/uploads/1973/03/JSS_061_1g_Woodward_BuddhasRadiance.pdf#page=2); [Fine Arts Department, Buddha image terminology](https://finearts.go.th/storage/contents/2023/02/file/oXTU8RKfFytZh8iR4kl5hpbd3xOeCrJiJDsdhELK.pdf#page=57).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### 2. Aureole and ornamental arch · ประภาวลี / ซุ้มเรือนแก้ว
 
-The elaborate frame behind the Buddha emphasises him as the central sacred figure. *Praphawali* (ประภาวลี, from *prabhāvali*) is a radiating frame around the whole body, often built as an ornate arch or *ruean kaeo* (เรือนแก้ว). It differs from *praphamonthon* (ประภามณฑล), which refers more specifically to a halo around the head.
-
+<div class="note" markdown="1">
+The elaborate frame behind the Buddha emphasises him as the central sacred figure. *Praphawali* (ประภาวลี, from *prabhāvali*) is a radiating frame around the whole body, often built as an ornate arch or *ruean kaeo* (เรือนแก้ว). It differs from *praphamonthon* (ประภามณฑล), which refers more specifically to a halo around the head.<br>
 *Sources:* [Thai Archaeological Terminology Database, ประภาวลี](https://archaeology.sac.or.th/terminology/291); [Thai Archaeological Terminology Database, ประภามณฑล](https://archaeology.sac.or.th/terminology/289).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### 3. Ceremonial umbrella · ฉัตร
 
-The tiered parasol above the image is a *chatra*, an ancient symbol of honour, dignity and protection. It expresses reverence and the exceptional status of the Buddha. The number of tiers varies with tradition and context.
-
+<div class="note" markdown="1">
+The tiered parasol above the image is a *chatra*, an ancient symbol of honour, dignity and protection. It expresses reverence and the exceptional status of the Buddha. The number of tiers varies with tradition and context.<br>
 *Sources:* [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### 4. Lotus-petal pedestal · ฐานบัว
 
-Stylised lotus petals support the image. Thai pedestals use upward-facing petals (บัวหงาย, *bua ngai*) and downward-facing petals (บัวคว่ำ, *bua khwam*), often together. The lotus represents purity and spiritual awakening.
-
+<div class="note" markdown="1">
+Stylised lotus petals support the image. Thai pedestals use upward-facing petals (บัวหงาย, *bua ngai*) and downward-facing petals (บัวคว่ำ, *bua khwam*), often together. The lotus represents purity and spiritual awakening.<br>
 *Sources:* [Thailand Cultural Encyclopedia, lotus architectural elements](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=6077); [Fine Arts Department, Lanna Buddha pedestal](https://www.finearts.go.th/storage/contents/BNnjF7rn86NcI1K0BGpBM0DxWxo31QYd7FIeE3H9.pdf#page=38).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### 5. Standing chatra (ceremonial parasol) · ฉัตร
 
-The tall, tapering ornaments beside the image are a type of *chatra*—a ceremonial umbrella or parasol ([Chatra (umbrella)](https://en.wikipedia.org/wiki/Chatra_(umbrella))). Their stacked, fringed tiers are parasol canopies rather than miniature chedis; their exact function in a particular shrine needs local confirmation.
-
+<div class="note" markdown="1">
+The tall, tapering ornaments beside the image are a type of *chatra*—a ceremonial umbrella or parasol ([Chatra (umbrella)](https://en.wikipedia.org/wiki/Chatra_(umbrella))). Their stacked, fringed tiers are parasol canopies rather than miniature chedis; their exact function in a particular shrine needs local confirmation.<br>
 *Sources:* [Wikipedia, “Chatra (umbrella)”](https://en.wikipedia.org/wiki/Chatra_(umbrella)); [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### 6. Lotus-bud-shaped vessel (probable identification) · พระเต้ากลีบบัว
 
-The pale objects on small stands resemble lotus-bud-shaped ceremonial vessels. *Phra tao klip bua* is an established category of water vessel, used in important ceremonies to handle consecrated water. The identification is provisional: appearance alone does not establish that these are such vessels, and there is no evidence that they hold relics.
-
+<div class="note" markdown="1">
+The pale objects on small stands resemble lotus-bud-shaped ceremonial vessels. *Phra tao klip bua* is an established category of water vessel, used in important ceremonies to handle consecrated water. The identification is provisional: appearance alone does not establish that these are such vessels, and there is no evidence that they hold relics.<br>
 *Sources:* [Fine Arts Department, royal ceremonial vessels](https://www.finearts.go.th/storage/contents/2021/08/file/8K84nSwMcBH9aPxPTwWNzJFVXWOqUU3WuGIUL3wW.pdf#page=317); [Vajirayana, พระเต้า and their ceremonial uses](https://vajirayana.org/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B4%E0%B8%9E%E0%B8%99%E0%B8%98%E0%B9%8C-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B9%80%E0%B8%98%E0%B8%AD-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%9E%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A0%E0%B8%9E%E0%B8%A4%E0%B8%92%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%99%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### 7. Elephant tusks · งาช้าง
 
-Pairs of tusks, plain or carved, are displayed before Thai and Burmese Buddhist altars in homage to the Buddha. A Penn Museum record for a Burmese carving (*sinswe pan pu*) also links them with the auspicious white elephant of Queen Māyā’s dream. The material of the tusks shown here cannot be established from the image.
-
+<div class="note" markdown="1">
+Pairs of tusks, plain or carved, are displayed before Thai and Burmese Buddhist altars in homage to the Buddha. A Penn Museum record for a Burmese carving (*sinswe pan pu*) also links them with the auspicious white elephant of Queen Māyā’s dream. The material of the tusks shown here cannot be established from the image.<br>
 *Sources:* [Penn Museum, elephant tusk carving 60-5-4](https://collections.penn.museum/collections/object/150161).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### Altar platform · ฐานชุกชี / แท่นแก้ว
 
-The stepped structure supporting the image is the altar. In Northern Thai usage *thaen kaeo* (แท่นแก้ว) is a Lanna altar platform for Buddha images, while *than chukkachi* (ฐานชุกชี) is the supporting altar base.
-
+<div class="note" markdown="1">
+The stepped structure supporting the image is the altar. In Northern Thai usage *thaen kaeo* (แท่นแก้ว) is a Lanna altar platform for Buddha images, while *than chukkachi* (ฐานชุกชี) is the supporting altar base.<br>
 *Source:* [Nan National Museum, Lanna altar platform](https://www.finearts.go.th/nanmuseum/view/47150-%E0%B9%81%E0%B8%97%E0%B9%88%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%8A%E0%B8%B5).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 #### Flowers, candles and incense
 
+<div class="note" markdown="1">
 These common offerings are not numbered. Flowers express reverence and recall impermanence, candles stand for illumination and wisdom, and incense expresses devotion and respect.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
 
 ### Example shrines
 
@@ -93,11 +130,11 @@ The five photographs below show how the same elements are combined, added to or 
 <div class="figure">
   <div class="figure-body">
     <a href="images/User_20261221_142153.jpg" target="_blank">
-      <img alt="A large robed Buddha with a flame finial (1) behind many smaller images, including green ones. Tall tiered ornaments (compare 3 and 5) stand at either side, with mirror-mosaic columns and birds on posts. A lifelike seated monk holds an alms bowl; banana-leaf cones, flowers and incense are set out as offerings." src="images/User_20261221_142153.jpg">
+      <img alt="A large robed Buddha with a flame finial (1) behind many smaller images, including green ones. Tall tiered ornaments (compare 3 and 5) stand at either side, with mirror-mosaic columns and birds on posts. A lifelike seated Phra Upakhut (Upagupta), head turned, holds an alms bowl; banana-leaf cones, flowers and incense are set out as offerings." src="images/User_20261221_142153.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 3. A large robed Buddha with a flame finial (1) behind many smaller images, including green ones. Tall tiered ornaments (compare 3 and 5) stand at either side, with mirror-mosaic columns and birds on posts. A lifelike seated monk holds an alms bowl; banana-leaf cones, flowers and incense are set out as offerings.
+    Figure 3. A large robed Buddha with a flame finial (1) behind many smaller images, including green ones. Tall tiered ornaments (compare 3 and 5) stand at either side, with mirror-mosaic columns and birds on posts. A lifelike seated Phra Upakhut (Upagupta), head turned, holds an alms bowl; banana-leaf cones, flowers and incense are set out as offerings.
   </div>
 </div>
 
