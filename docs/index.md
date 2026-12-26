@@ -1,14 +1,1925 @@
 # Thai and Lanna Temple Figures
 
-<!-- Photo link example format:
-<div class="figure">
- <div class="figure-body"
- <a href="/images/photo.jpg" target="_blank">
-  <img alt="Short photo description" src="/images/photo.jpg">
+*NORTHERN THAILAND • LANNA*
+
+An illustrated guide to venerable monks, sacred beings and mythical creatures.
+
+<div class="cover-image">
+  <a href="images/Ministry_of_Defense_Thailand_5__2019_.jpg" target="_blank">
+    <img alt="Cover image: dark elephant-headed composite guardian, the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok." src="images/Ministry_of_Defense_Thailand_5__2019_.jpg">
   </a>
- </div>
- <div class="figure-caption">
-   Figure NN.
- </div>
 </div>
--->
+
+## General features of a Buddha shrine
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Buddha_Shrine_annotated.jpg" target="_blank">
+      <img alt="A Buddha shrine with its main features numbered: the image and its adornments (1–4) and its surroundings (5–7). Annotated illustration." src="images/Buddha_Shrine_annotated.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 1. A Buddha shrine with its main features numbered: the image and its adornments (1–4) and its surroundings (5–7). Annotated illustration.
+  </div>
+</div>
+
+#### 1. Flame finial · พระเกตุมาลาประกอบพระรัศมีเปลว
+
+Two elements are distinguished here: the *ketumala* (เกตุมาลา), the raised protuberance on the top of the Buddha’s head, and the *phra ratsami* flame (พระรัศมีเปลว) rising above it. The flame is associated with enlightenment and spiritual radiance, and is particularly characteristic of Sukhothai Buddha images.
+
+*Sources:* [Hiram W. Woodward, “The Buddha’s Radiance”, Journal of the Siam Society 61.1 (1973)](https://thesiamsociety.org/wp-content/uploads/1973/03/JSS_061_1g_Woodward_BuddhasRadiance.pdf#page=2); [Fine Arts Department, Buddha image terminology](https://finearts.go.th/storage/contents/2023/02/file/oXTU8RKfFytZh8iR4kl5hpbd3xOeCrJiJDsdhELK.pdf#page=57).
+
+#### 2. Aureole and ornamental arch · ประภาวลี / ซุ้มเรือนแก้ว
+
+The elaborate frame behind the Buddha emphasises him as the central sacred figure. *Praphawali* (ประภาวลี, from *prabhāvali*) is a radiating frame around the whole body, often built as an ornate arch or *ruean kaeo* (เรือนแก้ว). It differs from *praphamonthon* (ประภามณฑล), which refers more specifically to a halo around the head.
+
+*Sources:* [Thai Archaeological Terminology Database, ประภาวลี](https://archaeology.sac.or.th/terminology/291); [Thai Archaeological Terminology Database, ประภามณฑล](https://archaeology.sac.or.th/terminology/289).
+
+#### 3. Ceremonial umbrella · ฉัตร
+
+The tiered parasol above the image is a *chatra*, an ancient symbol of honour, dignity and protection. It expresses reverence and the exceptional status of the Buddha. The number of tiers varies with tradition and context.
+
+*Sources:* [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm).
+
+#### 4. Lotus-petal pedestal · ฐานบัว
+
+Stylised lotus petals support the image. Thai pedestals use upward-facing petals (บัวหงาย, *bua ngai*) and downward-facing petals (บัวคว่ำ, *bua khwam*), often together. The lotus represents purity and spiritual awakening.
+
+*Sources:* [Thailand Cultural Encyclopedia, lotus architectural elements](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=6077); [Fine Arts Department, Lanna Buddha pedestal](https://www.finearts.go.th/storage/contents/BNnjF7rn86NcI1K0BGpBM0DxWxo31QYd7FIeE3H9.pdf#page=38).
+
+#### 5. Standing chatra (ceremonial parasol) · ฉัตร
+
+The tall, tapering ornaments beside the image are a type of *chatra*—a ceremonial umbrella or parasol ([Chatra (umbrella)](https://en.wikipedia.org/wiki/Chatra_(umbrella))). Their stacked, fringed tiers are parasol canopies rather than miniature chedis; their exact function in a particular shrine needs local confirmation.
+
+*Sources:* [Wikipedia, “Chatra (umbrella)”](https://en.wikipedia.org/wiki/Chatra_(umbrella)); [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm).
+
+#### 6. Lotus-bud-shaped vessel (probable identification) · พระเต้ากลีบบัว
+
+The pale objects on small stands resemble lotus-bud-shaped ceremonial vessels. *Phra tao klip bua* is an established category of water vessel, used in important ceremonies to handle consecrated water. The identification is provisional: appearance alone does not establish that these are such vessels, and there is no evidence that they hold relics.
+
+*Sources:* [Fine Arts Department, royal ceremonial vessels](https://www.finearts.go.th/storage/contents/2021/08/file/8K84nSwMcBH9aPxPTwWNzJFVXWOqUU3WuGIUL3wW.pdf#page=317); [Vajirayana, พระเต้า and their ceremonial uses](https://vajirayana.org/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B4%E0%B8%9E%E0%B8%99%E0%B8%98%E0%B9%8C-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B9%80%E0%B8%98%E0%B8%AD-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%9E%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A0%E0%B8%9E%E0%B8%A4%E0%B8%92%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%99%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2).
+
+#### 7. Elephant tusks · งาช้าง
+
+Pairs of tusks, plain or carved, are displayed before Thai and Burmese Buddhist altars in homage to the Buddha. A Penn Museum record for a Burmese carving (*sinswe pan pu*) also links them with the auspicious white elephant of Queen Māyā’s dream. The material of the tusks shown here cannot be established from the image.
+
+*Sources:* [Penn Museum, elephant tusk carving 60-5-4](https://collections.penn.museum/collections/object/150161).
+
+#### Altar platform · ฐานชุกชี / แท่นแก้ว
+
+The stepped structure supporting the image is the altar. In Northern Thai usage *thaen kaeo* (แท่นแก้ว) is a Lanna altar platform for Buddha images, while *than chukkachi* (ฐานชุกชี) is the supporting altar base.
+
+*Source:* [Nan National Museum, Lanna altar platform](https://www.finearts.go.th/nanmuseum/view/47150-%E0%B9%81%E0%B8%97%E0%B9%88%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%8A%E0%B8%B5).
+
+#### Flowers, candles and incense
+
+These common offerings are not numbered. Flowers express reverence and recall impermanence, candles stand for illumination and wisdom, and incense expresses devotion and respect.
+
+### Example shrines
+
+The five photographs below show how the same elements are combined, added to or left out in particular places. Numbers in brackets refer to the features above.
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261221_072159.jpg" target="_blank">
+      <img alt="A gilded Buddha in meditation with a flame finial (1) on a lotus pedestal (4), above a tiered marble altar with smaller images, paired tusks (7) and a monk’s image. A painted or gilded floral arch and birds on the wall panels frame it in place of a free-standing aureole (2). White peacock figures and lotus flowers stand in front." src="images/User_20261221_072159.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 2. A gilded Buddha in meditation with a flame finial (1) on a lotus pedestal (4), above a tiered marble altar with smaller images, paired tusks (7) and a monk’s image. A painted or gilded floral arch and birds on the wall panels frame it in place of a free-standing aureole (2). White peacock figures and lotus flowers stand in front.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261221_142153.jpg" target="_blank">
+      <img alt="A large robed Buddha with a flame finial (1) behind many smaller images, including green ones. Tall tiered ornaments (compare 3 and 5) stand at either side, with mirror-mosaic columns and birds on posts. A lifelike seated monk holds an alms bowl; banana-leaf cones, flowers and incense are set out as offerings." src="images/User_20261221_142153.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 3. A large robed Buddha with a flame finial (1) behind many smaller images, including green ones. Tall tiered ornaments (compare 3 and 5) stand at either side, with mirror-mosaic columns and birds on posts. A lifelike seated monk holds an alms bowl; banana-leaf cones, flowers and incense are set out as offerings.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261221_141835.jpg" target="_blank">
+      <img alt="An assembly hall under a red and gilded ceiling, with a great seated Buddha behind smaller images, tusks (7) and tiered ornaments (5). A plaque at the right carries a homage to Khruba Siwichai. Worshippers sit and kneel with their feet turned away." src="images/User_20261221_141835.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 4. An assembly hall under a red and gilded ceiling, with a great seated Buddha behind smaller images, tusks (7) and tiered ornaments (5). A plaque at the right carries a homage to Khruba Siwichai. Worshippers sit and kneel with their feet turned away.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_135527.jpg" target="_blank">
+      <img alt="A Buddha in a niche crowned by a Naga arch, before a mural of elephants and riders. A Naga-sheltered Buddha, monk images, candles and flowers surround the altar. The sign in front refers to offerings for Phra Chao Ha Tue." src="images/User_20261224_135527.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 5. A Buddha in a niche crowned by a Naga arch, before a mural of elephants and riders. A Naga-sheltered Buddha, monk images, candles and flowers surround the altar. The sign in front refers to offerings for Phra Chao Ha Tue.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261223_133508.jpg" target="_blank">
+      <img alt="A wooden hall with two shrines: a gilded Buddha within a flame-edged aureole (2), flanked by lotus-bud finials (compare 6), and another beneath a parasol (3) between carved elephants. A small gilded chedi (5) stands with a framed portrait of a monk." src="images/User_20261223_133508.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 6. A wooden hall with two shrines: a gilded Buddha within a flame-edged aureole (2), flanked by lotus-bud finials (compare 6), and another beneath a parasol (3) between carved elephants. A small gilded chedi (5) stands with a framed portrait of a monk.
+  </div>
+</div>
+
+## How to read the temple figures
+
+Northern Thai temples bring together images of the Buddha, venerable monks, deities, guardians and creatures of legend. This guide groups them by kind, with the general features of a Buddha shrine first, followed by the monks and disciples, who are objects of reverence and remembrance in their own right.
+
+- **Reverence:** Buddha images and monks are approached with respect. Dress modestly, remove shoes where asked and do not point your feet towards them.
+- **Guardianship:** Singha, yaksha, Mom and composite beasts mark entrances, boundaries and sacred approaches.
+- **Cosmic order:** Naga, Makara, Garuda and Rahu connect water, sky, celestial cycles and Buddhist-Hindu cosmology.
+- **Auspicious presence:** Kinnaree, Hongsa and other celestial birds evoke beauty, music, purity and elevated space.
+- **Narrative and calendar:** The twelve-year animal cycle belongs to calendrical and pilgrimage practice.
+
+**Reading the photographs.** Captions are numbered consecutively. Temple names are given where signs, plaques or recognisable buildings support them. Photographs are resized to a maximum dimension of 960 pixels while preserving aspect ratio. The two Wat Phra Yuen images are credited separately to Google Maps screenshots dated March 2024. Captions describe visible features and do not substitute for a temple's own name or provenance.
+
+**Each entry is self-contained.** Additional detail on selected figures and practices is collected in the appendix.
+
+**Offerings and devotion.** A figure's presence in a temple does not by itself show that it is worshipped individually. Offerings may express generosity and merit-making, reverence, gratitude, fulfilment of a vow, or a request for protection, health, prosperity or rain. These motives overlap in Thai religious life, but local practices differ. The entries below distinguish documented ritual traditions from broader popular beliefs and from figures that function mainly as architectural symbols.
+
+### The Himmapan forest
+
+Many of the mythical creatures in this guide belong to Himmapan or Himavanta (ป่าหิมพานต์), a legendary forest imagined in the Himalayas. It is described in the *Traiphum Phra Ruang*, the Buddhist cosmology attributed to King Lithai of the Sukhothai period, as a realm of sacred peaks, great ponds such as Anodard, sages, deities and composite animals. In temple planning the main buildings can stand for Mount Meru (Sumeru), the centre of the universe, and the creatures placed around them evoke the Himmapan landscape, so that a visit becomes a symbolic pilgrimage. The same imagery was used on royal crematoria.
+
+## Venerable monks and disciples
+
+The Sangha is presented here with the respect due to it. They are revered disciples of the Buddhist tradition, ordained and lay, not mythical beings.
+
+### Mahākaccāyana
+
+**พระมหากัจจายนะ / พระสังกัจจายน์**
+
+phra sangkatčāi • Arahant disciple of the Buddha
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Phra_Sangkachai_Wat_Yan_Nawa.jpg" target="_blank">
+      <img alt="Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: Wikimedia Commons." src="images/Phra_Sangkachai_Wat_Yan_Nawa.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 7. Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/Category:Mah%C4%81k%C4%81ty%C4%81yana">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A chief disciple of the Buddha ([Mahākaccāyana](https://en.wikipedia.org/wiki/Katyayana_(Buddhist))), known in Thailand as Phra Sangkachai.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Wisdom: he was foremost in explaining the Dhamma in detail. In Thai devotion he is also associated with good fortune and prosperity.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Revered for wisdom and eloquence; Thai popular devotion also associates his image with happiness and prosperity. The story that he changed his appearance after being mistaken for the Buddha is a popular explanation, not established biography. Devotees may make ordinary shrine offerings while seeking wisdom, success and well-being. Distinguish this Thai image from the Chinese Budai.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A smiling, stout seated monk with tightly curled hair, a robe over the left shoulder and both hands on his belly. He is distinct from the Chinese Budai.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Phra Sivali
+
+**พระสีวลี**
+
+phra sīwalī • Arahant disciple of the Buddha
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_113444.jpg" target="_blank">
+      <img alt="Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind." src="images/User_20261224_113444.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 8. Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261222_115209_1_crop.jpg" target="_blank">
+      <img alt="Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him." src="images/User_20261222_115209_1_crop.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 9. Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A disciple of the Buddha in the Theravada tradition ([Sivali](https://en.wikipedia.org/wiki/S%C4%ABvali)), honoured as foremost among those who receive offerings.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Generosity, abundance, good fortune and safe travel. In Thai devotion, prosperity is linked to his exceptional merit in receiving requisites.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Venerated as a bringer of abundance because tradition remembers him as foremost in receiving requisites. Devotees may ask for material sufficiency, success in work and safe travel; the alms bowl also recalls generosity towards the Sangha. Flowers, incense and other customary offerings vary by shrine. His reputation is grounded in accumulated merit, not a guarantee of wealth.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A standing or walking monk with a staff, a travelling umbrella (klot) over the shoulder and a bag.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Phra Upakhut / Upagupta
+
+**พระอุปคุต**
+
+phra ʻuppakhut • Venerable arahant • Protector
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_113233.jpg" target="_blank">
+      <img alt="Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai." src="images/User_20261224_113233.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 10. Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Known in Buddhist and later devotional traditions as Upagupta, a powerful monk associated with the protection of the Buddha's teaching and King Ashoka's celebrations. The details of his biography vary between textual and regional traditions.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Protection and the overcoming of obstacles; tradition tells how he subdued Mara.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** In Lanna he is honoured at the **Peng Pud** (เป็งปุ๊ด) midnight alms-round, held when a full moon falls on a Wednesday. [How the alms-round is observed (appendix)](#app-alms).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A seated monk with an alms bowl in the lap, one hand reaching into it. The plaque names him.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Jīvaka Komārabhacca
+
+**ชีวกโกมารภัจจ์**
+
+chīwok kōmāraphat • Lay disciple • Physician to the Buddha
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261220_125810_figure.jpg" target="_blank">
+      <img alt="Gilded image of Jīvaka beneath a ceremonial parasol." src="images/User_20261220_125810_figure.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 11. Gilded image of Jīvaka beneath a ceremonial parasol.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261220_125810.jpg" target="_blank">
+      <img alt="The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts." src="images/User_20261220_125810.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 12. The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The Buddhist texts present [Jīvaka](https://en.wikipedia.org/wiki/J%C4%ABvaka) as physician to the Buddha and King Bimbisāra. In Thailand he is honoured as the [great teacher of traditional medicine](https://so06.tci-thaijo.org/index.php/prij/article/download/243166/168824).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Healing, medical skill, compassion and respect for one’s teachers.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Venerated by practitioners of Thai medicine and massage, and by people hoping for good health. The plaques here give his chant, preceded by three recitations of *namo*, and present it as protection against illness. Devotion is not a substitute for medical care.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** An elderly, bearded [teacher-healer](https://thailex.info/THAILEX/THAILEXENG/LEXICON/Jivaka%20Komarabhacca%20(%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%81%20%E0%B9%82%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%A0%E0%B8%B1%E0%B8%88%E0%B8%88%E0%B9%8C).htm) seated cross-legged, with prayer beads and a robe over one shoulder. The name on the plaques, ท่านปู่ชีวกโกมารภัทร, confirms the identification.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## Deities and celestial beings
+
+### Phra Mae Thorani
+
+**พระแม่ธรณี**
+
+phra mǣ thǭranī • Earth goddess • Witness to the Awakening
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_125330.jpg" target="_blank">
+      <img alt="Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai." src="images/User_20261224_125330.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 13. Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261222_115429_1_crop.jpg" target="_blank">
+      <img alt="Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script." src="images/User_20261222_115429_1_crop.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 14. Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The earth goddess of mainland Southeast Asian Buddhism ([Phra Mae Thorani](https://en.wikipedia.org/wiki/Phra_Mae_Thorani)).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Witness to the Buddha's accumulated merit: by wringing water from her hair she washes away the army of Mara. The scene is an Enlightenment narrative, not simply a water or fertility rite.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Her image illustrates the Buddha's victory over Mara and the power of accumulated merit. It may be installed in temple gardens or near water, but placement alone does not establish a separate local cult. Where devotees make offerings, these may express reverence and confidence in the power of wholesome action rather than a request to a universal wish-granting deity.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A kneeling woman drawing her long hair to one side with both hands.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Thep Phanom
+
+**เทพพนม**
+
+thēp phanom • Celestial being • Adorant
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4844.jpg" target="_blank">
+      <img alt="Small kneeling celestial figures on fence posts, with Garuda figures and guardians seen from behind." src="images/User_4844.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 15. Small kneeling <a href="https://en.wikipedia.org/wiki/Deva_(Buddhism)">celestial figures</a> on fence posts, with Garuda figures and guardians seen from behind.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261222_131034.jpg" target="_blank">
+      <img alt="Standing crowned celestial figure with palms together; the white Hongsa sits behind it." src="images/User_20261222_131034.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 16. Standing crowned <a href="https://en.wikipedia.org/wiki/Deva_(Buddhism)">celestial figure</a> with palms together; the white Hongsa sits behind it.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261225_152113_1_crop.jpg" target="_blank">
+      <img alt="Kneeling stone Thep Phanom with palms together, Wat Pha Lat, Chiang Mai." src="images/User_20261225_152113_1_crop.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 17. Kneeling stone Thep Phanom with palms together, Wat Pha Lat, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A deity figure of Thai Buddhist art, shown paying respect.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Reverence and devotion.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Placed on fence posts, walls and ornament around sacred buildings as an image of celestial reverence. It is generally an adorant motif, not a separate shrine to which offerings are routinely made.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A crowned figure, kneeling or standing, with palms together. Another sits above the Kala on the museum arch (Figure 20).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Kinnaree / Kinnara
+
+**กินรี / กินนร**
+
+kinnārī / kinnǭn • Celestial being • Music and dance
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Kinnaree.jpg" target="_blank">
+      <img alt="Golden female human–bird figure, likely Kinnaree. Photo: Wikimedia Commons." src="images/Kinnaree.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 18. Golden female human–bird figure, likely <a href="https://en.wikipedia.org/wiki/Kinnara">Kinnaree</a>. Photo: <a href="https://commons.wikimedia.org/wiki/File:Kinnaree.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261223_121544.jpg" target="_blank">
+      <img alt="Kinnaree holding a lotus bud on a stair post." src="images/User_20261223_121544.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 19. Kinnaree holding a lotus bud on a stair post.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261217_111437.jpg" target="_blank">
+      <img alt="Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it." src="images/User_20261217_111437.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 20. Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Kinnara traditions derive from Indian Buddhist-Hindu cosmology and the Himavanta forest of Buddhist literature. Thai and Lanna artists developed graceful human-bird forms for architecture, sculpture and performance imagery. Accounts place their home in the Himmapan mountains, at Chanta Banphot (จันทบรรพต) or at the foot of Mount Krailas.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Beauty, grace, music, dance, harmony and refined celestial life. Kinnaree is conventionally female; Kinnara is male.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Decorates temple grounds, halls, murals and balustrades; also appears in dance and literary traditions. It evokes the celestial world and is usually decorative or narrative rather than an independent object of worship.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Human upper body with birdlike lower body, wings or elaborate feathered tail. The gold figure has a human torso and scaled, birdlike lower body; Kinnaree is a plausible identification.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Thao Wessuwan / Vessavana
+
+**ท้าวเวสสุวรรณ**
+
+thāo wētsuwan • Yaksha king • Directional protector
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4584.jpg" target="_blank">
+      <img alt="Red crowned guardian beside a white lion figure." src="images/User_4584.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 21. Red crowned <a href="https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a">guardian</a> beside a white lion figure.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/19-metre-tall_statue_of_Thao_Wessuwan.jpg" target="_blank">
+      <img alt="Large gilded crowned guardian. Photo: Wikimedia Commons." src="images/19-metre-tall_statue_of_Thao_Wessuwan.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 22. Large gilded crowned <a href="https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a">guardian</a>. Photo: <a href="https://commons.wikimedia.org/wiki/File:19-metre-tall_statue_of_Thao_Wessuwan.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Corresponds to Vessavaṇa (Sanskrit Vaiśravaṇa), one of the Four Great Kings in Buddhist cosmology and guardian of the north. Thai imagery blends this Buddhist guardian with yaksha conventions and local protective devotion. Kubera/Thao Kuwen belongs to a related Indic wealth-deity tradition; the figures and their attributes overlap in later regional traditions but should not be treated as identical in every context.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Protection, authority, guardianship and wealth. He is invoked against harmful influences and is also associated with treasure.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Installed as a guardian of temples and the northern direction. Devotees commonly ask for protection from danger and harmful influences, as well as success in work, business and financial stability. Flowers, incense, candles and fruit are common, but prescribed offerings differ by shrine. His popular wealth associations should be distinguished from the Buddhist teaching that well-being is supported by wholesome action.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Often crowned and richly armoured, with fierce eyes, fangs and sometimes a club or mace. The red and gold guardian images are consistent with Thai Wessuwan iconography, but confirm the shrine's own label where possible.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Phra Rahu
+
+**พระราหู**
+
+phra rāhū • Celestial power • Eclipse and astrology
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Pharahu_in_Thailand.jpg" target="_blank">
+      <img alt="Dark figure holding an orb, consistent with Phra Rahu iconography. Photo: Wikimedia Commons." src="images/Pharahu_in_Thailand.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 23. Dark figure holding an orb, consistent with <a href="https://en.wikipedia.org/wiki/Rahu">Phra Rahu</a> iconography. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pharahu_in_Thailand.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Rahu originates in ancient Indian cosmology and astrology and was incorporated into Thai Buddhist and popular devotional practice. Its precise local iconography and ritual vary by shrine.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Eclipse, disruption and the unsettling force of celestial change. In Thai devotional practice Rahu may also be approached as a power that absorbs misfortune or transforms adversity.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** At Thai shrines devotees may offer black-coloured foods and drinks, seeking relief from astrological adversity, misfortune or a difficult period and hoping for a favourable change. The number and type of offerings are shrine-specific, not universal. This is popular astrological devotion rather than a core Buddhist doctrine; see [Runra and Sujachaya's study of Rahu imagery and worship](https://digital.car.chula.ac.th/manusya/vol22/iss2/6/).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Often shown as a dark, fierce head or upper body swallowing or holding the sun or moon. The reference image shows the familiar dark Rahu figure with an orb.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Phaya Thammikarat
+
+**พญาธรรมิกราช**
+
+phayā thammikarāt • Righteous king • Stair guardian
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261225_152527.jpg" target="_blank">
+      <img alt="Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lat, Chiang Mai." src="images/User_20261225_152527.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 24. Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lat, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The name, read from the plaque on the pedestal, means a king who rules by the Dhamma. A visitor account identifies the two figures on this stair as Phra Thammikarat and Phra In (Indra).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Righteous rule in support of the Buddha’s teaching.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Welcomes and guards those climbing the stair.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Crowned figures with human torsos above clawed, scroll-patterned haunches, backed by long Naga bodies. The named figure has four arms and holds objects including a lotus bud and a small vessel.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Sihuhata
+
+**แมงสี่หูห้าตา**
+
+maeng sī hū hā tā • Lanna folklore • Four ears, five eyes
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_133902.jpg" target="_blank">
+      <img alt="Sihuhata with a marigold garland." src="images/User_20261224_133902.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 25. <a href="https://en.wikipedia.org/wiki/Sihuhata">Sihuhata</a> with a marigold garland.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_133842.jpg" target="_blank">
+      <img alt="The pair of Sihuhata at the foot of the shrine stairs." src="images/User_20261224_133842.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 26. The pair of Sihuhata at the foot of the shrine stairs.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A creature of Northern Thai legend ([Sihuhata](https://en.wikipedia.org/wiki/Sihuhata)), understood as a form taken by Indra (พระอินทร์). In the story a poor young man catches it and finds that it will eat only glowing charcoal, which it then excretes as gold.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Good fortune and reward for the deserving. The four ears are often explained as the four sublime states (loving-kindness, compassion, sympathetic joy and equanimity) and the five eyes as the Five Precepts.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** A local Lanna legendary being associated with merit, moral conduct and prosperity. Devotees may offer flowers, especially marigold garlands, and ask for good fortune or success. Popular explanations connect its four ears with the Four Brahmaviharas and five eyes with the Five Precepts; present these as local interpretations, not a universally fixed doctrine. See [Chiang Mai University's account](https://accl.cmu.ac.th/Knowledge/details/2681).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A stout, seated, hairy figure, often likened to a bear or monkey, with two pairs of ears and five eyes: two on the face, two above the brows and one at the centre of the forehead. Both figures of the pair flank the shrine stairs.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## Temple guardians
+
+### Yaksha guardian
+
+**ยักษ์**
+
+yak • Giant • Gate guardian
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4846.jpg" target="_blank">
+      <img alt="Kneeling guardians with clubs on gate pillars." src="images/User_4846.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 27. Kneeling <a href="https://en.wikipedia.org/wiki/Yaksha">guardians</a> with clubs on gate pillars.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4808.jpg" target="_blank">
+      <img alt="Yaksha with tusks, holding a modern rifle." src="images/User_4808.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 28. <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> with tusks, holding a modern rifle.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4807.jpg" target="_blank">
+      <img alt="Yaksha aiming a rocket launcher." src="images/User_4807.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 29. <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> aiming a rocket launcher.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Indic nature spirits and giants, adopted into Buddhist and Thai temple art. Giants are also named among the beings that frequent Anodard Pond in the Himmapan forest.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Strength turned to the protection of sacred ground.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Marks and protects a temple threshold. Yakshas are not simply evil: Buddhist stories include powerful yakshas brought under the Buddha's teaching and recast as guardians. These gate figures are generally architectural protectors, not necessarily individual offering shrines.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Fierce face, bulging eyes, tusks and a weapon. Figures 28 and 29 carry modern weapons in place of the traditional club. The left figure at the gate has a muzzle-like face and may be a monkey warrior.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Singha / Singha guardian
+
+**สิงห์**
+
+sing • Guardian • Lion form
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Temple_Wat_Saen_Muang_Ma_Luang_1.jpg" target="_blank">
+      <img alt="White guardian lion at a temple entrance. Photo: Wikimedia Commons." src="images/Temple_Wat_Saen_Muang_Ma_Luang_1.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 30. White <a href="https://en.wikipedia.org/wiki/Chinthe">guardian lion</a> at a temple entrance. Photo: <a href="https://commons.wikimedia.org/wiki/File:Temple_Wat_Saen_Muang_Ma_Luang_1.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Wat_Phra_Yuen_Singha_Guardian.jpg" target="_blank">
+      <img alt="Seated Singha guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." src="images/Wat_Phra_Yuen_Singha_Guardian.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 31. Seated <a href="https://en.wikipedia.org/wiki/Chinthe">Singha</a> guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261225_153225.jpg" target="_blank">
+      <img alt="White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lat, Chiang Mai." src="images/User_20261225_153225.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 32. White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lat, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The lion guardian draws on Indic simha imagery and wider Asian guardian-lion traditions. In Lanna art it developed local forms alongside Burmese and Tai Yai visual influences; individual sculptures should not automatically be labelled Burmese Chinthe.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Courage, vigilance, authority and the protection of sacred boundaries.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Usually placed in pairs or as sentinels at entrances, stairways and courtyards. It marks a threshold and protects the approach; visitors generally pay respect to the temple rather than make separate offerings to each lion.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Lion-like body, prominent paws, open mouth and stylised mane. Figures 30 and 31 show different local treatments. Himmapan art also names distinct lions, such as the white Kraisorn Rajasri (ไกรสรราชสีห์) with red lips, tail tip and claws; a statue should not be given one of these names on colour alone. The sentinel at Wat Phra Yuen (Figure 31), raised on a pedestal beside the temple fence, sits upright with large paws, open toothed jaws, a crested head and rows of scale-like curls down the neck and chest. It has no trunk, unlike the Kochasi. Its identification rests on form; no temple label was available.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Manussiha
+
+**มนุสสีห์**
+
+manutsī • Guardian • Human-headed lion
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261225_151042.jpg" target="_blank">
+      <img alt="Pair of human-headed lion guardians at Wat Pha Lat, Chiang Mai." src="images/User_20261225_151042.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 33. Pair of human-headed lion guardians at Wat Pha Lat, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A man-lion of Burmese and Shan tradition ([Manussiha](https://en.wikipedia.org/wiki/Manussiha)). Its Pali name joins “human” and “lion”. A Burmese account says monks created such images to protect a new-born royal child from sea ogresses.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Protective power that joins human awareness with the strength of a lion.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Guards sacred buildings; in Myanmar it usually stands at the corners of a pagoda. Here a pair flanks the entrance.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A crowned human head and torso joined to a lion’s hindquarters and curling tail. The bearded second figure sits at the far side of the entrance.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Kochasi / Gajasimha
+
+**คชสีห์**
+
+khotchasī • Composite guardian • Himmapan bestiary
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Ministry_of_Defense_Thailand_5__2019_.jpg" target="_blank">
+      <img alt="Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons." src="images/Ministry_of_Defense_Thailand_5__2019_.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 34. Dark elephant-headed composite guardian; the <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi/Gajasimha</a> emblem at the Ministry of Defence, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Thailand_5_(2019).jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_125309.jpg" target="_blank">
+      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." src="images/User_20261224_125309.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 35. White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Wat_Phra_Yuen_Composite_Guardian.jpg" target="_blank">
+      <img alt="Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." src="images/Wat_Phra_Yuen_Composite_Guardian.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 36. <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi (Gajasimha)</a> guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A hybrid creature from the South and Southeast Asian Buddhist-Hindu mythic world, absorbed into Thai and especially Northern Thai (Lanna) temple ornament. Its form belongs to the wider Himmapan/Himavanta imagination rather than to zoological description. Kotchasri (คชสีห์) figures are recorded around the royal funeral pyre and in the funeral procession of King Borommakot in the Ayutthaya period.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** The elephant contributes strength, steadiness and royal dignity; the lion contributes courage and protective force. Together they make a formidable threshold guardian. It is described as having the strength of an elephant and a lion combined.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Architectural guardian at temple approaches, gates, stairways and sacred precincts. In Northern Thai settings it can announce the transition from ordinary space into protected religious ground.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Look for an elephant-like head, trunk and tusks joined to a lion-like body. The dark guardian in Figure 34 has a long trunk and a powerful quadruped body; the identification as Kochasi is plausible from those features. The guardian at Wat Phra Yuen (Figure 36) stands free on a pedestal, with elephant head, curled trunk and tusks on a seated lion body, a layered ornamental neck, flame-like shoulder ornament and upswept tail. No temple label was available. Thakthor (ทักทอ) is a closely related trunked lion.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Mom
+
+**มอม**
+
+mǭm • Lanna guardian • Composite beast
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg" target="_blank">
+      <img alt="White Mom guardian crouching head-downward on a stair balustrade. Photo: Wikimedia Commons." src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 37. White Mom guardian crouching head-downward on a stair balustrade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mom_(%E0%B8%A1%E0%B8%AD%E0%B8%A1)_in_Wat_Phra_Kaeo_(Chiang_Rai,_2026)_-_IMG_01.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_112827.jpg" target="_blank">
+      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." src="images/User_20261224_112827.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 38. Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_132217_guardian.jpg" target="_blank">
+      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance." src="images/User_20261224_132217_guardian.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 39. White scaled stair guardian, probably Mom, at a viharn entrance.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261223_120640.jpg" target="_blank">
+      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond." src="images/User_20261223_120640.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 40. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_124908.jpg" target="_blank">
+      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." src="images/User_20261224_124908.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 41. Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A distinctive Northern Thai (Lanna) creature in regional folklore and temple art. It is distinct from Makara and Hēra. Some Lanna traditions connect Mom with Pajjuna, the rain deity, and rain-making processions.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** A protective, weather-associated being. In some Northern traditions Mom is linked with rain-making, fertility and power over harmful spirits.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** As an architectural figure, Mom guards stairways and entrances. In a documented Lanna rain-making tradition, a carved wooden Mom was carried in procession during drought and sprinkled with water; the creature was understood as a vehicle or intermediary of the rain deity Pajjuna (ปัชชุนนะ), conveying the villagers' plea for rain. This is a specific historical ritual, not the function of every temple Mom. See [Chiang Mai University's Lanna Traditional House Museum](https://accl.cmu.ac.th/Knowledge/details/2549).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A compact, fantastical quadruped with mixed animal features, often crouching or climbing down a stair rail. Figure 37 shows a white Mom stretched head-downward along a stair balustrade, with a broad toothed mouth and a body covered in small scales. Compare also Hera (เหรา), described with a Naga-like body, legs, horns, a flame-like crest, a long face and rows of sharp teeth.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Makara
+
+**มกร**
+
+makǭn • Aquatic composite • Architectural threshold
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg" target="_blank">
+      <img alt="Naga emerging from Makara at a Lanna stair. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 42. Naga emerging from <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> at a Lanna stair. Photo: Takeaway, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.JPG">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4856.jpg" target="_blank">
+      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade." src="images/User_4856.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 43. Multi-headed <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> on a gilded stair balustrade.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261220_131452.jpg" target="_blank">
+      <img alt="Naga stair rails issuing from Makara jaws, with kneeling Thep Phanom figures on the pillars behind." src="images/User_20261220_131452.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 44. Naga stair rails issuing from Makara jaws, with kneeling Thep Phanom figures on the pillars behind.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** An Indic mythological water creature adopted into Hindu-Buddhist art across South and Southeast Asia, and adapted by Thai temple makers into architectural ornament.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** The generative and sometimes untamed power of cosmic waters; life, transition and protection.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Often forms the lower end of a Naga balustrade, so that the serpent emerges from its mouth. It can also appear on roof ends, lintels and reliefs. These are architectural and cosmological motifs, not usually separate offering shrines.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Look for crocodile-like jaws, tusks, a short trunk-like snout and curling vegetal forms. A Naga issuing from the mouth is the clearest clue, and helps separate it from Mom. In Figure 42, the lower head with clawed legs is the Makara; the tall-crested neck rising from its mouth is the Naga.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Kala / Kirtimukha
+
+**หน้ากาล**
+
+nā kān • Guardian face • Arches and lintels
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261217_104801_kala.jpg" target="_blank">
+      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai." src="images/User_20261217_104801_kala.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 45. <a href="https://en.wikipedia.org/wiki/Kirtimukha">Kala (Kirtimukha)</a> with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_113521.jpg" target="_blank">
+      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." src="images/User_20261224_113521.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 46. Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_131018.jpg" target="_blank">
+      <img alt="Carved wooden window frame with a Kala in its pediment." src="images/User_20261224_131018.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 47. Carved wooden window frame with a Kala in its pediment.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_131024.jpg" target="_blank">
+      <img alt="Detail of the pediment: Kala under arching Naga bodies." src="images/User_20261224_131024.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 48. Detail of the pediment: Kala under arching Naga bodies.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** An Indic face motif ([Kirtimukha](https://en.wikipedia.org/wiki/Kirtimukha)) used widely in Southeast Asian temple art.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Time and devouring power turned to protection.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Set above door frames and on the niches of a chedi or prang. The fierce face functions apotropaically—turning away harm at a threshold—rather than normally receiving individual offerings.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A fierce face with bulging eyes and a broad row of teeth, usually with no lower jaw or body, though sometimes with arms and hands. Look at the crest of an arch or pediment. It tops the gate at Wat Lok Moli, sits in the carved pediment above a window with Naga bodies arching over it, and crowns the museum arch in Figure 20.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Lion-face door knocker
+
+**หน้าสิงห์คาบห่วง**
+
+nā sing khāp hūang • Protective mask • Chinese-style fitting
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_133334.jpg" target="_blank">
+      <img alt="Brass beast-mask ring handle on a carved and gilded door." src="images/User_20261224_133334.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 49. Brass beast-mask ring handle on a carved and gilded door.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A beast mask holding a ring, in the style of Chinese pushou [door fittings](https://en.wikipedia.org/wiki/Door_knocker).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** A watchful face that guards the doorway.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Serves as a door handle; here it holds a chain and padlock. Treat it as a decorative fitting, not evidence of a distinct devotional practice.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A frontal lion-like face with a mane, bulging brow and a ring in its mouth.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Supporting dwarfs (Gana)
+
+**คนแคระแบก**
+
+khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261215_142803.jpg" target="_blank">
+      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep, Phetchabun." src="images/User_20261215_142803.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 50. Stucco bearers on the base of <a href="https://en.wikipedia.org/wiki/Si_Thep_Historical_Park">Khao Khlang Nai</a>, Si Thep, Phetchabun.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261215_142803_detail.jpg" target="_blank">
+      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf." src="images/User_20261215_142803_detail.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 51. Detail: elephant, animal-headed dwarf and human-headed dwarf.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Bearer dwarfs of Indian origin, often called *gana*, on a Buddhist monument of about the 7th–9th century. [Taonoke (2024)](https://so07.tci-thaijo.org/index.php/ijad/article/download/5675/3902) traces their style mainly to South Indian art, blended with local Si Thep skill. Khao Khlang Nai is the oldest monument in Si Thep’s central group and was excavated in 1988–1990. Only its rectangular base remains, with a stair on the east; the platform above is believed to have carried a wooden assembly hall and a stupa. The stucco bearers adorn the lower base.<br> **Sri Lankan connections.** Dwarf friezes also adorn the old stupas at [Mihintale](https://en.wikipedia.org/wiki/Mihintale), near Anuradhapura, including an elephant-headed *gana*. Sri Lankan art of this family drew on [Amaravati](https://www.wisdomlib.org/history/essay/amaravati-art-study/d/doc1147548.html) in South India. Taonoke also mentions ideas spreading from India and Lanka. These are best read as related branches of one tradition: a direct Sri Lankan source for Si Thep has not been shown.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Strength in service: the figures appear to carry the weight of the sacred structure, which can be read as a model of the cosmic mountain.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Architectural supporters around the base of the monument, not separate objects of worship. The site sign lists human, monkey, lion and bull or buffalo heads, with elephants also in bearing poses.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Squat, pot-bellied figures with bent knees and raised arms under the cornice. In Figure 51 an elephant is at left, an animal-faced (probably lion) dwarf in the centre and a human-headed dwarf with large round earrings at right.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## Naga and serpent forms
+
+### Naga
+
+**นาค / พญานาค**
+
+nākh / phayā nākh • Serpent • Water and threshold guardian
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Wsuthatmakara0409.jpg" target="_blank">
+      <img alt="Stone relief of intertwined aquatic and serpent-like forms. Photo: Wikimedia Commons." src="images/Wsuthatmakara0409.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 52. Stone relief of intertwined aquatic and <a href="https://en.wikipedia.org/wiki/N%C4%81ga">serpent-like</a> forms. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wsuthatmakara0409.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4630.jpg" target="_blank">
+      <img alt="Weathered guardian figures and stair ornaments in architectural context." src="images/User_4630.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 53. Weathered <a href="https://en.wikipedia.org/wiki/Chinthe">guardian figures</a> and stair ornaments in architectural context.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_113940.jpg" target="_blank">
+      <img alt="White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai." src="images/User_20261224_113940.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 54. White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261222_121854_1_crop.jpg" target="_blank">
+      <img alt="Gilded and mirrored Naga emerging from a Makara head on a stair." src="images/User_20261222_121854_1_crop.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 55. Gilded and mirrored Naga emerging from a Makara head on a stair.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Naga traditions originated in ancient South Asian religious cultures and became deeply embedded in Buddhist and Hindu art across mainland Southeast Asia. Thai and Lanna forms combine pan-Indic serpent lore with local river, rain and fertility traditions.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Associated with water, rainfall, fertility, abundance and protection. In the Mucalinda episode, a Naga king shelters the Buddha from a storm; another well-known tradition tells of a Naga who wished to ordain, which informs the Thai term **nak** for a man about to enter temporary ordination. In popular devotion, people may ask Naga shrines for protection, good fortune or blessings connected with water and livelihood.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Naga balustrades guide worshippers up temple stairs; serpent bodies may emerge from Makara mouths, frame doorways or crown rooflines. A balustrade is usually an architectural and cosmological guardian, whereas a freestanding Naga shrine may receive direct offerings. At such shrines, flowers, incense, candles or water may be offered; the motive and ritual are local.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Serpentine body, scales, crest and often multiple heads. In the stone relief the serpent-like forms are intertwined with other aquatic beings; the precise identities of individual heads require site-specific confirmation. Figure 42, under Makara, shows Naga heads emerging from Makara mouths on a stair balustrade. Thai tradition names four Naga families: Virupaksa (golden), Erapatha (green), Chabbayaputta (rainbow) and Kanha-Gotama (black). A statue’s paint alone does not establish its family.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Naga column / Naga-wrapped pillar
+
+**เสานาค**
+
+sao nākh • Architectural serpent • Vertical sacred marker
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261221_153525.jpg" target="_blank">
+      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top." src="images/User_20261221_153525.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 56. Blue-and-gold twin <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> forms intertwined up a column, framing zodiac animal medallions, with a peacock on top.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261224_113322.jpg" target="_blank">
+      <img alt="Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai." src="images/User_20261224_113322.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 57. Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Naga imagery is rooted in South Asian religious traditions and was adopted throughout mainland Southeast Asian Buddhist art. In Thai and Lanna architecture the serpent may be rendered as a balustrade, roof ornament, column wrapping or freestanding vertical composition. The tall pair of coiling serpents in the photograph is best described as a Naga column or Naga-wrapped pillar; the precise local architectural term may vary.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** The ascending serpent evokes water, protection and the linking of earthly and celestial realms. Its vertical movement can also suggest a guarded axis rising toward the sacred roof or sky.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** An ornamental and symbolic architectural marker. Unlike a stair balustrade, which guides movement along a passage, a vertical Naga-wrapped post marks a shrine or entrance and draws the eye upward. Its vertical form can suggest ascent, but a cosmic-axis interpretation should be treated as an architectural reading unless local documentation confirms it.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Look for a sinuous scaled body coiling around a tall shaft, often with a crest or head at the top. In the photograph two golden serpents intertwine against blue inlay around medallions of zodiac animals; the image is a clear example of a Naga-form column, though its exact dedication is not established by the photograph alone.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## Sacred birds
+
+### Garuda / Krut
+
+**ครุฑ**
+
+khrut • Celestial bird-being • Divine vehicle
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Garudachmwchangkham0506.jpg" target="_blank">
+      <img alt="Standing golden winged figure, consistent with Garuda imagery. Photo: Wikimedia Commons." src="images/Garudachmwchangkham0506.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 58. Standing golden winged figure, consistent with <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> imagery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Garudachmwchangkham0506.jpg">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4845.jpg" target="_blank">
+      <img alt="Crouching Garuda with raised arms and mirror-inlaid wings." src="images/User_4845.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 59. Crouching <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> with raised arms and mirror-inlaid wings.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261217_111731.jpg" target="_blank">
+      <img alt="Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display." src="images/User_20261217_111731.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 60. Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Garuda comes from Indian Hindu and Buddhist traditions and entered Thai art through centuries of religious and royal exchange. The Thai Fine Arts Department documents Garuda in Dvaravati-period material and later temple and palace art. In the Himmapan tradition he is also called Suban (สุบรรณ).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Power, speed, sovereignty and the sky. In Hindu tradition Garuda is Vishnu's vehicle and the traditional adversary of the Naga, creating a symbolic sky-water polarity. He is portrayed as immensely strong, swift and intelligent, and proof against weapons.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Appears in temple decoration, royal imagery and state emblems. In Hindu tradition Garuda is Vishnu's vehicle and the traditional adversary of Naga; in Buddhist settings he may belong to a celestial or protective programme. A decorative Garuda is not automatically an independent object of worship.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Human-bird hybrid with wings, beak and talons, sometimes with a human face and bird body elements. The golden winged figure is consistent with a Garuda-type image.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Chofa
+
+**ช่อฟ้า**
+
+čhǭ fā • Roof finial • Bird-like form
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261218_144344.jpg" target="_blank">
+      <img alt="Three gilded chofa with bells above white roof ornaments." src="images/User_20261218_144344.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 61. Three gilded <a href="https://en.wikipedia.org/wiki/Chofa">chofa</a> with bells above white roof ornaments.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The slender finial at the peak of a Thai temple roof ([Chofa](https://en.wikipedia.org/wiki/Chofa)). Its shape varies by region and temple.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Often read as the beak and head of Garuda, or as a Hongsa. Raising the chofa completes a new hall and is an occasion for merit-making.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Crowns the gable ends of an ordination or assembly hall. Raising a chofa is part of the consecration and completion of a new building and may be accompanied by communal merit-making; the finial itself is not normally a petitionary shrine.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A tall, curving, gilded neck with a hooked beak, here with a small bell hanging from it. The blade-like bai raka along the gable and the upturned hang hong at its lower ends evoke Naga and Garuda forms.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Hongsa / Hamsa
+
+**หงส์**
+
+hong • Sacred bird • Auspicious finial
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261222_131034.jpg" target="_blank">
+      <img alt="White Hongsa with a crested head and a fan tail set with coloured mirror inlay." src="images/User_20261222_131034.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 62. White <a href="https://en.wikipedia.org/wiki/Hamsa_(bird)">Hongsa</a> with a crested head and a fan tail set with coloured mirror inlay.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The Hamsa is an Indic sacred bird motif, while Hongsa imagery in mainland Southeast Asia is especially associated with Mon and Burmese traditions. It entered Northern Thai visual culture through long-standing regional exchange.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Auspiciousness, purity, discernment and elevated spiritual movement. In some temple settings a Hongsa bell clapper is understood to carry prayers upward when moved by the wind.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Appears on roof ridges, poles, temple bells and architectural finials. Its high placement marks sacred architecture; it is usually an auspicious ornament rather than an independent object of worship. Hongsa figures (หงส์) also appeared among the animals of Ayutthaya-period royal funeral processions.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Usually a swan- or goose-like bird with a long neck and ornamental tail. The elephant-headed finial in Figure 63 is a different bird, the Nok Hatsadiling (next entry).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Nok Hatsadiling
+
+**นกหัสดีลิงค์**
+
+nok hatsadīling • Elephant-headed bird • Himmapan creature
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg" target="_blank">
+      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yot. Photo: Wikimedia Commons." src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 63. Gilded <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a> roof finial, Wat Chet Yot. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.JPG">Wikimedia Commons</a>.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Li_Lamphun_Hatsadiling_Lamp.jpg" target="_blank">
+      <img alt="Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025." src="images/Li_Lamphun_Hatsadiling_Lamp.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 64. <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a>, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025.
+  </div>
+</div>
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/Chan_Kusalo_cremation_11.jpg" target="_blank">
+      <img alt="Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0." src="images/Chan_Kusalo_cremation_11.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 65. Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, <a href="https://commons.wikimedia.org/wiki/File:Chan_Kusalo_cremation_11.jpg">Wikimedia Commons</a>, CC BY-SA 3.0.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A powerful Himmapan bird with an elephant's head and trunk and a bird's body, traditionally said to have the strength of five elephants. Three funeral legends describe it carrying a virtuous dead person from Uttarakuru, carrying King Udena's mother to Himavanta, or receiving her body in a bird-shaped bier. A Hariphunchai foundation legend also has a hermit use it to fetch a conch from the sea. Their shared theme is the bird as a carrier across space.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Strength and passage between worlds. A present-day belief that the bird guides the deceased to heaven is recorded in Northern Thai funerary studies; the older legends do not all name Mount Sumeru as its destination.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** It appears as a roof finial, but its most distinctive Lanna role is funerary: a pavilion (**prasat sop**) carrying the deceased is placed on the bird's back, so bird and pavilion become both vehicle and pyre and are burned with the body. In older **poi lo** processions, communities hauled the structure to the cremation ground; participation could be an act of merit-making. Today these large structures are usually assembled at the cremation site and are chiefly associated with senior monks and revered **khruba**. See the comparative study by [Arkarapotiwong (2026)](https://doi.org/10.3390/arts15120294) and Hall (2014).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A bird body with an elephant's head, trunk and tusks, as in Figures 63–64. Do not confuse the small roof finial with the much larger funerary vehicle and pavilion. See the [appendix](#app-funerary) for the funerary practice.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+### Peacock
+
+**นกยูง**
+
+nok yung • Auspicious bird • Ornament
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_4584.jpg" target="_blank">
+      <img alt="Peacock-like finial atop an ornamental post." src="images/User_4584.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 66. <a href="https://en.wikipedia.org/wiki/Peafowl">Peacock</a>-like finial atop an ornamental post.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The peacock is a widespread South and Southeast Asian auspicious bird. In Thai and Lanna ornament it appears in decorative and sometimes celestial contexts, but its meaning depends on the specific temple and composition.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Beauty, splendour, renewal and auspicious display. These associations should be treated as broad symbolic readings rather than a fixed doctrinal meaning.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** May decorate pillars, roof ornaments, banners or sacred precincts. In the photograph it is a small bird ornament atop a post; there is no evidence here of an independent shrine or offering practice.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible at the top of the ornamental post in the photograph; the photograph does not establish a more specific ritual function.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## Sacred animals
+
+### The elephant as a symbol of the Buddha
+
+**ช้าง**
+
+chāng • Sacred animal • Emblem of the Buddha
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261225_104046.jpg" target="_blank">
+      <img alt="Carved elephant with ceremonial dress beside Buddha images." src="images/User_20261225_104046.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 67. Carved elephant with ceremonial dress beside Buddha images.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** In the Buddha’s birth story Queen Maya dreams that a white elephant enters her side, so the elephant recalls his conception. <br> **Sri Lankan connections.** At the [Kandy Esala Perahera](https://en.wikipedia.org/wiki/Kandy_Esala_Perahera) a tusker carries a casket representing the Buddha’s Tooth Relic, and elephants remain prominent in Sri Lankan Buddhist processions ([elephant lore](https://lankalibrary.com/myths/elephant.htm)). Lanna also received Theravada ordination lineages from Lanka.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Purity, gentle strength, steadiness and a disciplined mind.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Placed beside Buddha images and relics as an act of homage; in processions it bears what is most sacred.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A carved elephant with a decorated headcloth and back cloth, standing before images of the Buddha.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## Calendar animals
+
+### Twelve-year zodiac animals
+
+**สิบสองนักษัตร**
+
+sip-sǭng naksat • Calendrical system • Pilgrimage and merit
+
+<div class="figure">
+  <div class="figure-body">
+    <a href="images/User_20261223_120737.jpg" target="_blank">
+      <img alt="Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong is the pilgrimage temple." src="images/User_20261223_120737.jpg">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 68. Gilded <a href="https://en.wikipedia.org/wiki/Rat_(zodiac)">rats</a> in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong is the pilgrimage temple.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** The twelve-animal cycle spread across East and Southeast Asia and was integrated into Thai and Lanna calendrical practice. Local ordering and animal forms may vary by region and temple.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Cycles of time, birth-year identity and the relationship between an individual and the sacred calendar.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** In Northern Thai **twelve-year chedi** pilgrimage traditions, a person's birth-year animal is associated with a particular sacred stupa. Visiting the assigned chedi, paying respect and making offerings are acts of merit-making intended to bring auspiciousness and spiritual well-being. Associations and lists can vary by regional tradition; this is not simply a request for luck from the animal itself.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Look for a sequence of twelve animal emblems in reliefs, chedi bases or shrine precincts. The rats in the photograph show one of the twelve animals, not the full series.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+## How the figures work together
+
+Buddha images and the monks who preserved the teaching are the heart of devotion; other figures frame and protect the way to them. At a temple gate, paired lions or yaksha figures may announce a protected boundary. Along stairways, Naga balustrades and Makara mouths create a transition from the ordinary world into sacred space. High on roofs and pillars, Garuda, Hongsa and celestial beings lift the viewer's gaze. At shrines, Rahu and Thao Wessuwan are approached through devotional practices that differ from purely architectural guardianship.
+
+## Field identification: a careful method
+
+1. Record anatomy before naming: head, trunk, tusks, beak, wings, paws, tail and body shape.
+2. Read the placement: gate, stair, balustrade, roof, bell, shrine or mural.
+3. Look for relationships: Makara–Naga combinations, Garuda–Naga opposition, paired lions and guardian ensembles.
+4. Check local evidence: plaques, inscriptions, temple staff, custodians, artisans and local-language publications.
+5. Keep uncertainty visible. Mom, Makara and Hēra are distinct categories even when weathering makes a sculpture hard to read.
+
+## Appendix: further detail
+
+Additional detail on selected figures and practices.
+
+<a id="app-funerary"></a>
+
+### The Nok Hatsadiling in funerary practice
+
+Figure 65 shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
+
+In older **poi lo** (ปอยล้อ) processions, the structure rested on coconut-palm logs and was hauled by the community. A 1973 account near Mae Sariang records a tug-of-war in which participants said they gained merit; the researcher interpreted the pulling as a way of drawing out the deceased monk's merit. This is valuable evidence, but it is one documented account, not proof that every procession had the same meaning. Craftsmen could animate the bird from inside, turning its head, curling its trunk, flapping its ears, blinking its eyes and scattering puffed rice. Contemporary bird pyres are rarely hauled through streets; they are generally assembled at the cremation ground, and are chiefly commissioned for senior monks and revered **khruba**. The study's chronology traces the earliest recorded royal use to Queen Wisutthithewi's funeral in 1578, under Burmese suzerainty; this is the earliest recorded case, not proof that the custom originated then.
+
+<a id="app-alms"></a>
+
+### Peng Pud: the midnight alms-round
+
+**Name and date.** *Peng* (เป็ง) is the full moon and *Pud* (ปุ๊ด) is Wednesday. The alms-round is held only when the fifteenth day of the waxing moon falls on a Wednesday. That may happen once or twice in a year, or not at all.
+
+**Belief.** Phra Upakhut, an arahant with extraordinary powers, is believed to rise from the “navel of the ocean” (สะดือทะเล) on this night and go among people in the form of a novice. Giving him alms is hoped to bring blessing, good fortune and prosperity.
+
+**How it is observed.** In Chiang Mai a well-known gathering is at Wat Upakhut on Tha Phae Road, where people also pay respect to images of Upakhut. The night runs from Tuesday into Wednesday. Devotees bring rice, dry food and drinking water and wait in the temple and along the alms route. In 2026, on the night of 28–29 July, monks and novices chanted from about 22:00 and set out on their alms-round at midnight. Crowds were large and nearby roads were temporarily closed.
+
+**Background.** The custom is described as part of Lanna culture that blends Tai Lue practice, shaped by contact with Burma and southern China, with Shan culture.
+
+**Sources.** [The Standard (2026)](https://thestandard.co/peng-pud-midnight-alms-chiang-mai/); [Thai News Agency](https://tna.mcot.net/tna-180312); [Thairath](https://www.thairath.co.th/news/local/north/1524091); [Chiang Mai study of midnight alms](https://harrt.in.th/handle/123456789/5656); [research on Lanna monastic life](https://knowledge.uchicago.edu/nanna/record/1328).
+
+## Sources and further reading
+
+The links attached to individual entries provide focused further reading. The sources below are starting points; popular devotional practices are often shrine-specific, so local temple explanations should take precedence over generalisations.
+
+- [WatThai, Wat Umong](https://watthai.co/temples/wat-umong?lang=en)
+- [Wikipedia, Manussiha](https://en.wikipedia.org/wiki/Manussiha)
+- [Wikipedia, Kandy Esala Perahera](https://en.wikipedia.org/wiki/Kandy_Esala_Perahera)
+- [LankaLibrary, Elephant lore](https://lankalibrary.com/myths/elephant.htm)
+- [Pantip, Wat Pha Lat visitor account](https://2g.pantip.com/cafe/blueplanet/topic/E12231983/E12231983.html)
+- Thailand Foundation, “Thai Mythical Creatures: Where to Find Them?” — <https://thailandfoundation.or.th/thai-mythical-creatures-where-to-find-them/>
+- Chiang Mai University, “Sihuhata” — <https://accl.cmu.ac.th/Knowledge/details/2681>
+- Phra Siddhipong Visuddhivangso, “The Faith and Benefits of the Midnight Alms-Round in Muang District, Chiang Mai Province” — <https://harrt.in.th/handle/123456789/5656>
+- “Making Monks, Making Men: The Role of Buddhist Monasticism in Shaping Northern Thai Identities” — <https://knowledge.uchicago.edu/nanna/record/1328>
+- Wikipedia, “Chofa” — <https://en.wikipedia.org/wiki/Chofa>
+- Prasirt Runra and Sukanya Sujachaya, “Tradition and Creativity of the Rahu Symbol in Buddhist Temples”, **Manusya** 22 (2019) — <https://digital.car.chula.ac.th/manusya/vol22/iss2/6/>
+- Asian Civilisations Museum, “Seated Phra Sangkachai” — <https://www.nhb.gov.sg/~/media/nhb/files/resources/publications/muse%20sg/bemuse_v5_issue1-vol5_issue1_battle_for_singapore.pdf>
+- Rebecca Hall, “Onward toward Heaven: Burning the Nok Hatsadiling”, Ars Orientalis 44 (2014) — <https://www.researchgate.net/publication/276444130_Onward_toward_Heaven_Burning_the_Nok_Hatsadiling>
+- Piyadech Arkarapotiwong, “Bringing Heaven Down, Carrying the Dead Up: The Phra Merumat and the Nok Hatsadiling as Ephemeral Funerary Art in Siam and Lanna”, **Arts** 15 (2026), 294 — <https://doi.org/10.3390/arts15120294>. See especially pp. 6–7 (cosmological comparison), 11–13 (Nok legends, structure and **poi lo**), and 15–18 (historical chronology and contemporary use).
+- Thanawat Taonoke, “Style and Origin of Upholders as Carrying Dwarfs at the Khlang Nai Archeological Site, Si Thep”, **IJAD** (2024) — <https://so07.tci-thaijo.org/index.php/ijad/article/download/5675/3902>
+- Wikipedia, “Mihintale” — <https://en.wikipedia.org/wiki/Mihintale>
+- “Artistic Connectivity between Amarāvatī and Sri Lanka” — <https://www.wisdomlib.org/history/essay/amaravati-art-study/d/doc1147548.html>
+- Khao Khlang Nai site information sign, Si Thep Historical Park.
+- Wikipedia, “Himavanta” — <https://en.wikipedia.org/wiki/Himavanta>
+- Fine Arts Department, Thailand, “Garuda” — <https://www.finearts.go.th/main/view/40440>
+- Chiang Mai University, Lanna Traditional House Museum, “Mom” (ตัวมอม) — <https://accl.cmu.ac.th/Knowledge/details/2549>
+- Phan Anh Tú, “The Signification of Naga in Thai Architectural and Sculptural Ornaments.”
+- Lamphun Provincial Government, “Wat Phra Yuen.”
+- MGR Online (2011), Thai-language visit to Wat Phra Yuen noting stucco Mom figures at an entrance stair — <https://mgronline.com/travel/detail/9540000124297>
+- [Hiram W. Woodward, “The Buddha’s Radiance”, Journal of the Siam Society 61.1 (1973)](https://thesiamsociety.org/wp-content/uploads/1973/03/JSS_061_1g_Woodward_BuddhasRadiance.pdf#page=2)
+- [Fine Arts Department, Buddha image terminology](https://finearts.go.th/storage/contents/2023/02/file/oXTU8RKfFytZh8iR4kl5hpbd3xOeCrJiJDsdhELK.pdf#page=57)
+- [Thai Archaeological Terminology Database, ประภาวลี](https://archaeology.sac.or.th/terminology/291)
+- [Thai Archaeological Terminology Database, ประภามณฑล](https://archaeology.sac.or.th/terminology/289)
+- [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm)
+- [Thailand Cultural Encyclopedia, lotus architectural elements](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=6077)
+- [Fine Arts Department, Lanna Buddha pedestal](https://www.finearts.go.th/storage/contents/BNnjF7rn86NcI1K0BGpBM0DxWxo31QYd7FIeE3H9.pdf#page=38)
+- [Chiang Mai National Museum, miniature chedi](https://www.finearts.go.th/chiangmaimuseum/categorie/general?dropdown_1=14&page=7)
+- [Thailand Cultural Encyclopedia, chedi in Northern Thailand](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=8834)
+- [Smarthistory, Thai Buddhist monasteries](https://smarthistory.org/thai-buddhist-monasteries/)
+- [Fine Arts Department, royal ceremonial vessels](https://www.finearts.go.th/storage/contents/2021/08/file/8K84nSwMcBH9aPxPTwWNzJFVXWOqUU3WuGIUL3wW.pdf#page=317)
+- [Vajirayana, พระเต้า and their ceremonial uses](https://vajirayana.org/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B4%E0%B8%9E%E0%B8%99%E0%B8%98%E0%B9%8C-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B9%80%E0%B8%98%E0%B8%AD-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%9E%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A0%E0%B8%9E%E0%B8%A4%E0%B8%92%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%99%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2)
+- [Penn Museum, elephant tusk carving 60-5-4](https://collections.penn.museum/collections/object/150161)
+- [Nan National Museum, Lanna altar platform](https://www.finearts.go.th/nanmuseum/view/47150-%E0%B9%81%E0%B8%97%E0%B9%88%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%8A%E0%B8%B5)
+- [Wikipedia, Jīvaka](https://en.wikipedia.org/wiki/J%C4%ABvaka)
+- [Insamian and Thitapanyo, Doctor Jīvaka Komārabhacca and the treatment of disease in Buddhism](https://so06.tci-thaijo.org/index.php/prij/article/download/243166/168824)
+- [THAILEX, Jivaka Komarabhacca](https://thailex.info/THAILEX/THAILEXENG/LEXICON/Jivaka%20Komarabhacca%20(%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%81%20%E0%B9%82%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%A0%E0%B8%B1%E0%B8%88%E0%B8%88%E0%B9%8C).htm)
+
+**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. Figure 1 is a supplied annotated illustration, not a documentary photograph of a named temple. The `User_….jpg` files are original photographs. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures 31 and 36 are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”.

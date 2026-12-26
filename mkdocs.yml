@@ -2,8 +2,20 @@ site_name: Thai and Lanna Temple Figures
 
 site_url: https://profound-labs.github.io/thai-and-lanna-temple-figures/
 
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - toc:
+      toc_depth: 3
+
 nav:
-  - Home: index.md
+  - Index: index.md
 
 theme:
   name: material
@@ -14,6 +26,7 @@ theme:
     # - navigation.tabs.sticky
     # - navigation.sections
     - navigation.expand
+    - toc.integrate
 
   palette:
     # Palette toggle for dark mode
