@@ -132,6 +132,10 @@ function placeMapClosestPoint(x, y, rect) {
 
 var PLACES_MAP_MAX_SCALE = 6;
 var PLACES_MAP_ZOOM_STEP = 1.5;
+var PLACES_MAP_IMAGE_ASPECT = 1051.164 / 1849.133;
+var PLACE_MAP_ASPECT = 4 / 3;
+var PLACE_MAP_CROP_WIDTH = 0.5708;
+var PLACE_MAP_CROP_HEIGHT = PLACE_MAP_CROP_WIDTH * PLACES_MAP_IMAGE_ASPECT / PLACE_MAP_ASPECT;
 
 function ensurePlacesMapMarkers(map, state) {
   if (state.markers) return true;
@@ -643,6 +647,106 @@ function setupPlacesMap(root) {
   });
 }
 
+function placeFigureName(figure) {
+  if (figure.dataset.name) return figure.dataset.name;
+  var image = figure.querySelector("img");
+  var source = image ? image.getAttribute("src") || "" : "";
+  var file = source.split("/").pop().replace(/\.[^.]+$/, "").replace(/-960px$/, "");
+  var thing = file.split(/-at-/)[0];
+  if (!thing) return figure.id.replace(/^figure-/, "");
+  return thing.split("-").map(function (part) {
+    return part.charAt(0).toUpperCase() + part.slice(1);
+  }).join(" ");
+}
+
+function setupPlaceFigures(root) {
+  var scope = root || document;
+  var figures = Array.prototype.slice.call(scope.querySelectorAll(".figure[data-place]"));
+  if (!figures.length) return;
+  var byPlace = {};
+  figures.forEach(function (figure) {
+    if (!figure.id) return;
+    figure.dataset.place.split(/\s+/).forEach(function (slug) {
+      if (!slug) return;
+      if (!byPlace[slug]) byPlace[slug] = [];
+      byPlace[slug].push(figure);
+    });
+  });
+  scope.querySelectorAll(".place").forEach(function (place) {
+    var existing = place.querySelector(".place-figures");
+    if (existing) existing.remove();
+    var slug = place.id.replace(/^place-/, "");
+    var matches = byPlace[slug];
+    if (!matches || !matches.length) return;
+    var list = document.createElement("p");
+    list.className = "place-figures";
+    var label = document.createElement("span");
+    label.className = "place-figures-label";
+    label.textContent = "Figures:";
+    list.appendChild(label);
+    matches.forEach(function (figure) {
+      var number = figure.id.replace(/^figure-/, "");
+      var name = placeFigureName(figure);
+      var link = document.createElement("a");
+      link.href = "#" + figure.id;
+      link.setAttribute("aria-label", "Figure " + number + ": " + name);
+      var numberSpan = document.createElement("span");
+      numberSpan.className = "place-figure-number";
+      numberSpan.textContent = number + ".";
+      link.appendChild(numberSpan);
+      link.appendChild(document.createTextNode(" " + name));
+      list.appendChild(link);
+    });
+    place.appendChild(list);
+  });
+}
+
+function setupPlaceMaps(root) {
+  var scope = root || document;
+  var mapSource = scope.querySelector(".places-map");
+  var sourceImage = mapSource ? mapSource.querySelector(".places-map-image") : null;
+  if (!mapSource || !sourceImage) return;
+  var north = parseFloat(mapSource.dataset.mapNorth);
+  var south = parseFloat(mapSource.dataset.mapSouth);
+  var west = parseFloat(mapSource.dataset.mapWest);
+  var east = parseFloat(mapSource.dataset.mapEast);
+  if (!isFinite(north) || !isFinite(south) || !isFinite(west) || !isFinite(east)) return;
+  var src = sourceImage.getAttribute("src");
+  if (!src) return;
+  scope.querySelectorAll(".place[data-lat][data-lon]").forEach(function (place) {
+    if (place.querySelector(".place-map")) return;
+    var lat = parseFloat(place.dataset.lat);
+    var lon = parseFloat(place.dataset.lon);
+    if (!isFinite(lat) || !isFinite(lon)) return;
+    var x = (lon - west) / (east - west);
+    var y = (north - lat) / (north - south);
+    if (x < 0 || x > 1 || y < 0 || y > 1) return;
+    var cropX = Math.max(0, Math.min(1 - PLACE_MAP_CROP_WIDTH, x - PLACE_MAP_CROP_WIDTH / 2));
+    var cropY = Math.max(0, Math.min(1 - PLACE_MAP_CROP_HEIGHT, y - PLACE_MAP_CROP_HEIGHT / 2));
+    var thumb = document.createElement("div");
+    thumb.className = "place-map";
+    thumb.setAttribute("role", "img");
+    thumb.setAttribute("aria-label", "Location of " + placeMapName(place));
+    var image = document.createElement("img");
+    image.className = "place-map-image";
+    image.src = src;
+    image.alt = "";
+    image.setAttribute("aria-hidden", "true");
+    image.draggable = false;
+    image.style.width = (100 / PLACE_MAP_CROP_WIDTH).toFixed(2) + "%";
+    image.style.transform =
+      "translate(" + (-cropX * 100).toFixed(2) + "%, " + (-cropY * 100).toFixed(2) + "%)";
+    var dot = document.createElement("span");
+    dot.className = "place-map-dot";
+    dot.style.left = ((x - cropX) / PLACE_MAP_CROP_WIDTH * 100).toFixed(2) + "%";
+    dot.style.top = ((y - cropY) / PLACE_MAP_CROP_HEIGHT * 100).toFixed(2) + "%";
+    thumb.appendChild(image);
+    thumb.appendChild(dot);
+    place.classList.add("has-map");
+    place.insertBefore(thumb, place.firstChild);
+  });
+}
+
 function setupNotes(root) {
   (root || document).querySelectorAll(".note-toggle").forEach(function (button) {
     if (button.dataset.bound) return;
@@ -661,16 +765,22 @@ if (typeof document$ !== "undefined") {
   document$.subscribe(function () {
     setupNotes(document);
     setupGallery(document);
+    setupPlaceFigures(document);
+    setupPlaceMaps(document);
     setupPlacesMap(document);
   });
 } else {
   document.addEventListener("DOMContentLoaded", function () {
     setupNotes(document);
     setupGallery(document);
+    setupPlaceFigures(document);
+    setupPlaceMaps(document);
     setupPlacesMap(document);
   });
   setupNotes(document);
   setupGallery(document);
+  setupPlaceFigures(document);
+  setupPlaceMaps(document);
   setupPlacesMap(document);
 }
 

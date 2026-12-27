@@ -14,9 +14,9 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
 - `docs/images/` — all photographs used by `docs/index.md` (83 files at the top level: 17 `-960px.jpg` display images and 16 `-orig.jpg` originals plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
-- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place list, dark-mode overrides.
-- `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, and interactive Places map (zoom, pan, labels, clickable markers).
-- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=9` cache-buster), `attr_list` and `md_in_html`.
+- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
+- `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
+- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=13` cache-buster), `attr_list` and `md_in_html`.
 - `Makefile` — production build goes to `../thai-and-lanna-temple-figures_gh-pages/`.
 - `incoming/` — local-only staging for unprocessed photos; gitignored and should be emptied after processing. Never commit it.
 
@@ -139,8 +139,8 @@ Markup for each note:
 
 ## JavaScript, caching, and browser checks
 
-- `docs/javascripts/extra.js` handles note toggles, gallery masonry/toggle, and the interactive Places map (markers, labels, zoom, pan, and controls). Place links and map marker/label links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
-- `mkdocs.yml` loads `javascripts/extra.js?v=9` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
+- `docs/javascripts/extra.js` handles note toggles, gallery masonry/toggle, place figure lists, and the interactive Places map (markers, labels, zoom, pan, and controls). Place links and map marker/label links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
+- `mkdocs.yml` loads `javascripts/extra.js?v=13` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
 - `mkdocs build --strict` and `node --check` do not prove interactive behavior. This environment had no browser or jsdom; do not report click/drag/pinch/scroll behavior as verified without testing in a real browser. If a user reports stale behavior, inspect the built `<script src>` and browser cache/console before changing logic.
 - After JS changes, also run `node --check docs/javascripts/extra.js`; after CSS/JS changes, re-run the strict build and check that the built HTML has the current `?v=` URL.
 
@@ -156,9 +156,10 @@ Markup for each note:
 
 - Figure captions link place names with raw HTML `<a class="place-link" href="#place-…">Place</a>`. The `## Places` section at the end starts with the interactive map, then contains matching raw HTML `<div class="place" id="place-…">` blocks with `.place-name`, `.place-thai` (`lang="th"`), `.place-province`, and `.place-maps` (Google Maps link with `target="_blank" rel="noopener"`).
 - Place blocks are sorted by province (currently Chiang Mai → Lamphun → Sukhothai), alphabetically by place name within each province. Each `.place` carries `data-province`, `data-lat`, and `data-lon`; keep the visible `.place-province` text in sync with `data-province`.
-- Use the full official place name when linking and naming files; expand short place names in prose when linking (Dhammasati → Wat Pa Dhammasati; Haripunchai → Wat Phra That Haripunchai Woramahawihan; Phrathat → Wat Phrathat Duang Diao; Pha Lad → Wat Pha Lad).
+- Use the full official place name when linking and naming files; expand short place names in prose when linking (Dhammasanti → Wat Pa Dhammasanti; Haripunchai → Wat Phra That Haripunchai Woramahawihan; Phrathat → Wat Phrathat Duang Diao; Pha Lad → Wat Pha Lad).
 - Keep ids, link targets, and place spelling consistent. `Wat Pha Lat` was corrected to `Wat Pha Lad` in captions, alt text, and place blocks; check all occurrences when a place name changes.
 - Place links use a normal anchor jump to the matching `.place` div. Keep the ids and classes in sync; every `#place-…` link must resolve, and every `.place` block should be linked where relevant. `.place[id]` has `scroll-margin-top` for the sticky header.
+- Figures photographed at a listed place carry `data-place="<place-id-without-place-prefix>"` and a short `data-name="<thing>"` on the `.figure` div (e.g. `data-place="wat-pha-lad" data-name="Thep Phanom"` matches `id="place-wat-pha-lad"`). `setupPlaceFigures` in `extra.js` reads these attributes and appends a `.place-figures` paragraph to each matching `.place` block with compact native `#figure-N` links labelled as `N. <short name>` (e.g. `2. Buddha shrine`, `17. Thep Phanom`); keep the values aligned with the place ids, figure numbers, and captions.
 - Do **not** reintroduce the abandoned modal approach. A JS modal/overlay was tried and removed after clicks still failed/jumped for the user; native anchor links are the intended simple behavior. Styling for `.place-link` lives in `extra.css` only.
 
 ## Interactive Places map
@@ -209,9 +210,17 @@ Markup for each note:
 - Desktop/mouse/pen uses Pointer Events for drag pan and `wheel` for zoom (wheel only calls `preventDefault` when the zoom actually changes, so scrolling the page at scale 1 still works). Touch uses Touch Events for pinch zoom and pan; Pointer handlers ignore `pointerType === "touch"` to avoid double-handling. At scale 1 the map has `touch-action: pan-y` so single-finger vertical page scrolling works; when zoomed (`is-zoomed`) it switches to `touch-action: none` for custom pan/pinch. Do not set `touch-action: none` unconditionally — it blocks mobile page scrolling over the map. Do not bind both touch and pointer handlers to touch input.
 - Pointer drags are ignored when starting on `.places-map-controls`, `.places-map-label`, or `.places-map-dot`, so controls and native anchor links still work. Controls call `stopPropagation` on click. Panning uses pointer capture and rebases the gesture when a finger lifts from a pinch.
 - `extra.css` sizes the map with `width: min(100%, max(18rem, calc(78vh * 0.56846)))`; `0.56846` is the SVG aspect ratio (1051.164 / 1849.133). The image is `width: 100%; height: auto; transform-origin: 0 0;`, and the overlay is `position: absolute; inset: 0;`. Do **not** replace this with `width: fit-content` plus a `max-height` image: the wrapper can end up wider than the rendered image and marker coordinates drift. If the SVG ratio changes, update this width calculation.
+- Each `.place` also gets a `.place-map` thumbnail from `setupPlaceMaps`: a 4:3 crop of the same SVG centred on the place, with a red `.place-map-dot` positioned from `data-lat`/`data-lon` and the same map bounds. `PLACE_MAP_CROP_WIDTH`/`PLACE_MAP_CROP_HEIGHT` in `extra.js` control the crop and must stay tied to the SVG aspect; `has-map` switches `.place` to the two-column layout with the map in the right column.
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: grab`/`grabbing`; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2026-12-27)
+
+- Place-linked figures carry `data-place` and `data-name`; `setupPlaceFigures` generates compact `N. Short name` links inside each `.place` block. Keep the short names aligned with captions and the place id slugs.
+- `setupPlaceMaps` generates the per-place 4:3 mini map and red dot from the existing Thailand SVG, map bounds, and each `.place`'s `data-lat`/`data-lon`; `has-map` adds the two-column place layout. These elements are JS-generated, so they do not appear in static built HTML.
+- The place name is **Wat Pa Dhammasanti** (not Dhammasati), including image filenames, `data-place`, and `#place-wat-pa-dhammasanti`.
+- Current JS cache-buster is `extra.js?v=13`. Visual/interactive checks for generated lists and maps still require a real browser.
 
 ## Git and staging hygiene
 
