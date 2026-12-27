@@ -12,8 +12,8 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (66 files).
-- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, dark-mode overrides.
+- `docs/images/` — all photographs used by `docs/index.md` (83 files).
+- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, place list, dark-mode overrides.
 - `docs/javascripts/extra.js` — toggles the `more...` / `less...` buttons on notes.
 - `mkdocs.yml` — Material theme, custom CSS/JS, `attr_list` and `md_in_html`.
 - `Makefile` — production build goes to `../thai-and-lanna-temple-figures_gh-pages/`.
@@ -36,8 +36,8 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 
 Always run `mkdocs build --strict` after changes and confirm:
 
-- 68 numbered figure frames (`.figure`) and captions remain.
-- 116 notes (`class="note"`) and 116 toggles remain.
+- 69 numbered figure frames (`.figure`) and captions remain.
+- 125 notes (`class="note"`) and 125 toggles remain.
 - All `src` / `href` image paths exist in `docs/images/`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
 
@@ -45,7 +45,8 @@ Always run `mkdocs build --strict` after changes and confirm:
 
 - Use relative image paths: `images/file.jpg`.
 - Do **not** use `/images/file.jpg`. `site_url` includes the `/thai-and-lanna-temple-figures/` project subpath; root-absolute paths break on GitHub Pages.
-- The same file can be reused: `Ministry_of_Defense_Thailand_5__2019_.jpg` is both the top cover image and Figure 34; `User_4584.jpg` is used for Figures 21 and 66.
+- New/processed photographs use paired names: `<thing>-at-<place>-960px.jpg` is displayed, and the figure link opens `<thing>-at-<place>-orig.jpg`. Add both files to `docs/images/`; originals copied from `incoming/` keep their original bytes. Resize new display copies with `imgp` (account for EXIF orientation if needed; existing display copies are max 960 px on the long edge).
+- The same file can be reused: `Ministry_of_Defense_Thailand_5__2019_.jpg` is both the cover image and Figure 34; `User_4584.jpg` is used for Figures 21 and 66.
 
 ## Figure frames
 
@@ -54,8 +55,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 ```html
 <div class="figure">
   <div class="figure-body">
-    <a href="images/file.jpg" target="_blank">
-      <img alt="Plain caption text without figure number" src="images/file.jpg">
+    <a href="images/file-orig.jpg" target="_blank">
+      <img alt="Plain caption text without figure number" src="images/file-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
@@ -66,8 +67,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 
 - Captions include the full `Figure N.` text; `alt` omits the figure number.
 - Links inside `.figure-caption` must be raw `<a href="...">` HTML. The `.figure` markup does **not** use `markdown="1"`, so Markdown link syntax there will not render.
-- Figure numbering is sequential 1–68 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
-- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–68 belong to entries.
+- Figure numbering is sequential 1–69 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
+- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–69 belong to entries.
 
 ## Entry structure
 
@@ -107,6 +108,7 @@ Markup for each note:
 - Material generates the table of contents from headings; there is no manual `[TOC]` block.
 - Pagination-specific wording was intentionally adapted for web, e.g. “One page per figure” became “Each entry is self-contained”; do not restore print-only language.
 - The appendix anchors are raw HTML `<a id="app-funerary"></a>` and `<a id="app-alms"></a>` before their `###` headings; internal links point to `#app-funerary` and `#app-alms`.
+- Figure captions link place names with `<a class="place-link" href="#place-…">Place</a>`. The `## Places` section at the end contains matching raw HTML `<div class="place" id="place-…">` blocks with English name, Thai name and Google Maps link. Place links use a normal anchor jump to the matching place div; keep the ids and classes in sync.
 
 ## Sources and links
 
