@@ -12,10 +12,11 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (83 files).
-- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, place list, dark-mode overrides.
-- `docs/javascripts/extra.js` — toggles the `more...` / `less...` buttons on notes.
-- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=3` cache-buster), `attr_list` and `md_in_html`.
+- `docs/images/` — all photographs used by `docs/index.md` (83 files at the top level: 17 `-960px.jpg` display images and 16 `-orig.jpg` originals plus Wikimedia-sourced photos).
+- `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
+- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place list, dark-mode overrides.
+- `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, and interactive Places map (zoom, pan, labels, clickable markers).
+- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=9` cache-buster), `attr_list` and `md_in_html`.
 - `Makefile` — production build goes to `../thai-and-lanna-temple-figures_gh-pages/`.
 - `incoming/` — local-only staging for unprocessed photos; gitignored and should be emptied after processing. Never commit it.
 
@@ -39,10 +40,32 @@ Always run `mkdocs build --strict` after changes and confirm:
 
 - 69 numbered figure frames (`.figure`) and captions remain.
 - 125 notes (`class="note"`) and 125 toggles remain.
-- 83 files in `docs/images/`: 17 `-960px.jpg` display images and 16 `-orig.jpg` originals.
+- 83 files at the top of `docs/images/`: 17 `-960px.jpg` display images and 16 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
 - 8 `.place` blocks and 17 `.place-link` links; every `#place-…` target resolves.
-- All `src` / `href` image paths exist in `docs/images/`.
+- All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
+- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 8 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
+- Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
+
+Do not run verification checks in parallel with `mkdocs build`; wait for the build to finish first or you can read stale output while MkDocs is cleaning/rebuilding the site directory.
+
+A quick post-build check for the interactive map and page counts:
+
+```bash
+python3 - <<'PY'
+from pathlib import Path
+import re
+h = Path("/data/data/com.termux/files/usr/tmp/opencode/site/index.html").read_text()
+print("figures", len(re.findall(r'class="figure"', h)))
+print("notes", len(re.findall(r'class="note"', h)))
+print("places", len(re.findall(r'class="place"', h)))
+print("map", h.count('class="places-map"'))
+print("map controls", re.findall(r'data-map-action="([^"]+)"', h))
+print("coords", len(re.findall(r'data-lat="[0-9.]+" data-lon="[0-9.]+"', h)))
+print("script", re.findall(r'javascripts/extra\.js\?v=\d+', h))
+print("svg copied", Path("/data/data/com.termux/files/usr/tmp/opencode/site/images/svg/Thailand_location_map.svg").exists())
+PY
+```
 
 ## Image paths
 
@@ -116,9 +139,10 @@ Markup for each note:
 
 ## JavaScript, caching, and browser checks
 
-- `docs/javascripts/extra.js` should only toggle note text. Place links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
-- `mkdocs.yml` loads `javascripts/extra.js?v=3` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
-- `mkdocs build --strict` and `node --check` do not prove interactive behavior. This environment had no browser or jsdom; do not report click/scroll behavior as verified without testing in a real browser. If a user reports stale behavior, inspect the built `<script src>` and browser cache/console before changing logic.
+- `docs/javascripts/extra.js` handles note toggles, gallery masonry/toggle, and the interactive Places map (markers, labels, zoom, pan, and controls). Place links and map marker/label links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
+- `mkdocs.yml` loads `javascripts/extra.js?v=9` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
+- `mkdocs build --strict` and `node --check` do not prove interactive behavior. This environment had no browser or jsdom; do not report click/drag/pinch/scroll behavior as verified without testing in a real browser. If a user reports stale behavior, inspect the built `<script src>` and browser cache/console before changing logic.
+- After JS changes, also run `node --check docs/javascripts/extra.js`; after CSS/JS changes, re-run the strict build and check that the built HTML has the current `?v=` URL.
 
 ## Special content decisions
 
@@ -130,11 +154,64 @@ Markup for each note:
 
 ## Place links and the Places section
 
-- Figure captions link place names with raw HTML `<a class="place-link" href="#place-…">Place</a>`. The `## Places` section at the end contains matching raw HTML `<div class="place" id="place-…">` blocks with `.place-name`, `.place-thai` (`lang="th"`), and `.place-maps` (Google Maps link with `target="_blank" rel="noopener"`).
+- Figure captions link place names with raw HTML `<a class="place-link" href="#place-…">Place</a>`. The `## Places` section at the end starts with the interactive map, then contains matching raw HTML `<div class="place" id="place-…">` blocks with `.place-name`, `.place-thai` (`lang="th"`), `.place-province`, and `.place-maps` (Google Maps link with `target="_blank" rel="noopener"`).
+- Place blocks are sorted by province (currently Chiang Mai → Lamphun → Sukhothai), alphabetically by place name within each province. Each `.place` carries `data-province`, `data-lat`, and `data-lon`; keep the visible `.place-province` text in sync with `data-province`.
 - Use the full official place name when linking and naming files; expand short place names in prose when linking (Dhammasati → Wat Pa Dhammasati; Haripunchai → Wat Phra That Haripunchai Woramahawihan; Phrathat → Wat Phrathat Duang Diao; Pha Lad → Wat Pha Lad).
 - Keep ids, link targets, and place spelling consistent. `Wat Pha Lat` was corrected to `Wat Pha Lad` in captions, alt text, and place blocks; check all occurrences when a place name changes.
-- Place links use a normal anchor jump to the matching `.place` div. Keep the ids and classes in sync; every `#place-…` link must resolve, and every `.place` block should be linked where relevant.
+- Place links use a normal anchor jump to the matching `.place` div. Keep the ids and classes in sync; every `#place-…` link must resolve, and every `.place` block should be linked where relevant. `.place[id]` has `scroll-margin-top` for the sticky header.
 - Do **not** reintroduce the abandoned modal approach. A JS modal/overlay was tried and removed after clicks still failed/jumped for the user; native anchor links are the intended simple behavior. Styling for `.place-link` lives in `extra.css` only.
+
+## Interactive Places map
+
+### Geographic data and coordinates
+
+- The map is `docs/images/svg/Thailand_location_map.svg`, taken from <https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg>. Its Commons description gives the geographic limits and projection: equirectangular, N/S stretching 103 %, N 20.6°, S 5.4°, W 97.1° E, E 106.0° E.
+- Bounds are stored on the map wrapper, not hardcoded in JS:
+
+```html
+<div class="places-map" role="group" aria-label="Interactive location map"
+     data-map-north="20.6" data-map-south="5.4" data-map-west="97.1" data-map-east="106.0">
+```
+
+- JS projects each place using `x = (lon - west) / (east - west) * width` and `y = (north - lat) / (north - south) * height`; keep those bounds in sync with the SVG if the map is ever replaced.
+- Coordinates live on each `.place` as decimal degrees, e.g. `data-lat="18.7888" data-lon="98.9860" data-province="Chiang Mai"`.
+- To resolve a place's coordinates from its Google Maps short link, follow the redirect with `curl -sIL <short-link>` and read the `!3d<lat>!4d<lon>` values in the final URL; some links omit these, so cross-check with Google search, Wikidata, or official place pages. Always confirm the province and use the full official place name for the id/data.
+- Verify coordinates fall inside the map bounds (5.4–20.6° N, 97.1–106.0° E) and that the dots land in the correct province visually where possible. Current places are all in upper/northern Thailand.
+
+### Markup and fallback structure
+
+- The map must stay at the beginning of `## Places`, before the `.place` divs. Keep raw HTML for the map wrapper, image, overlay, and controls; do not add blank lines inside the wrapper block.
+
+```html
+<div class="places-map" role="group" aria-label="Interactive location map" data-map-north="20.6" data-map-south="5.4" data-map-west="97.1" data-map-east="106.0">
+  <img class="places-map-image" src="images/svg/Thailand_location_map.svg" alt="Location map of Thailand with the guide’s places marked" draggable="false">
+  <div class="places-map-overlay"></div>
+  <div class="places-map-controls" role="group" aria-label="Map controls">
+    <button class="places-map-control" type="button" data-map-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="places-map-control" type="button" data-map-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="places-map-control places-map-control-labels" type="button" data-map-action="labels" aria-label="Hide place labels" aria-pressed="true" title="Hide place labels">Labels</button>
+    <button class="places-map-control places-map-control-reset" type="button" data-map-action="reset" aria-label="Reset map view" title="Reset map view">Reset</button>
+  </div>
+</div>
+<p class="places-map-credit">Map: <a href="https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg">Thailand location map</a> by NordNordWest, CC BY 3.0, via Wikimedia Commons.</p>
+```
+
+- Keep the map credit: the Commons map is CC BY 3.0 and requires attribution.
+- Controls are positioned at the **top-right** of the map. Keep the `data-map-action` values (`zoom-in`, `zoom-out`, `labels`, `reset`) because JS binds by those attributes.
+- The `Labels` button carries `aria-pressed="true"` initially; clicking it toggles `state.showLabels`, updates `aria-label`/`title` (“Hide place labels”/“Show place labels”), and hides/shows labels and leader lines while leaving red dots visible. Do not remove the pressed state or the dots.
+- Markers, names, and leader lines are generated by JS from the `.place[data-lat][data-lon]` blocks; they are not duplicated in the Markdown. Adding/removing a place only requires updating `.place` data and the map image; no manual marker HTML is needed.
+
+### JS/CSS architecture and interaction rules
+
+- `docs/javascripts/extra.js` keeps per-map state on the element as `map._placesMapState` (scale, tx, ty, showLabels, pointers, gesture, marker DOM references, bounds). Marker elements and cached label sizes are created once by `ensurePlacesMapMarkers`; `renderPlacesMap` updates transforms, positions, visibility, and leader lines without recreating DOM on every pan/zoom frame. Preserve this reuse for smooth mobile interaction.
+- Labels use collision-aware placement (`placeMapLabelPosition`) that avoids other labels and all dot rectangles, with leader lines (`placeMapClosestPoint`); hidden/offscreen markers are skipped and clipped by the map viewport. Dots are drawn on a higher layer (`z-index: 5`) than labels (`z-index: 3`) so a label can never obscure a dot; controls are above both (`z-index: 6`).
+- Zoom/pan state is clamped so the map cannot be dragged off the viewport (`clampPlacesMapState`) and scale stays between 1 and 6 (`PLACES_MAP_MAX_SCALE`). Zooming around buttons keeps the viewport center fixed; wheel/pointer zoom keeps the focal point fixed.
+- Desktop/mouse/pen uses Pointer Events for drag pan and `wheel` for zoom (wheel only calls `preventDefault` when the zoom actually changes, so scrolling the page at scale 1 still works). Touch uses Touch Events for pinch zoom and pan; Pointer handlers ignore `pointerType === "touch"` to avoid double-handling. At scale 1 the map has `touch-action: pan-y` so single-finger vertical page scrolling works; when zoomed (`is-zoomed`) it switches to `touch-action: none` for custom pan/pinch. Do not set `touch-action: none` unconditionally — it blocks mobile page scrolling over the map. Do not bind both touch and pointer handlers to touch input.
+- Pointer drags are ignored when starting on `.places-map-controls`, `.places-map-label`, or `.places-map-dot`, so controls and native anchor links still work. Controls call `stopPropagation` on click. Panning uses pointer capture and rebases the gesture when a finger lifts from a pinch.
+- `extra.css` sizes the map with `width: min(100%, max(18rem, calc(78vh * 0.56846)))`; `0.56846` is the SVG aspect ratio (1051.164 / 1849.133). The image is `width: 100%; height: auto; transform-origin: 0 0;`, and the overlay is `position: absolute; inset: 0;`. Do **not** replace this with `width: fit-content` plus a `max-height` image: the wrapper can end up wider than the rendered image and marker coordinates drift. If the SVG ratio changes, update this width calculation.
+- The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: grab`/`grabbing`; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
+- `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
+- After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
 
 ## Git and staging hygiene
 
@@ -161,5 +238,11 @@ Markup for each note:
 - Re-encoding or rotating the `-orig.jpg` original instead of leaving it byte-for-byte untouched; using `imgp -x 960` here (it fails; use `-x 960x960`); or trusting `imgp` to fix EXIF orientation.
 - Adding a figure mid-sequence without renumbering later figures and auditing `Figure N` prose references, or forgetting to add both `-960px.jpg` and `-orig.jpg`.
 - Reintroducing modal/click-interception behavior for `.place-link`; place links are plain anchors. Also do not misspell or mismatch `#place-…` ids and their `.place` blocks.
+- Forgetting to add the map SVG at `docs/images/svg/Thailand_location_map.svg`, using `/images/...`, or using wrong map bounds/projection so markers land outside Thailand.
+- Adding `.place` blocks without `data-province`/`data-lat`/`data-lon`, breaking province sort order, or forgetting to update `.place-province` when the province changes.
+- Using `width: fit-content` + `max-height` on the map/image (overlay drift), unconditionally setting `touch-action: none` (blocks mobile scrolling at scale 1), or binding both touch and pointer handlers to touch input (double handling/jumps).
+- Recreating map marker DOM on every pan/zoom frame (jank and lost focus), putting labels above dots, hiding dots when toggling labels off, or forgetting to hide leader lines with labels.
+- Starting a pan/zoom when the user clicks a control or marker/label link, or removing `stopPropagation`/`aria-pressed` from controls.
 - Editing `extra.js` without bumping the `?v=` cache-buster in `mkdocs.yml`, or claiming a browser fix from `mkdocs build --strict`/`node --check` alone.
+- Running post-build checks in parallel with `mkdocs build` and reading stale `site/` output; writing temporary logs to `/tmp` (not writable here); use `/data/data/com.termux/files/usr/tmp/opencode/` instead.
 - Staging or force-adding `incoming/` files, or committing generated `site/` output.

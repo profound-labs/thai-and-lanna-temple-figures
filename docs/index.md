@@ -2252,50 +2252,70 @@ The links attached to individual entries provide focused further reading. The so
 
 ## Places
 
-<div class="place" id="place-wat-chai-phrakiat">
+<div class="places-map" role="group" aria-label="Interactive location map" data-map-north="20.6" data-map-south="5.4" data-map-west="97.1" data-map-east="106.0">
+  <img class="places-map-image" src="images/svg/Thailand_location_map.svg" alt="Location map of Thailand with the guide’s places marked" draggable="false">
+  <div class="places-map-overlay"></div>
+  <div class="places-map-controls" role="group" aria-label="Map controls">
+    <button class="places-map-control" type="button" data-map-action="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+    <button class="places-map-control" type="button" data-map-action="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+    <button class="places-map-control places-map-control-labels" type="button" data-map-action="labels" aria-label="Hide place labels" aria-pressed="true" title="Hide place labels">Labels</button>
+    <button class="places-map-control places-map-control-reset" type="button" data-map-action="reset" aria-label="Reset map view" title="Reset map view">Reset</button>
+  </div>
+</div>
+<p class="places-map-credit">Map: <a href="https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg">Thailand location map</a> by NordNordWest, CC BY 3.0, via Wikimedia Commons.</p>
+
+<div class="place" id="place-wat-chai-phrakiat" data-province="Chiang Mai" data-lat="18.7888" data-lon="98.9860">
   <h3 class="place-name">Wat Chai Phrakiat</h3>
   <p class="place-thai" lang="th">วัดชัยพระเกียรติ</p>
+  <p class="place-province">Chiang Mai Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/JX5vMyNtbY6XkKYF9" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
-<div class="place" id="place-wat-pa-dhammasati">
+<div class="place" id="place-wat-pa-dhammasati" data-province="Chiang Mai" data-lat="18.7240" data-lon="98.8833">
   <h3 class="place-name">Wat Pa Dhammasati</h3>
   <p class="place-thai" lang="th">วัดป่าธรรมสันติ</p>
+  <p class="place-province">Chiang Mai Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/VN5deK9D2XyN1rS88" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
-<div class="place" id="place-wat-pa-khantitham">
+<div class="place" id="place-wat-pha-lad" data-province="Chiang Mai" data-lat="18.7994" data-lon="98.9341">
+  <h3 class="place-name">Wat Pha Lad</h3>
+  <p class="place-thai" lang="th">วัดผาลาด (สกิทาคามี)</p>
+  <p class="place-province">Chiang Mai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/8nNF3Q5gpbiZe3uu7" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-wat-pa-khantitham" data-province="Lamphun" data-lat="18.2952" data-lon="98.7995">
   <h3 class="place-name">Wat Pa Khantitham</h3>
   <p class="place-thai" lang="th">วัดป่าขันติธรรม</p>
+  <p class="place-province">Lamphun Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/YLUckCoUXzy2TYn9A" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
-<div class="place" id="place-wat-phra-that-haripunchai-woramahawihan">
-  <h3 class="place-name">Wat Phra That Haripunchai Woramahawihan</h3>
-  <p class="place-thai" lang="th">วัดพระธาตุหริภุญชัย วรมหาวิหาร</p>
-  <p class="place-maps"><a href="https://maps.app.goo.gl/GEGDR8ebUfANTTyw6" target="_blank" rel="noopener">Google Maps</a></p>
-</div>
-
-<div class="place" id="place-wat-phra-phutthabat-huai-tom">
+<div class="place" id="place-wat-phra-phutthabat-huai-tom" data-province="Lamphun" data-lat="17.7262" data-lon="98.9547">
   <h3 class="place-name">Wat Phra Phutthabat Huai Tom</h3>
   <p class="place-thai" lang="th">วัดพระพุทธบาทห้วยต้ม</p>
+  <p class="place-province">Lamphun Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/9mV3Bhq11HawsaWs6" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
-<div class="place" id="place-ramkhamhaeng-national-museum">
-  <h3 class="place-name">Ramkhamhaeng National Museum</h3>
-  <p class="place-thai" lang="th">พิพิธภัณฑสถานแห่งชาติรามคำแหง</p>
-  <p class="place-maps"><a href="https://maps.app.goo.gl/NQG8NduM8WbgnC6S8" target="_blank" rel="noopener">Google Maps</a></p>
+<div class="place" id="place-wat-phra-that-haripunchai-woramahawihan" data-province="Lamphun" data-lat="18.5774" data-lon="99.0082">
+  <h3 class="place-name">Wat Phra That Haripunchai Woramahawihan</h3>
+  <p class="place-thai" lang="th">วัดพระธาตุหริภุญชัย วรมหาวิหาร</p>
+  <p class="place-province">Lamphun Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/GEGDR8ebUfANTTyw6" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
-<div class="place" id="place-wat-phrathat-duang-diao">
+<div class="place" id="place-wat-phrathat-duang-diao" data-province="Lamphun" data-lat="17.7820" data-lon="98.9543">
   <h3 class="place-name">Wat Phrathat Duang Diao</h3>
   <p class="place-thai" lang="th">วัดพระธาตุดวงเดียว</p>
+  <p class="place-province">Lamphun Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/U4GXDKiA3xSWgrrU8" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
-<div class="place" id="place-wat-pha-lad">
-  <h3 class="place-name">Wat Pha Lad</h3>
-  <p class="place-thai" lang="th">วัดผาลาด (สกิทาคามี)</p>
-  <p class="place-maps"><a href="https://maps.app.goo.gl/8nNF3Q5gpbiZe3uu7" target="_blank" rel="noopener">Google Maps</a></p>
+<div class="place" id="place-ramkhamhaeng-national-museum" data-province="Sukhothai" data-lat="17.0178" data-lon="99.7077">
+  <h3 class="place-name">Ramkhamhaeng National Museum</h3>
+  <p class="place-thai" lang="th">พิพิธภัณฑสถานแห่งชาติรามคำแหง</p>
+  <p class="place-province">Sukhothai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/NQG8NduM8WbgnC6S8" target="_blank" rel="noopener">Google Maps</a></p>
 </div>

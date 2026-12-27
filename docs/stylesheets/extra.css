@@ -241,7 +241,176 @@
   background: rgba(164, 123, 61, 0.12);
 }
 
-/* Places list */
+/* Places map and list */
+
+.md-typeset .places-map {
+  position: relative;
+  display: block;
+  width: min(100%, max(18rem, calc(78vh * 0.56846)));
+  max-width: 100%;
+  margin: 1rem auto 0.35rem;
+  overflow: hidden;
+  line-height: 0;
+  background: #e0e0e0;
+  border: 1px solid rgba(118, 82, 37, 0.25);
+  border-radius: 0.3rem;
+  box-shadow: 0 1px 4px rgba(48, 44, 37, 0.18);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.md-typeset .places-map.is-zoomed {
+  touch-action: none;
+}
+
+.md-typeset .places-map.is-panning {
+  cursor: grabbing;
+}
+
+.md-typeset .places-map-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  transform-origin: 0 0;
+  -webkit-user-drag: none;
+}
+
+.md-typeset .places-map-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.md-typeset .places-map-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.md-typeset .places-map-leader {
+  fill: none;
+  stroke: rgba(180, 40, 40, 0.55);
+  stroke-width: 1;
+}
+
+.md-typeset .places-map-dot {
+  position: absolute;
+  z-index: 5;
+  width: 0.55rem;
+  height: 0.55rem;
+  background: #d32f2f;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(120, 10, 10, 0.35);
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+.md-typeset .places-map-dot:hover,
+.md-typeset .places-map-dot:focus-visible {
+  background: #8b1a1a;
+}
+
+.md-typeset .places-map-label {
+  position: absolute;
+  z-index: 3;
+  padding: 0.1rem 0.35rem;
+  color: #8b1a1a;
+  font-size: 0.62rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(180, 40, 40, 0.35);
+  border-radius: 0.2rem;
+  pointer-events: auto;
+}
+
+.md-typeset .places-map-label:hover,
+.md-typeset .places-map-label:focus-visible {
+  color: #fff;
+  background: #b3261e;
+  border-color: #b3261e;
+}
+
+.md-typeset .places-map-dot:focus-visible {
+  outline: 2px solid #a47b3d;
+  outline-offset: 2px;
+}
+
+.md-typeset .places-map-controls {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.35rem;
+  z-index: 6;
+  display: flex;
+  gap: 0.18rem;
+  pointer-events: auto;
+}
+
+.md-typeset .places-map-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.7rem;
+  height: 1.7rem;
+  margin: 0;
+  padding: 0 0.3rem;
+  color: #5c431e;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(118, 82, 37, 0.45);
+  border-radius: 0.2rem;
+  box-shadow: 0 1px 3px rgba(48, 44, 37, 0.22);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.md-typeset .places-map-control-labels,
+.md-typeset .places-map-control-reset {
+  padding: 0 0.32rem;
+  font-size: 0.54rem;
+  font-weight: 600;
+}
+
+.md-typeset .places-map-control[aria-pressed="true"] {
+  color: #fff;
+  background: #a47b3d;
+  border-color: #a47b3d;
+}
+
+.md-typeset .places-map-control:hover,
+.md-typeset .places-map-control:focus-visible {
+  color: #a47b3d;
+  background: #fff;
+  border-color: #a47b3d;
+}
+
+.md-typeset .places-map-control[aria-pressed="true"]:hover,
+.md-typeset .places-map-control[aria-pressed="true"]:focus-visible {
+  color: #fff;
+  background: #8c6630;
+  border-color: #8c6630;
+}
+
+.md-typeset .places-map-credit {
+  margin: 0 0 1.2rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.68rem;
+  line-height: 1.5;
+  text-align: center;
+}
 
 .md-typeset .place {
   margin: 0.8rem 0;
@@ -249,6 +418,10 @@
   background: rgba(164, 123, 61, 0.07);
   border: 1px solid rgba(118, 82, 37, 0.25);
   border-radius: 0.3rem;
+}
+
+.md-typeset .place[id] {
+  scroll-margin-top: 4.5rem;
 }
 
 .md-typeset .place .place-name {
@@ -263,6 +436,14 @@
   line-height: 1.5;
 }
 
+.md-typeset .place .place-province {
+  margin: 0.2rem 0 0;
+  color: #756b5c;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
 .md-typeset .place .place-maps {
   margin: 0.3rem 0 0;
   font-size: 0.72rem;
@@ -271,6 +452,10 @@
 [data-md-color-scheme="slate"] .md-typeset .place {
   background: rgba(164, 123, 61, 0.12);
   border-color: rgba(164, 123, 61, 0.35);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .place .place-province {
+  color: #b8ad9c;
 }
 
 @media screen and (max-width: 44.9375em) {
