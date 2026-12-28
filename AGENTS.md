@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (185 JPEG files at the top level: 50 `-960px.jpg` display images, 47 `-orig.jpg` originals, 69 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (209 JPEG files at the top level: 58 `-960px.jpg` display images, 55 `-orig.jpg` originals, 77 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -38,12 +38,12 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 
 Always run `mkdocs build --strict` after changes and confirm:
 
-- 69 numbered figure frames (`.figure`) and captions remain.
-- 129 notes (`class="note"`) and 129 toggles remain.
-- 185 JPEG files at the top of `docs/images/`: 50 `-960px.jpg` display images, 47 `-orig.jpg` originals, and 69 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 31 `.place` blocks and 65 `.place-link` links; every `#place-…` target resolves.
+- 77 numbered figure frames (`.figure`) and captions remain.
+- 153 notes (`class="note"`) and 153 toggles remain.
+- 209 JPEG files at the top of `docs/images/`: 58 `-960px.jpg` display images, 55 `-orig.jpg` originals, and 77 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 34 `.place` blocks and 73 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
-- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 31 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
+- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 34 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
 
@@ -216,6 +216,14 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: grab`/`grabbing`; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2026-12-28, later additions)
+
+- Processed 8 incoming photographs into paired `-orig.jpg`/`-960px.jpg` files with `-thumb.jpg` gallery thumbnails and emptied `incoming/`.
+- Added 6 entries: Nāga-protected Buddha in royal attire (Figure 7, Wat Tham Pakpiang), Kṣitigarbha Bodhisattva (Figure 8, Wat Umong Suan Putthatham), Guanyin (Figure 9, Wat Phra That Doi Wisutthaya), Phra Ruesi Ta Fai (Figure 10, Wat Phra That Doi Wisutthaya), Nang Kwak (Figure 31, Wat Tham Pakpiang), and Rooster memorial imagery (Figure 75, Wat Tham Pakpiang); added Upagupta at Wat Pa Dara Phirom (Figure 15) and the elephant-and-guardian figure at Wat Phra Phutthabat Tak Pha (Figure 74).
+- Added a new top-level `## Buddhas, bodhisattvas and sages` section before `## Venerable monks and disciples`; renumbered all figures 1–77, gallery items, and prose cross-references, including fixing multi-figure cross-references such as `Figures 33 and 34` and `Figures 36 and 41`.
+- Added 3 places: Wat Phra Phutthabat Tak Pha (Lamphun), Wat Tham Pakpiang (Chiang Mai), and Wat Umong Suan Putthatham (Chiang Mai); total 34 places, 73 `.place-link` links.
+- Added source references for the new subjects and updated AGENTS counts to 77 figures, 153 notes/toggles, 34 places, and 209 top-level JPEGs.
 
 ## Session notes (2026-12-28)
 
