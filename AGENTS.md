@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (83 files at the top level: 17 `-960px.jpg` display images and 16 `-orig.jpg` originals plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (98 files at the top level: 32 `-960px.jpg` display images and 29 `-orig.jpg` originals plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -39,11 +39,11 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 Always run `mkdocs build --strict` after changes and confirm:
 
 - 69 numbered figure frames (`.figure`) and captions remain.
-- 125 notes (`class="note"`) and 125 toggles remain.
-- 83 files at the top of `docs/images/`: 17 `-960px.jpg` display images and 16 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 8 `.place` blocks and 17 `.place-link` links; every `#place-…` target resolves.
+- 129 notes (`class="note"`) and 129 toggles remain.
+- 98 files at the top of `docs/images/`: 32 `-960px.jpg` display images and 29 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 19 `.place` blocks and 45 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
-- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 8 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
+- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 19 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
 
@@ -108,7 +108,7 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 
 ## Entry structure
 
-Each of the 29 shrine entries must keep this order:
+Each of the 30 shrine entries must keep this order:
 
 1. `### Title`
 2. `**Thai name**`
@@ -155,7 +155,7 @@ Markup for each note:
 ## Place links and the Places section
 
 - Figure captions link place names with raw HTML `<a class="place-link" href="#place-…">Place</a>`. The `## Places` section at the end starts with the interactive map, then contains matching raw HTML `<div class="place" id="place-…">` blocks with `.place-name`, `.place-thai` (`lang="th"`), `.place-province`, and `.place-maps` (Google Maps link with `target="_blank" rel="noopener"`).
-- Place blocks are sorted by province (currently Chiang Mai → Lamphun → Sukhothai), alphabetically by place name within each province. Each `.place` carries `data-province`, `data-lat`, and `data-lon`; keep the visible `.place-province` text in sync with `data-province`.
+- Place blocks are sorted by province (currently Bangkok → Chiang Mai → Lamphun → Nakhon Ratchasima → Sukhothai), alphabetically by place name within each province. Each `.place` carries `data-province`, `data-lat`, and `data-lon`; keep the visible `.place-province` text in sync with `data-province`.
 - Use the full official place name when linking and naming files; expand short place names in prose when linking (Dhammasanti → Wat Pa Dhammasanti; Haripunchai → Wat Phra That Haripunchai Woramahawihan; Phrathat → Wat Phrathat Duang Diao; Pha Lad → Wat Pha Lad).
 - Keep ids, link targets, and place spelling consistent. `Wat Pha Lat` was corrected to `Wat Pha Lad` in captions, alt text, and place blocks; check all occurrences when a place name changes.
 - Place links use a normal anchor jump to the matching `.place` div. Keep the ids and classes in sync; every `#place-…` link must resolve, and every `.place` block should be linked where relevant. `.place[id]` has `scroll-margin-top` for the sticky header.
@@ -214,6 +214,13 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: grab`/`grabbing`; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2026-12-28)
+
+- Processed 13 new photographs into paired `-orig.jpg`/`-960px.jpg` files (two source photos each serve two figures: `hongsa-at-wat-phra-phutthabat-pha-nam-orig.jpg` and `thao-wessuwan-at-wat-phra-yuen-orig.jpg`).
+- Added the Sacred tree (Hopea ferrea) entry as Figure 68 at Wat Loet Sawat (Khao Chan Ngam), Nakhon Ratchasima; total figures remain 69, notes 129.
+- Added 11 places: Wat Yan Nawa (Bangkok); Wat Chedi Luang, Wat Lok Moli, Wat Pa Dara Phirom Phra Aram Luang, Wat Phra That Doi Kham, Wat Phra That Si Chom Thong Worawihan, Wat Saen Mueang Ma Luang (Wat Hua Khuang), Wat Umong Mahathera Chan (Chiang Mai); Wat Phra Phutthabat Pha Nam, Wat Phra Yuen (Lamphun); Wat Loet Sawat (Khao Chan Ngam) (Nakhon Ratchasima).
+- Replaced old `User_*` images for Figures 8, 10, 13, 15, 18, 19, 20, 24, 25, 26, 27, 28, 61, 65 and 69; the gallery was regenerated from figure blocks.
 
 ## Session notes (2026-12-27)
 
