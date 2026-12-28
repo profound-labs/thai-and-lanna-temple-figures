@@ -169,16 +169,16 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">40. Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials.</span>
     </a>
     <a class="gallery-item" href="#figure-41">
-      <img alt="Naga emerging from Makara at a Lanna stair. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg">
-      <span class="gallery-desc">41. Naga emerging from Makara at a Lanna stair. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons.</span>
+      <img alt="Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg">
+      <span class="gallery-desc">41. Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-42">
-      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade." loading="lazy" src="images/User_4856.jpg">
-      <span class="gallery-desc">42. Multi-headed Naga emerging from a Makara on a gilded stair balustrade.</span>
+      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun." loading="lazy" src="images/naga-makara-at-khruba-si-wichai-museum-960px.jpg">
+      <span class="gallery-desc">42. Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-43">
-      <img alt="Naga stair rails issuing from Makara jaws, with kneeling Thep Phanom figures on the pillars behind." loading="lazy" src="images/User_20261220_131452.jpg">
-      <span class="gallery-desc">43. Naga stair rails issuing from Makara jaws, with kneeling Thep Phanom figures on the pillars behind.</span>
+      <img alt="Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai." loading="lazy" src="images/naga-makara-at-wat-phra-that-doi-wisutthaya-960px.jpg">
+      <span class="gallery-desc">43. Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-44">
       <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai." loading="lazy" src="images/User_20261217_104801_kala.jpg">
@@ -253,8 +253,8 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">61. White Hongsa with a crested head and a fan tail set with coloured mirror inlay, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-62">
-      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yot. Photo: Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg">
-      <span class="gallery-desc">62. Gilded Nok Hatsadiling roof finial, Wat Chet Yot. Photo: Wikimedia Commons.</span>
+      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg">
+      <span class="gallery-desc">62. Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-63">
       <img alt="Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025." loading="lazy" src="images/Li_Lamphun_Hatsadiling_Lamp.jpg">
@@ -1401,36 +1401,36 @@ mǭm • Lanna guardian • Composite beast
 
 makǭn • Aquatic composite • Architectural threshold
 
-<div class="figure" id="figure-41">
+<div class="figure" id="figure-41" data-place="wat-chet-yod" data-name="Naga and Makara">
   <div class="figure-body">
     <a href="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg" target="_blank">
-      <img alt="Naga emerging from Makara at a Lanna stair. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg">
+      <img alt="Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 41. Naga emerging from <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> at a Lanna stair. Photo: Takeaway, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.JPG">Wikimedia Commons</a>.
+    Figure 41. Naga emerging from <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> at a Lanna stair, <a class="place-link" href="#place-wat-chet-yod">Wat Chet Yod</a>, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.JPG">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-42">
+<div class="figure" id="figure-42" data-place="khruba-si-wichai-museum" data-name="Naga and Makara">
   <div class="figure-body">
-    <a href="images/User_4856.jpg" target="_blank">
-      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade." src="images/User_4856.jpg">
+    <a href="images/naga-makara-at-khruba-si-wichai-museum-orig.jpg" target="_blank">
+      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun." src="images/naga-makara-at-khruba-si-wichai-museum-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 42. Multi-headed <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> on a gilded stair balustrade.
+    Figure 42. Multi-headed <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> on a gilded stair balustrade, <a class="place-link" href="#place-khruba-si-wichai-museum">Khruba Si Wichai Museum</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-43">
+<div class="figure" id="figure-43" data-place="wat-phra-that-doi-wisutthaya" data-name="Naga and Makara">
   <div class="figure-body">
-    <a href="images/User_20261220_131452.jpg" target="_blank">
-      <img alt="Naga stair rails issuing from Makara jaws, with kneeling Thep Phanom figures on the pillars behind." src="images/User_20261220_131452.jpg">
+    <a href="images/naga-makara-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
+      <img alt="Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai." src="images/naga-makara-at-wat-phra-that-doi-wisutthaya-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 43. Naga stair rails issuing from Makara jaws, with kneeling Thep Phanom figures on the pillars behind.
+    Figure 43. Colourful <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> head on a brick stair balustrade, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1942,14 +1942,14 @@ hong • Sacred bird • Auspicious finial
 
 nok hatsadīling • Elephant-headed bird • Himmapan creature
 
-<div class="figure" id="figure-62">
+<div class="figure" id="figure-62" data-place="wat-chet-yod" data-name="Nok Hatsadiling finial">
   <div class="figure-body">
     <a href="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg" target="_blank">
-      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yot. Photo: Wikimedia Commons." src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg">
+      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons." src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 62. Gilded <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a> roof finial, Wat Chet Yot. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.JPG">Wikimedia Commons</a>.
+    Figure 62. Gilded <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a> roof finial, <a class="place-link" href="#place-wat-chet-yod">Wat Chet Yod</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.JPG">Wikimedia Commons</a>.
   </div>
 </div>
 
@@ -2337,6 +2337,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-maps"><a href="https://maps.app.goo.gl/DxcLbaBoBF3GCsdu9" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
+<div class="place" id="place-wat-chet-yod" data-province="Chiang Mai" data-lat="18.8091" data-lon="98.9722">
+  <h3 class="place-name">Wat Chet Yod</h3>
+  <p class="place-thai" lang="th">วัดเจ็ดยอด พระอารามหลวง</p>
+  <p class="place-province">Chiang Mai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/8SmCMNDQ2bSUsPjf6" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
 <div class="place" id="place-wat-lok-moli" data-province="Chiang Mai" data-lat="18.7962" data-lon="98.9827">
   <h3 class="place-name">Wat Lok Moli</h3>
   <p class="place-thai" lang="th">วัดโลกโมฬี</p>
@@ -2372,6 +2379,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-maps"><a href="https://maps.app.goo.gl/Cfec8aWRbWAL9ckh8" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
+<div class="place" id="place-wat-phra-that-doi-wisutthaya" data-province="Chiang Mai" data-lat="19.4349" data-lon="99.0446">
+  <h3 class="place-name">Wat Phra That Doi Wisutthaya</h3>
+  <p class="place-thai" lang="th">วัดพระธาตุดอยวิสุทธิญาณ</p>
+  <p class="place-province">Chiang Mai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/xG18kHq3xUgvi9rj7" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
 <div class="place" id="place-wat-phra-that-si-chom-thong-worawihan" data-province="Chiang Mai" data-lat="18.4210" data-lon="98.6790">
   <h3 class="place-name">Wat Phra That Si Chom Thong Worawihan</h3>
   <p class="place-thai" lang="th">วัดพระธาตุศรีจอมทองวรวิหาร</p>
@@ -2398,6 +2412,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-thai" lang="th">วัดพระแก้ว</p>
   <p class="place-province">Chiang Rai Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/zRZZzJQ7jcVmHSno7" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-khruba-si-wichai-museum" data-province="Lamphun" data-lat="18.1098" data-lon="98.8867">
+  <h3 class="place-name">Khruba Si Wichai Museum</h3>
+  <p class="place-thai" lang="th">พิพิธภัณฑ์ครูบาศรีวิชัย</p>
+  <p class="place-province">Lamphun Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/KxtH2a2LaaPNQmzQ6" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
 <div class="place" id="place-wat-pa-khantitham" data-province="Lamphun" data-lat="18.2952" data-lon="98.7995">
