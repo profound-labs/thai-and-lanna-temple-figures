@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (111 JPEG files at the top level: 46 `-960px.jpg` display images and 42 `-orig.jpg` originals plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (116 JPEG files at the top level: 50 `-960px.jpg` display images and 47 `-orig.jpg` originals plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -40,10 +40,10 @@ Always run `mkdocs build --strict` after changes and confirm:
 
 - 69 numbered figure frames (`.figure`) and captions remain.
 - 129 notes (`class="note"`) and 129 toggles remain.
-- 111 JPEG files at the top of `docs/images/`: 46 `-960px.jpg` display images and 42 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 27 `.place` blocks and 59 `.place-link` links; every `#place-…` target resolves.
+- 116 JPEG files at the top of `docs/images/`: 50 `-960px.jpg` display images and 47 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 31 `.place` blocks and 65 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
-- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 27 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
+- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 31 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
 
@@ -155,7 +155,7 @@ Markup for each note:
 ## Place links and the Places section
 
 - Figure captions link place names with raw HTML `<a class="place-link" href="#place-…">Place</a>`. The `## Places` section at the end starts with the interactive map, then contains matching raw HTML `<div class="place" id="place-…">` blocks with `.place-name`, `.place-thai` (`lang="th"`), `.place-province`, and `.place-maps` (Google Maps link with `target="_blank" rel="noopener"`).
-- Place blocks are sorted by province (currently Bangkok → Chiang Mai → Chiang Rai → Lamphun → Nakhon Ratchasima → Phetchabun → Sukhothai), alphabetically by place name within each province. Each `.place` carries `data-province`, `data-lat`, and `data-lon`; keep the visible `.place-province` text in sync with `data-province`.
+- Place blocks are sorted by province (currently Bangkok → Chiang Mai → Chiang Rai → Lamphun → Nakhon Ratchasima → Phetchabun → Sukhothai → Tak), alphabetically by place name within each province. Each `.place` carries `data-province`, `data-lat`, and `data-lon`; keep the visible `.place-province` text in sync with `data-province`.
 - Use the full official place name when linking and naming files; expand short place names in prose when linking (Dhammasanti → Wat Pa Dhammasanti; Haripunchai → Wat Phra That Haripunchai Woramahawihan; Phrathat → Wat Phrathat Duang Diao; Pha Lad → Wat Pha Lad).
 - Keep ids, link targets, and place spelling consistent. `Wat Pha Lat` was corrected to `Wat Pha Lad` in captions, alt text, and place blocks; check all occurrences when a place name changes.
 - Place links use a normal anchor jump to the matching `.place` div. Keep the ids and classes in sync; every `#place-…` link must resolve, and every `.place` block should be linked where relevant. `.place[id]` has `scroll-margin-top` for the sticky header.
@@ -217,6 +217,8 @@ Markup for each note:
 
 ## Session notes (2026-12-28)
 
+- Replaced Figures 52, 55, 58, 60 and 65 with paired originals and `-960px.jpg` displays: Figure 52 (`naga-balustrades-at-wat-chedi-luang`), 55 (`naga-column-at-wat-phra-yuen`), 58 (`garuda-at-wat-ban-pang-khruba-si-wichai`), 60 (`chofa-at-wat-pa-phawanaram`), and 65 (`peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang`); removed the replaced `User_4630.jpg`, `User_20261221_153525.jpg`, `User_4845.jpg`, `User_20261218_144344.jpg` and `peacock-finial-at-wat-phra-yuen-960px.jpg`, and emptied `incoming/`.
+- Linked Figures 51 and 57 to places and added 4 places: Wat Suthat Thepwararam (Bangkok), Wat Kan Thom Kumkam Phirom (Wat Chang Kham) (Chiang Mai), Wat Ban Pang - Khruba Si Wichai (Lamphun) and Wat Pa Phawanaram (Tak); added Wat Chedi Luang, Wat Phra Yuen and Wat Pa Dara Phirom links to replaced figures. Figures 51, 52, 55, 57, 58, 60 and 65 now carry `data-place`/`data-name` and place-linked captions; total 31 places, 65 `.place-link` links, 116 top-level image files (50 `-960px`, 47 `-orig`). Updated the Peacock notes for the new Figure 65 ornament.
 - Replaced the remaining `User_*` images for Figures 44–50 with paired originals and `-960px.jpg` displays: Figures 44 (`kala-at-ramkhamhaeng-national-museum`), 45 (`kala-arch-at-wat-lok-moli`), 46–47 (`kala-window-frame-at-wat-phantao`, `kala-window-frame-detail-at-wat-phantao`), 48 (`lion-face-door-knocker-at-wat-chedi-luang`), 49–50 (`stucco-bearers-at-si-thep-historical-park`; Figure 50 uses the shared original and `stucco-bearers-detail-at-si-thep-historical-park-960px.jpg`).
 - Added 2 places: Wat Phantao (Chiang Mai) and Si Thep Historical Park (Phetchabun). Figures 44–50 now carry `data-place`/`data-name` and place-linked captions; total 27 places, 59 `.place-link` links, 111 top-level image files.
 - Added Wat Chet Yod (Chiang Mai), Khruba Si Wichai Museum (Lamphun) and Wat Phra That Doi Wisutthaya (Chiang Mai), linking Figures 41, 62, 42 and 43; added paired photographs for Figures 42 (`naga-makara-at-khruba-si-wichai-museum`) and 43 (`naga-makara-at-wat-phra-that-doi-wisutthaya`), replacing `User_4856.jpg` and `User_20261220_131452.jpg`.

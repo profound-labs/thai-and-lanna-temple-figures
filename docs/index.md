@@ -209,12 +209,12 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">50. Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun.</span>
     </a>
     <a class="gallery-item" href="#figure-51">
-      <img alt="Stone relief of intertwined aquatic and serpent-like forms. Photo: Wikimedia Commons." loading="lazy" src="images/Wsuthatmakara0409.jpg">
-      <span class="gallery-desc">51. Stone relief of intertwined aquatic and serpent-like forms. Photo: Wikimedia Commons.</span>
+      <img alt="Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Wsuthatmakara0409.jpg">
+      <span class="gallery-desc">51. Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-52">
-      <img alt="Weathered guardian figures and stair ornaments in architectural context." loading="lazy" src="images/User_4630.jpg">
-      <span class="gallery-desc">52. Weathered guardian figures and stair ornaments in architectural context.</span>
+      <img alt="Weathered Naga balustrades beside the stair up the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai." loading="lazy" src="images/naga-balustrades-at-wat-chedi-luang-960px.jpg">
+      <span class="gallery-desc">52. Weathered Naga balustrades beside the stair of the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-53">
       <img alt="White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113940.jpg">
@@ -225,28 +225,28 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">54. Gilded and mirrored Naga emerging from a Makara head on a stair. Photographed at Wat Phrathat Duang Diao.</span>
     </a>
     <a class="gallery-item" href="#figure-55">
-      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top." loading="lazy" src="images/User_20261221_153525.jpg">
-      <span class="gallery-desc">55. Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top.</span>
+      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top and a golden Singha guardian on a brick pedestal beside it, Wat Phra Yuen, Lamphun." loading="lazy" src="images/naga-column-at-wat-phra-yuen-960px.jpg">
+      <span class="gallery-desc">55. Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top, beside a golden Singha guardian, Wat Phra Yuen, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-56">
       <img alt="Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113322.jpg">
       <span class="gallery-desc">56. Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-57">
-      <img alt="Standing golden winged figure, consistent with Garuda imagery. Photo: Wikimedia Commons." loading="lazy" src="images/Garudachmwchangkham0506.jpg">
-      <span class="gallery-desc">57. Standing golden winged figure, consistent with Garuda imagery. Photo: Wikimedia Commons.</span>
+      <img alt="Standing golden winged figure, consistent with Garuda imagery, at Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons." loading="lazy" src="images/Garudachmwchangkham0506.jpg">
+      <span class="gallery-desc">57. Standing golden winged figure, consistent with Garuda imagery, Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-58">
-      <img alt="Crouching Garuda with raised arms and mirror-inlaid wings." loading="lazy" src="images/User_4845.jpg">
-      <span class="gallery-desc">58. Crouching Garuda with raised arms and mirror-inlaid wings.</span>
+      <img alt="Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun." loading="lazy" src="images/garuda-at-wat-ban-pang-khruba-si-wichai-960px.jpg">
+      <span class="gallery-desc">58. Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-59">
       <img alt="Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display." loading="lazy" src="images/ceramic-garuda-at-ramkhamhaeng-national-museum-960px.jpg">
       <span class="gallery-desc">59. Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display. Ramkhamhaeng National Museum.</span>
     </a>
     <a class="gallery-item" href="#figure-60">
-      <img alt="Three gilded chofa with bells above white roof ornaments." loading="lazy" src="images/User_20261218_144344.jpg">
-      <span class="gallery-desc">60. Three gilded chofa with bells above white roof ornaments.</span>
+      <img alt="Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak." loading="lazy" src="images/chofa-at-wat-pa-phawanaram-960px.jpg">
+      <span class="gallery-desc">60. Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak.</span>
     </a>
     <a class="gallery-item" href="#figure-61">
       <img alt="White Hongsa with a crested head and a fan tail set with coloured mirror inlay." loading="lazy" src="images/hongsa-at-wat-phra-phutthabat-pha-nam-960px.jpg">
@@ -265,8 +265,8 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">64. Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0.</span>
     </a>
     <a class="gallery-item" href="#figure-65">
-      <img alt="Peacock-like finial atop an ornamental post." loading="lazy" src="images/peacock-finial-at-wat-phra-yuen-960px.jpg">
-      <span class="gallery-desc">65. Peacock-like finial atop an ornamental post, Wat Phra Yuen, Lamphun.</span>
+      <img alt="Gilded and purple peacock ornament with a fanned tail on a decorated pedestal before Buddha images, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai." loading="lazy" src="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-960px.jpg">
+      <span class="gallery-desc">65. Gilded peacock ornament with a fanned tail on a decorated pedestal, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-66">
       <img alt="Gilded peacock in the gable of a red wooden roof, with chofa finials, at Wat Pha Lad, Chiang Mai." loading="lazy" src="images/peacock-gable-at-wat-pha-lad-960px.jpg">
@@ -1649,25 +1649,25 @@ khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
 
 nākh / phayā nākh • Serpent • Water and threshold guardian
 
-<div class="figure" id="figure-51">
+<div class="figure" id="figure-51" data-place="wat-suthat-thepwararam" data-name="Stone relief">
   <div class="figure-body">
     <a href="images/Wsuthatmakara0409.jpg" target="_blank">
-      <img alt="Stone relief of intertwined aquatic and serpent-like forms. Photo: Wikimedia Commons." src="images/Wsuthatmakara0409.jpg">
+      <img alt="Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons." src="images/Wsuthatmakara0409.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 51. Stone relief of intertwined aquatic and <a href="https://en.wikipedia.org/wiki/N%C4%81ga">serpent-like</a> forms. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wsuthatmakara0409.jpg">Wikimedia Commons</a>.
+    Figure 51. Stone relief of intertwined aquatic and <a href="https://en.wikipedia.org/wiki/N%C4%81ga">serpent-like</a> forms, <a class="place-link" href="#place-wat-suthat-thepwararam">Wat Suthat Thepwararam</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wsuthatmakara0409.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-52">
+<div class="figure" id="figure-52" data-place="wat-chedi-luang" data-name="Naga balustrades">
   <div class="figure-body">
-    <a href="images/User_4630.jpg" target="_blank">
-      <img alt="Weathered guardian figures and stair ornaments in architectural context." src="images/User_4630.jpg">
+    <a href="images/naga-balustrades-at-wat-chedi-luang-orig.jpg" target="_blank">
+      <img alt="Weathered Naga balustrades beside the stair up the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai." src="images/naga-balustrades-at-wat-chedi-luang-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 52. Weathered <a href="https://en.wikipedia.org/wiki/Chinthe">guardian figures</a> and stair ornaments in architectural context.
+    Figure 52. Weathered <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> balustrades beside the stair of the great chedi, with elephant figures above, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1727,14 +1727,14 @@ nākh / phayā nākh • Serpent • Water and threshold guardian
 
 sao nākh • Architectural serpent • Vertical sacred marker
 
-<div class="figure" id="figure-55">
+<div class="figure" id="figure-55" data-place="wat-phra-yuen" data-name="Naga column">
   <div class="figure-body">
-    <a href="images/User_20261221_153525.jpg" target="_blank">
-      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top." src="images/User_20261221_153525.jpg">
+    <a href="images/naga-column-at-wat-phra-yuen-orig.jpg" target="_blank">
+      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top and a golden Singha guardian on a brick pedestal beside it, Wat Phra Yuen, Lamphun." src="images/naga-column-at-wat-phra-yuen-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 55. Blue-and-gold twin <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> forms intertwined up a column, framing zodiac animal medallions, with a peacock on top.
+    Figure 55. Blue-and-gold twin <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> forms intertwined up a column, framing zodiac animal medallions, with a peacock on top, beside a golden Singha guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun.
   </div>
 </div>
 
@@ -1785,25 +1785,25 @@ sao nākh • Architectural serpent • Vertical sacred marker
 
 khrut • Celestial bird-being • Divine vehicle
 
-<div class="figure" id="figure-57">
+<div class="figure" id="figure-57" data-place="wat-kan-thom-kumkam-phirom" data-name="Garuda">
   <div class="figure-body">
     <a href="images/Garudachmwchangkham0506.jpg" target="_blank">
-      <img alt="Standing golden winged figure, consistent with Garuda imagery. Photo: Wikimedia Commons." src="images/Garudachmwchangkham0506.jpg">
+      <img alt="Standing golden winged figure, consistent with Garuda imagery, at Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons." src="images/Garudachmwchangkham0506.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 57. Standing golden winged figure, consistent with <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> imagery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Garudachmwchangkham0506.jpg">Wikimedia Commons</a>.
+    Figure 57. Standing golden winged figure, consistent with <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> imagery, <a class="place-link" href="#place-wat-kan-thom-kumkam-phirom">Wat Kan Thom Kumkam Phirom (Wat Chang Kham)</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Garudachmwchangkham0506.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-58">
+<div class="figure" id="figure-58" data-place="wat-ban-pang-khruba-si-wichai" data-name="Garuda">
   <div class="figure-body">
-    <a href="images/User_4845.jpg" target="_blank">
-      <img alt="Crouching Garuda with raised arms and mirror-inlaid wings." src="images/User_4845.jpg">
+    <a href="images/garuda-at-wat-ban-pang-khruba-si-wichai-orig.jpg" target="_blank">
+      <img alt="Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun." src="images/garuda-at-wat-ban-pang-khruba-si-wichai-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 58. Crouching <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> with raised arms and mirror-inlaid wings.
+    Figure 58. Crouching <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> with raised arms and mirror-inlaid wings, <a class="place-link" href="#place-wat-ban-pang-khruba-si-wichai">Wat Ban Pang - Khruba Si Wichai</a>, Lamphun.
   </div>
 </div>
 
@@ -1852,14 +1852,14 @@ khrut • Celestial bird-being • Divine vehicle
 
 čhǭ fā • Roof finial • Bird-like form
 
-<div class="figure" id="figure-60">
+<div class="figure" id="figure-60" data-place="wat-pa-phawanaram" data-name="Chofa">
   <div class="figure-body">
-    <a href="images/User_20261218_144344.jpg" target="_blank">
-      <img alt="Three gilded chofa with bells above white roof ornaments." src="images/User_20261218_144344.jpg">
+    <a href="images/chofa-at-wat-pa-phawanaram-orig.jpg" target="_blank">
+      <img alt="Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak." src="images/chofa-at-wat-pa-phawanaram-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 60. Three gilded <a href="https://en.wikipedia.org/wiki/Chofa">chofa</a> with bells above white roof ornaments.
+    Figure 60. Three gilded <a href="https://en.wikipedia.org/wiki/Chofa">chofa</a> with bells above white roof ornaments, <a class="place-link" href="#place-wat-pa-phawanaram">Wat Pa Phawanaram</a>, Tak.
   </div>
 </div>
 
@@ -2009,14 +2009,14 @@ nok hatsadīling • Elephant-headed bird • Himmapan creature
 
 nok yung • Auspicious bird • Ornament
 
-<div class="figure" id="figure-65" data-place="wat-phra-yuen" data-name="Peacock finial">
+<div class="figure" id="figure-65" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Peacock ornament">
   <div class="figure-body">
-    <a href="images/thao-wessuwan-at-wat-phra-yuen-orig.jpg" target="_blank">
-      <img alt="Peacock-like finial atop an ornamental post." src="images/peacock-finial-at-wat-phra-yuen-960px.jpg">
+    <a href="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-orig.jpg" target="_blank">
+      <img alt="Gilded and purple peacock ornament with a fanned tail on a decorated pedestal before Buddha images, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai." src="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 65. <a href="https://en.wikipedia.org/wiki/Peafowl">Peacock</a>-like finial atop an ornamental post, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun.
+    Figure 65. Gilded <a href="https://en.wikipedia.org/wiki/Peafowl">peacock</a> ornament with a fanned tail on a decorated pedestal, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -2046,14 +2046,14 @@ nok yung • Auspicious bird • Ornament
 </div>
 
 <div class="note" markdown="1">
-**Role.** May decorate pillars, roof ornaments, banners or sacred precincts. In the photographs it appears both as a small bird ornament atop a post and in a roof-gable relief; there is no evidence here of an independent shrine or offering practice.
+**Role.** May decorate pillars, roof ornaments, banners or sacred precincts. In the photographs it appears both as a freestanding gilded ornament on a pedestal and in a roof-gable relief; there is no evidence here of an independent shrine or offering practice.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible at the top of the ornamental post in Figure 65 and in the roof gable in Figure 66; the photographs do not establish a more specific ritual function.
+**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible in the gilded ornament in Figure 65 and in the roof gable in Figure 66; the photographs do not establish a more specific ritual function.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2309,6 +2309,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-maps"><a href="https://www.google.com/maps?ll=13.751782,100.494222&amp;q=13.751782,100.494222&amp;hl=en&amp;t=m&amp;z=15" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
+<div class="place" id="place-wat-suthat-thepwararam" data-province="Bangkok" data-lat="13.7510" data-lon="100.5011">
+  <h3 class="place-name">Wat Suthat Thepwararam</h3>
+  <p class="place-thai" lang="th">วัดสุทัศนเทพวรารามราชวรมหาวิหาร</p>
+  <p class="place-province">Bangkok Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/KuEAjDURJoCVZxB57" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
 <div class="place" id="place-wat-yan-nawa" data-province="Bangkok" data-lat="13.7164" data-lon="100.5141">
   <h3 class="place-name">Wat Yan Nawa</h3>
   <p class="place-thai" lang="th">วัดยานนาวา</p>
@@ -2342,6 +2349,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-thai" lang="th">วัดเจ็ดยอด พระอารามหลวง</p>
   <p class="place-province">Chiang Mai Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/8SmCMNDQ2bSUsPjf6" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-wat-kan-thom-kumkam-phirom" data-province="Chiang Mai" data-lat="18.7479" data-lon="99.0019">
+  <h3 class="place-name">Wat Kan Thom Kumkam Phirom (Wat Chang Kham)</h3>
+  <p class="place-thai" lang="th">วัดกานโถมกุมกามภิรมณ์ (วัดช้างค้ำ)</p>
+  <p class="place-province">Chiang Mai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/BT6fgoUmsNwzoR9R8" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
 <div class="place" id="place-wat-lok-moli" data-province="Chiang Mai" data-lat="18.7962" data-lon="98.9827">
@@ -2428,6 +2442,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-maps"><a href="https://maps.app.goo.gl/KxtH2a2LaaPNQmzQ6" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
+<div class="place" id="place-wat-ban-pang-khruba-si-wichai" data-province="Lamphun" data-lat="18.1092" data-lon="98.8856">
+  <h3 class="place-name">Wat Ban Pang - Khruba Si Wichai</h3>
+  <p class="place-thai" lang="th">วัดบ้านปาง ครูบาศรีวิชัย</p>
+  <p class="place-province">Lamphun Province</p>
+  <p class="place-maps"><a href="https://www.google.com/maps?ll=18.109195,98.885553&amp;q=18.109195,98.885553&amp;hl=en&amp;t=m&amp;z=15" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
 <div class="place" id="place-wat-pa-khantitham" data-province="Lamphun" data-lat="18.2952" data-lon="98.7995">
   <h3 class="place-name">Wat Pa Khantitham</h3>
   <p class="place-thai" lang="th">วัดป่าขันติธรรม</p>
@@ -2489,4 +2510,11 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-thai" lang="th">พิพิธภัณฑสถานแห่งชาติรามคำแหง</p>
   <p class="place-province">Sukhothai Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/NQG8NduM8WbgnC6S8" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-wat-pa-phawanaram" data-province="Tak" data-lat="17.2399" data-lon="99.0418">
+  <h3 class="place-name">Wat Pa Phawanaram</h3>
+  <p class="place-thai" lang="th">วัดป่าภาวนาราม</p>
+  <p class="place-province">Tak Province</p>
+  <p class="place-maps"><a href="https://www.google.com/maps?ll=17.239941,99.041751&amp;q=17.239941,99.041751&amp;hl=en&amp;t=m&amp;z=15" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
