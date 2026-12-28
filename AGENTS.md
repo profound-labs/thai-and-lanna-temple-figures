@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (98 files at the top level: 32 `-960px.jpg` display images and 29 `-orig.jpg` originals plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (103 files at the top level: 37 `-960px.jpg` display images and 34 `-orig.jpg` originals plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -40,10 +40,10 @@ Always run `mkdocs build --strict` after changes and confirm:
 
 - 69 numbered figure frames (`.figure`) and captions remain.
 - 129 notes (`class="note"`) and 129 toggles remain.
-- 98 files at the top of `docs/images/`: 32 `-960px.jpg` display images and 29 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 19 `.place` blocks and 45 `.place-link` links; every `#place-…` target resolves.
+- 103 files at the top of `docs/images/`: 37 `-960px.jpg` display images and 34 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 22 `.place` blocks and 49 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
-- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 19 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
+- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 22 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
 
@@ -221,6 +221,8 @@ Markup for each note:
 - Added the Sacred tree (Hopea ferrea) entry as Figure 68 at Wat Loet Sawat (Khao Chan Ngam), Nakhon Ratchasima; total figures remain 69, notes 129.
 - Added 11 places: Wat Yan Nawa (Bangkok); Wat Chedi Luang, Wat Lok Moli, Wat Pa Dara Phirom Phra Aram Luang, Wat Phra That Doi Kham, Wat Phra That Si Chom Thong Worawihan, Wat Saen Mueang Ma Luang (Wat Hua Khuang), Wat Umong Mahathera Chan (Chiang Mai); Wat Phra Phutthabat Pha Nam, Wat Phra Yuen (Lamphun); Wat Loet Sawat (Khao Chan Ngam) (Nakhon Ratchasima).
 - Replaced old `User_*` images for Figures 8, 10, 13, 15, 18, 19, 20, 24, 25, 26, 27, 28, 61, 65 and 69; the gallery was regenerated from figure blocks.
+- Processed 5 more incoming photographs into paired files and replaced old `User_*` images: Figure 34 (`kochasi-at-wat-umong-mahathera-chan`), Figure 37 (`mom-pair-at-wat-lok-moli`), Figure 38 (`mom-at-mahamakut-buddhist-university-lanna-campus`), Figure 39 (`mom-pair-at-wat-phra-that-si-chom-thong-worawihan`) and Figure 40 (`mom-pair-at-wat-umong-mahathera-chan`).
+- Added 3 places: Ministry of Defence (Bangkok); Mahamakut Buddhist University, Lanna Campus (Chiang Mai); Wat Phra Kaew (Chiang Rai). Figures 33 and 36–39 now carry `data-place` and place-linked captions; Figure 36's Wikimedia source link was corrected.
 
 ## Session notes (2026-12-27)
 

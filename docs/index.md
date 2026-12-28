@@ -141,7 +141,7 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">33. Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-34">
-      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." loading="lazy" src="images/User_20261224_125309.jpg">
+      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." loading="lazy" src="images/kochasi-at-wat-umong-mahathera-chan-960px.jpg">
       <span class="gallery-desc">34. White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-35">
@@ -149,23 +149,23 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">35. Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.</span>
     </a>
     <a class="gallery-item" href="#figure-36">
-      <img alt="White Mom guardian crouching head-downward on a stair balustrade. Photo: Wikimedia Commons." loading="lazy" src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg">
-      <span class="gallery-desc">36. White Mom guardian crouching head-downward on a stair balustrade. Photo: Wikimedia Commons.</span>
+      <img alt="White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons." loading="lazy" src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg">
+      <span class="gallery-desc">36. White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-37">
-      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_112827.jpg">
+      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/mom-pair-at-wat-lok-moli-960px.jpg">
       <span class="gallery-desc">37. Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-38">
-      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance." loading="lazy" src="images/User_20261224_132217_guardian.jpg">
-      <span class="gallery-desc">38. White scaled stair guardian, probably Mom, at a viharn entrance.</span>
+      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai." loading="lazy" src="images/mom-at-mahamakut-buddhist-university-lanna-campus-960px.jpg">
+      <span class="gallery-desc">38. White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-39">
-      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond." loading="lazy" src="images/User_20261223_120640.jpg">
-      <span class="gallery-desc">39. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond.</span>
+      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai." loading="lazy" src="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-960px.jpg">
+      <span class="gallery-desc">39. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-40">
-      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." loading="lazy" src="images/User_20261224_124908.jpg">
+      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." loading="lazy" src="images/mom-pair-at-wat-umong-mahathera-chan-960px.jpg">
       <span class="gallery-desc">40. Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials.</span>
     </a>
     <a class="gallery-item" href="#figure-41">
@@ -1245,21 +1245,21 @@ manutsī • Guardian • Human-headed lion
 
 khotchasī • Composite guardian • Himmapan bestiary
 
-<div class="figure" id="figure-33">
+<div class="figure" id="figure-33" data-place="ministry-of-defence" data-name="Kochasi">
   <div class="figure-body">
     <a href="images/Ministry_of_Defense_Thailand_5__2019_.jpg" target="_blank">
       <img alt="Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons." src="images/Ministry_of_Defense_Thailand_5__2019_.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 33. Dark elephant-headed composite guardian; the <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi/Gajasimha</a> emblem at the Ministry of Defence, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Thailand_5_(2019).jpg">Wikimedia Commons</a>.
+    Figure 33. Dark elephant-headed composite guardian; the <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi/Gajasimha</a> emblem at the <a class="place-link" href="#place-ministry-of-defence">Ministry of Defence</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Thailand_5_(2019).jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
 <div class="figure" id="figure-34" data-place="wat-umong-mahathera-chan" data-name="Kochasi">
   <div class="figure-body">
-    <a href="images/User_20261224_125309.jpg" target="_blank">
-      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." src="images/User_20261224_125309.jpg">
+    <a href="images/kochasi-at-wat-umong-mahathera-chan-orig.jpg" target="_blank">
+      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." src="images/kochasi-at-wat-umong-mahathera-chan-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
@@ -1312,21 +1312,21 @@ khotchasī • Composite guardian • Himmapan bestiary
 
 mǭm • Lanna guardian • Composite beast
 
-<div class="figure" id="figure-36">
+<div class="figure" id="figure-36" data-place="wat-phra-kaew-chiang-rai" data-name="Mom">
   <div class="figure-body">
     <a href="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg" target="_blank">
-      <img alt="White Mom guardian crouching head-downward on a stair balustrade. Photo: Wikimedia Commons." src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg">
+      <img alt="White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons." src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 36. White Mom guardian crouching head-downward on a stair balustrade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mom_(%E0%B8%A1%E0%B8%AD%E0%B8%A1)_in_Wat_Phra_Kaeo_(Chiang_Rai,_2026)_-_IMG_01.jpg">Wikimedia Commons</a>.
+    Figure 36. White Mom guardian crouching head-downward on a stair balustrade at <a class="place-link" href="#place-wat-phra-kaew-chiang-rai">Wat Phra Kaew</a>, Chiang Rai. Photo: <a href="https://commons.wikimedia.org/wiki/Category:Mom_%28mythical_creature%29#/media/File:Mom_(%E0%B8%A1%E0%B8%AD%E0%B8%A1)_in_Wat_Phra_Kaeo,_Chiang_Rai_(2026)_-_IMG_01.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
 <div class="figure" id="figure-37" data-place="wat-lok-moli" data-name="Mom pair">
   <div class="figure-body">
-    <a href="images/User_20261224_112827.jpg" target="_blank">
-      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." src="images/User_20261224_112827.jpg">
+    <a href="images/mom-pair-at-wat-lok-moli-orig.jpg" target="_blank">
+      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." src="images/mom-pair-at-wat-lok-moli-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
@@ -1334,32 +1334,32 @@ mǭm • Lanna guardian • Composite beast
   </div>
 </div>
 
-<div class="figure" id="figure-38">
+<div class="figure" id="figure-38" data-place="mahamakut-buddhist-university-lanna-campus" data-name="Mom">
   <div class="figure-body">
-    <a href="images/User_20261224_132217_guardian.jpg" target="_blank">
-      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance." src="images/User_20261224_132217_guardian.jpg">
+    <a href="images/mom-at-mahamakut-buddhist-university-lanna-campus-orig.jpg" target="_blank">
+      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai." src="images/mom-at-mahamakut-buddhist-university-lanna-campus-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 38. White scaled stair guardian, probably Mom, at a viharn entrance.
+    Figure 38. White scaled stair guardian, probably Mom, at a viharn entrance, <a class="place-link" href="#place-mahamakut-buddhist-university-lanna-campus">Mahamakut Buddhist University, Lanna Campus</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-39">
+<div class="figure" id="figure-39" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Mom pair">
   <div class="figure-body">
-    <a href="images/User_20261223_120640.jpg" target="_blank">
-      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond." src="images/User_20261223_120640.jpg">
+    <a href="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-orig.jpg" target="_blank">
+      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai." src="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 39. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond.
+    Figure 39. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a>, Chiang Mai.
   </div>
 </div>
 
 <div class="figure" id="figure-40" data-place="wat-umong-mahathera-chan" data-name="Mom pair">
   <div class="figure-body">
-    <a href="images/User_20261224_124908.jpg" target="_blank">
-      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." src="images/User_20261224_124908.jpg">
+    <a href="images/mom-pair-at-wat-umong-mahathera-chan-orig.jpg" target="_blank">
+      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." src="images/mom-pair-at-wat-umong-mahathera-chan-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
@@ -2302,11 +2302,25 @@ The links attached to individual entries provide focused further reading. The so
 </div>
 <p class="places-map-credit">Map: <a href="https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg">Thailand location map</a> by NordNordWest, CC BY 3.0, via Wikimedia Commons.</p>
 
+<div class="place" id="place-ministry-of-defence" data-province="Bangkok" data-lat="13.7518" data-lon="100.4942">
+  <h3 class="place-name">Ministry of Defence</h3>
+  <p class="place-thai" lang="th">กระทรวงกลาโหม</p>
+  <p class="place-province">Bangkok Province</p>
+  <p class="place-maps"><a href="https://www.google.com/maps?ll=13.751782,100.494222&amp;q=13.751782,100.494222&amp;hl=en&amp;t=m&amp;z=15" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
 <div class="place" id="place-wat-yan-nawa" data-province="Bangkok" data-lat="13.7164" data-lon="100.5141">
   <h3 class="place-name">Wat Yan Nawa</h3>
   <p class="place-thai" lang="th">วัดยานนาวา</p>
   <p class="place-province">Bangkok Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/PZoMm6N8n9sLwzau9" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-mahamakut-buddhist-university-lanna-campus" data-province="Chiang Mai" data-lat="18.7872" data-lon="98.9877">
+  <h3 class="place-name">Mahamakut Buddhist University, Lanna Campus</h3>
+  <p class="place-thai" lang="th">มหาวิทยาลัยมหามกุฏราชวิทยาลัย วิทยาเขตล้านนา</p>
+  <p class="place-province">Chiang Mai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/MHXLdfPD63SYc8CR6" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
 <div class="place" id="place-wat-chai-phrakiat" data-province="Chiang Mai" data-lat="18.7888" data-lon="98.9860">
@@ -2377,6 +2391,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-thai" lang="th">วัดอุโมงค์มหาเถรจันทร์</p>
   <p class="place-province">Chiang Mai Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/kbK4F7Wk9NuZmzSo8" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-wat-phra-kaew-chiang-rai" data-province="Chiang Rai" data-lat="19.9117" data-lon="99.8277">
+  <h3 class="place-name">Wat Phra Kaew</h3>
+  <p class="place-thai" lang="th">วัดพระแก้ว</p>
+  <p class="place-province">Chiang Rai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/zRZZzJQ7jcVmHSno7" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
 <div class="place" id="place-wat-pa-khantitham" data-province="Lamphun" data-lat="18.2952" data-lon="98.7995">
