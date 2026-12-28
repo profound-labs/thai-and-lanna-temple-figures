@@ -729,6 +729,8 @@ function setupPlaceMaps(root) {
     thumb.setAttribute("aria-label", "Location of " + placeMapName(place));
     var image = document.createElement("img");
     image.className = "place-map-image";
+    image.loading = "lazy";
+    image.decoding = "async";
     image.src = src;
     image.alt = "";
     image.setAttribute("aria-hidden", "true");
