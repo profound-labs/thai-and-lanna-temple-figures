@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (116 JPEG files at the top level: 50 `-960px.jpg` display images and 47 `-orig.jpg` originals plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (185 JPEG files at the top level: 50 `-960px.jpg` display images, 47 `-orig.jpg` originals, 69 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -40,7 +40,7 @@ Always run `mkdocs build --strict` after changes and confirm:
 
 - 69 numbered figure frames (`.figure`) and captions remain.
 - 129 notes (`class="note"`) and 129 toggles remain.
-- 116 JPEG files at the top of `docs/images/`: 50 `-960px.jpg` display images and 47 `-orig.jpg` originals; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 185 JPEG files at the top of `docs/images/`: 50 `-960px.jpg` display images, 47 `-orig.jpg` originals, and 69 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
 - 31 `.place` blocks and 65 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
 - The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 31 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
@@ -101,7 +101,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 </div>
 ```
 
-- Every `<img>` in the gallery and figure frames must carry `loading="lazy"`, `decoding="async"`, and the display image's natural `width`/`height` (after EXIF orientation normalization) to avoid loading all photos at once and to reserve layout space. The one exception is the first visible gallery image, which uses `loading="eager" fetchpriority="high"` as the likely LCP image.
+- Every `<img>` in the gallery and figure frames must carry `loading="lazy"`, `decoding="async"`, and the image's natural `width`/`height` (after EXIF orientation normalization) to avoid loading all photos at once and to reserve layout space. The one exception is the first visible gallery image, which uses `loading="eager" fetchpriority="high"` as the likely LCP image.
+- Gallery images use dedicated `-thumb.jpg` files (long edge at most 320 px) derived from the figure display image; figure frames keep the full `-960px.jpg` (or original display) image. When replacing a figure photo, regenerate its gallery thumbnail as well and update the gallery `<img>` `src` and natural `width`/`height`.
 - Captions include the full `Figure N.` text; `alt` omits the figure number.
 - Links inside `.figure-caption` must be raw `<a href="...">` HTML. The `.figure` markup does **not** use `markdown="1"`, so Markdown link syntax there will not render.
 - Figure numbering is sequential 1–69 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
@@ -219,6 +220,7 @@ Markup for each note:
 ## Session notes (2026-12-28)
 
 - Added `loading="lazy"`, `decoding="async"`, and natural `width`/`height` to all 139 `<img>` tags in `docs/index.md`; the first gallery image is `loading="eager" fetchpriority="high"` for LCP. Per-place mini-map images are lazy/async in `extra.js`; cache-buster is `extra.js?v=14`.
+- Added 69 `-thumb.jpg` gallery thumbnails (max 320 px long edge, made with `imgp -x 320x320 -M 1x1 -e -q 80 -P`), and pointed the gallery `<img>` tags at them with matching natural dimensions; full figure frames still use `-960px.jpg`/originals. Updated gallery image counts in AGENTS.md to 185 top-level JPEGs.
 - Replaced Figures 52, 55, 58, 60 and 65 with paired originals and `-960px.jpg` displays: Figure 52 (`naga-balustrades-at-wat-chedi-luang`), 55 (`naga-column-at-wat-phra-yuen`), 58 (`garuda-at-wat-ban-pang-khruba-si-wichai`), 60 (`chofa-at-wat-pa-phawanaram`), and 65 (`peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang`); removed the replaced `User_4630.jpg`, `User_20261221_153525.jpg`, `User_4845.jpg`, `User_20261218_144344.jpg` and `peacock-finial-at-wat-phra-yuen-960px.jpg`, and emptied `incoming/`.
 - Linked Figures 51 and 57 to places and added 4 places: Wat Suthat Thepwararam (Bangkok), Wat Kan Thom Kumkam Phirom (Wat Chang Kham) (Chiang Mai), Wat Ban Pang - Khruba Si Wichai (Lamphun) and Wat Pa Phawanaram (Tak); added Wat Chedi Luang, Wat Phra Yuen and Wat Pa Dara Phirom links to replaced figures. Figures 51, 52, 55, 57, 58, 60 and 65 now carry `data-place`/`data-name` and place-linked captions; total 31 places, 65 `.place-link` links, 116 top-level image files (50 `-960px`, 47 `-orig`). Updated the Peacock notes for the new Figure 65 ornament.
 - Replaced the remaining `User_*` images for Figures 44–50 with paired originals and `-960px.jpg` displays: Figures 44 (`kala-at-ramkhamhaeng-national-museum`), 45 (`kala-arch-at-wat-lok-moli`), 46–47 (`kala-window-frame-at-wat-phantao`, `kala-window-frame-detail-at-wat-phantao`), 48 (`lion-face-door-knocker-at-wat-chedi-luang`), 49–50 (`stucco-bearers-at-si-thep-historical-park`; Figure 50 uses the shared original and `stucco-bearers-detail-at-si-thep-historical-park-960px.jpg`).
