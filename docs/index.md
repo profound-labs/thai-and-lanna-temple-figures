@@ -181,32 +181,32 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">43. Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-44">
-      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai." loading="lazy" src="images/User_20261217_104801_kala.jpg">
-      <span class="gallery-desc">44. Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai.</span>
+      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum." loading="lazy" src="images/kala-at-ramkhamhaeng-national-museum-960px.jpg">
+      <span class="gallery-desc">44. Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum, Sukhothai.</span>
     </a>
     <a class="gallery-item" href="#figure-45">
-      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113521.jpg">
+      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/kala-arch-at-wat-lok-moli-960px.jpg">
       <span class="gallery-desc">45. Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-46">
-      <img alt="Carved wooden window frame with a Kala in its pediment." loading="lazy" src="images/User_20261224_131018.jpg">
-      <span class="gallery-desc">46. Carved wooden window frame with a Kala in its pediment.</span>
+      <img alt="Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai." loading="lazy" src="images/kala-window-frame-at-wat-phantao-960px.jpg">
+      <span class="gallery-desc">46. Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-47">
-      <img alt="Detail of the pediment: Kala under arching Naga bodies." loading="lazy" src="images/User_20261224_131024.jpg">
-      <span class="gallery-desc">47. Detail of the pediment: Kala under arching Naga bodies.</span>
+      <img alt="Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai." loading="lazy" src="images/kala-window-frame-detail-at-wat-phantao-960px.jpg">
+      <span class="gallery-desc">47. Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-48">
-      <img alt="Brass beast-mask ring handle on a carved and gilded door." loading="lazy" src="images/User_20261224_133334.jpg">
-      <span class="gallery-desc">48. Brass beast-mask ring handle on a carved and gilded door.</span>
+      <img alt="Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai." loading="lazy" src="images/lion-face-door-knocker-at-wat-chedi-luang-960px.jpg">
+      <span class="gallery-desc">48. Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-49">
-      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep, Phetchabun." loading="lazy" src="images/User_20261215_142803.jpg">
-      <span class="gallery-desc">49. Stucco bearers on the base of Khao Khlang Nai, Si Thep, Phetchabun.</span>
+      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun." loading="lazy" src="images/stucco-bearers-at-si-thep-historical-park-960px.jpg">
+      <span class="gallery-desc">49. Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun.</span>
     </a>
     <a class="gallery-item" href="#figure-50">
-      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf." loading="lazy" src="images/User_20261215_142803_detail.jpg">
-      <span class="gallery-desc">50. Detail: elephant, animal-headed dwarf and human-headed dwarf.</span>
+      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun." loading="lazy" src="images/stucco-bearers-detail-at-si-thep-historical-park-960px.jpg">
+      <span class="gallery-desc">50. Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun.</span>
     </a>
     <a class="gallery-item" href="#figure-51">
       <img alt="Stone relief of intertwined aquatic and serpent-like forms. Photo: Wikimedia Commons." loading="lazy" src="images/Wsuthatmakara0409.jpg">
@@ -1468,21 +1468,21 @@ makǭn • Aquatic composite • Architectural threshold
 
 nā kān • Guardian face • Arches and lintels
 
-<div class="figure" id="figure-44">
+<div class="figure" id="figure-44" data-place="ramkhamhaeng-national-museum" data-name="Kala">
   <div class="figure-body">
-    <a href="images/User_20261217_104801_kala.jpg" target="_blank">
-      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai." src="images/User_20261217_104801_kala.jpg">
+    <a href="images/kala-at-ramkhamhaeng-national-museum-orig.jpg" target="_blank">
+      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum, Sukhothai." src="images/kala-at-ramkhamhaeng-national-museum-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 44. <a href="https://en.wikipedia.org/wiki/Kirtimukha">Kala (Kirtimukha)</a> with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai.
+    Figure 44. <a href="https://en.wikipedia.org/wiki/Kirtimukha">Kala (Kirtimukha)</a> with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai. Photographed at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>, Sukhothai.
   </div>
 </div>
 
 <div class="figure" id="figure-45" data-place="wat-lok-moli" data-name="Kala arch">
   <div class="figure-body">
-    <a href="images/User_20261224_113521.jpg" target="_blank">
-      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." src="images/User_20261224_113521.jpg">
+    <a href="images/kala-arch-at-wat-lok-moli-orig.jpg" target="_blank">
+      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." src="images/kala-arch-at-wat-lok-moli-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
@@ -1490,25 +1490,25 @@ nā kān • Guardian face • Arches and lintels
   </div>
 </div>
 
-<div class="figure" id="figure-46">
+<div class="figure" id="figure-46" data-place="wat-phantao" data-name="Kala window">
   <div class="figure-body">
-    <a href="images/User_20261224_131018.jpg" target="_blank">
-      <img alt="Carved wooden window frame with a Kala in its pediment." src="images/User_20261224_131018.jpg">
+    <a href="images/kala-window-frame-at-wat-phantao-orig.jpg" target="_blank">
+      <img alt="Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai." src="images/kala-window-frame-at-wat-phantao-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 46. Carved wooden window frame with a Kala in its pediment.
+    Figure 46. Carved wooden window frame with a Kala in its pediment, <a class="place-link" href="#place-wat-phantao">Wat Phantao</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-47">
+<div class="figure" id="figure-47" data-place="wat-phantao" data-name="Kala window detail">
   <div class="figure-body">
-    <a href="images/User_20261224_131024.jpg" target="_blank">
-      <img alt="Detail of the pediment: Kala under arching Naga bodies." src="images/User_20261224_131024.jpg">
+    <a href="images/kala-window-frame-detail-at-wat-phantao-orig.jpg" target="_blank">
+      <img alt="Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai." src="images/kala-window-frame-detail-at-wat-phantao-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 47. Detail of the pediment: Kala under arching Naga bodies.
+    Figure 47. Detail of the pediment: Kala under arching Naga bodies, <a class="place-link" href="#place-wat-phantao">Wat Phantao</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1546,14 +1546,14 @@ nā kān • Guardian face • Arches and lintels
 
 nā sing khāp hūang • Protective mask • Chinese-style fitting
 
-<div class="figure" id="figure-48">
+<div class="figure" id="figure-48" data-place="wat-chedi-luang" data-name="Lion-face knocker">
   <div class="figure-body">
-    <a href="images/User_20261224_133334.jpg" target="_blank">
-      <img alt="Brass beast-mask ring handle on a carved and gilded door." src="images/User_20261224_133334.jpg">
+    <a href="images/lion-face-door-knocker-at-wat-chedi-luang-orig.jpg" target="_blank">
+      <img alt="Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai." src="images/lion-face-door-knocker-at-wat-chedi-luang-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 48. Brass beast-mask ring handle on a carved and gilded door.
+    Figure 48. Brass beast-mask ring handle on a carved and gilded door, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1591,25 +1591,25 @@ nā sing khāp hūang • Protective mask • Chinese-style fitting
 
 khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
 
-<div class="figure" id="figure-49">
+<div class="figure" id="figure-49" data-place="si-thep-historical-park" data-name="Stucco bearers">
   <div class="figure-body">
-    <a href="images/User_20261215_142803.jpg" target="_blank">
-      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep, Phetchabun." src="images/User_20261215_142803.jpg">
+    <a href="images/stucco-bearers-at-si-thep-historical-park-orig.jpg" target="_blank">
+      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun." src="images/stucco-bearers-at-si-thep-historical-park-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 49. Stucco bearers on the base of <a href="https://en.wikipedia.org/wiki/Si_Thep_Historical_Park">Khao Khlang Nai</a>, Si Thep, Phetchabun.
+    Figure 49. Stucco bearers on the base of <a href="https://en.wikipedia.org/wiki/Si_Thep_Historical_Park">Khao Khlang Nai</a>, <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
   </div>
 </div>
 
-<div class="figure" id="figure-50">
+<div class="figure" id="figure-50" data-place="si-thep-historical-park" data-name="Stucco bearers detail">
   <div class="figure-body">
-    <a href="images/User_20261215_142803_detail.jpg" target="_blank">
-      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf." src="images/User_20261215_142803_detail.jpg">
+    <a href="images/stucco-bearers-at-si-thep-historical-park-orig.jpg" target="_blank">
+      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun." src="images/stucco-bearers-detail-at-si-thep-historical-park-960px.jpg">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 50. Detail: elephant, animal-headed dwarf and human-headed dwarf.
+    Figure 50. Detail: elephant, animal-headed dwarf and human-headed dwarf, <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
   </div>
 </div>
 
@@ -2372,6 +2372,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-maps"><a href="https://maps.app.goo.gl/8nNF3Q5gpbiZe3uu7" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
+<div class="place" id="place-wat-phantao" data-province="Chiang Mai" data-lat="18.7878" data-lon="98.9879">
+  <h3 class="place-name">Wat Phantao</h3>
+  <p class="place-thai" lang="th">วัดพันเตา</p>
+  <p class="place-province">Chiang Mai Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/y5izz4LwAhpwnkKF9" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
 <div class="place" id="place-wat-phra-that-doi-kham" data-province="Chiang Mai" data-lat="18.7576" data-lon="98.9176">
   <h3 class="place-name">Wat Phra That Doi Kham</h3>
   <p class="place-thai" lang="th">วัดพระธาตุดอยคำ</p>
@@ -2468,6 +2475,13 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-thai" lang="th">วัดเลิศสวัสดิ์ (เขาจันทน์งาม)</p>
   <p class="place-province">Nakhon Ratchasima Province</p>
   <p class="place-maps"><a href="https://maps.app.goo.gl/sh5TgMH4rHULwiCe8" target="_blank" rel="noopener">Google Maps</a></p>
+</div>
+
+<div class="place" id="place-si-thep-historical-park" data-province="Phetchabun" data-lat="15.4716" data-lon="101.1469">
+  <h3 class="place-name">Si Thep Historical Park</h3>
+  <p class="place-thai" lang="th">อุทยานประวัติศาสตร์ศรีเทพ</p>
+  <p class="place-province">Phetchabun Province</p>
+  <p class="place-maps"><a href="https://maps.app.goo.gl/xzW2zbPzgBKCZxQv8" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
 
 <div class="place" id="place-ramkhamhaeng-national-museum" data-province="Sukhothai" data-lat="17.0178" data-lon="99.7077">
