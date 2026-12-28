@@ -6,7 +6,7 @@ extra_css:
   - stylesheets/extra.css
 
 extra_javascript:
-  - javascripts/extra.js?v=13
+  - javascripts/extra.js?v=14
 
 markdown_extensions:
   - attr_list
