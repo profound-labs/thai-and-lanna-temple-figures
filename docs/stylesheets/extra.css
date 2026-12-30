@@ -301,7 +301,7 @@
   border: 1px solid rgba(118, 82, 37, 0.25);
   border-radius: 0.3rem;
   box-shadow: 0 1px 4px rgba(48, 44, 37, 0.18);
-  cursor: grab;
+  cursor: default;
   touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
@@ -309,6 +309,7 @@
 
 .md-typeset .places-map.is-zoomed {
   touch-action: none;
+  cursor: grab;
 }
 
 .md-typeset .places-map.is-panning {
@@ -366,24 +367,39 @@
 .md-typeset .places-map-label {
   position: absolute;
   z-index: 3;
-  padding: 0.1rem 0.35rem;
+  max-width: calc(100% - 0.5rem);
+  padding: 0.22rem 0.26rem;
   color: #8b1a1a;
-  font-size: 0.62rem;
+  font-size: 0.55rem;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.2;
   white-space: nowrap;
   text-decoration: none;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(180, 40, 40, 0.35);
+  text-shadow: 0 0 2px rgba(255, 255, 255, 0.9), 0 0 3px rgba(255, 255, 255, 0.8);
+  background: none;
+  border: none;
   border-radius: 0.2rem;
   pointer-events: auto;
 }
 
+.md-typeset .places-map-label::before {
+  content: "";
+  position: absolute;
+  inset: -0.2rem;
+}
+
+.md-typeset .places-map-label-text {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .md-typeset .places-map-label:hover,
 .md-typeset .places-map-label:focus-visible {
+  z-index: 4;
   color: #fff;
   background: #b3261e;
-  border-color: #b3261e;
+  text-shadow: none;
 }
 
 .md-typeset .places-map-dot:focus-visible {
