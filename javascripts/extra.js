@@ -67,9 +67,15 @@ function placeMapOverlaps(a, b) {
   return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 }
 
+function placeMapOverlapArea(a, b) {
+  var overlapWidth = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+  var overlapHeight = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
+  return overlapWidth > 0 && overlapHeight > 0 ? overlapWidth * overlapHeight : 0;
+}
+
 function placeMapLabelCandidates(marker, width, height) {
-  var gap = 7;
-  var step = height + 3;
+  var gap = 10;
+  var step = height + 8;
   var candidates = [];
   for (var i = 0; i < 16; i++) {
     var offsets = i === 0 ? [0] : [-i, i];
@@ -81,6 +87,13 @@ function placeMapLabelCandidates(marker, width, height) {
   }
   candidates.push({ left: marker.x - width / 2, top: marker.y + gap });
   candidates.push({ left: marker.x - width / 2, top: marker.y - gap - height });
+  for (var k = 1; k <= 8; k++) {
+    var dx = k * 16;
+    candidates.push({ left: marker.x - width / 2 + dx, top: marker.y + gap });
+    candidates.push({ left: marker.x - width / 2 - dx, top: marker.y + gap });
+    candidates.push({ left: marker.x - width / 2 + dx, top: marker.y - gap - height });
+    candidates.push({ left: marker.x - width / 2 - dx, top: marker.y - gap - height });
+  }
   return candidates;
 }
 
@@ -116,11 +129,40 @@ function placeMapLabelPosition(marker, width, height, mapWidth, mapHeight, place
       return candidate;
     }
   }
-  var fallback = candidates[0];
-  return {
-    left: Math.max(2, Math.min(mapWidth - width - 2, fallback.left)),
-    top: Math.max(2, Math.min(mapHeight - height - 2, fallback.top))
-  };
+  var maxLeft = Math.max(2, mapWidth - width - 2);
+  var maxTop = Math.max(2, mapHeight - height - 2);
+  var best = null;
+  var bestScore = Infinity;
+  for (var m = 0; m < candidates.length; m++) {
+    var fallback = candidates[m];
+    var left = Math.max(2, Math.min(maxLeft, fallback.left));
+    var top = Math.max(2, Math.min(maxTop, fallback.top));
+    var fallbackRect = {
+      left: left,
+      top: top,
+      right: left + width,
+      bottom: top + height
+    };
+    var rawRight = fallback.left + width;
+    var rawBottom = fallback.top + height;
+    var overflow =
+      Math.max(0, 2 - fallback.left) +
+      Math.max(0, 2 - fallback.top) +
+      Math.max(0, rawRight - (mapWidth - 2)) +
+      Math.max(0, rawBottom - (mapHeight - 2));
+    var score = overflow * 20 + m * 0.01;
+    for (var n = 0; n < placed.length; n++) {
+      score += placeMapOverlapArea(fallbackRect, placed[n]) * 3;
+    }
+    for (var p = 0; p < dots.length; p++) {
+      score += placeMapOverlapArea(fallbackRect, dots[p]) * 5;
+    }
+    if (score < bestScore) {
+      bestScore = score;
+      best = { left: left, top: top };
+    }
+  }
+  return best || { left: Math.max(2, Math.min(maxLeft, candidates[0].left)), top: Math.max(2, Math.min(maxTop, candidates[0].top)) };
 }
 
 function placeMapClosestPoint(x, y, rect) {
@@ -130,12 +172,23 @@ function placeMapClosestPoint(x, y, rect) {
   };
 }
 
-var PLACES_MAP_MAX_SCALE = 6;
+var PLACES_MAP_MAX_SCALE = 10;
 var PLACES_MAP_ZOOM_STEP = 1.5;
 var PLACES_MAP_IMAGE_ASPECT = 1051.164 / 1849.133;
 var PLACE_MAP_ASPECT = 4 / 3;
 var PLACE_MAP_CROP_WIDTH = 0.5708;
 var PLACE_MAP_CROP_HEIGHT = PLACE_MAP_CROP_WIDTH * PLACES_MAP_IMAGE_ASPECT / PLACE_MAP_ASPECT;
+
+function measurePlacesMapMarkers(state) {
+  if (!state || !state.markers) return;
+  var rootSize = parseFloat(window.getComputedStyle(document.documentElement).fontSize) || 16;
+  state.dotHalf = 0.55 * rootSize / 2 + 2;
+  state.markers.forEach(function (marker) {
+    if (marker.label.style.display === "none") return;
+    marker.labelWidth = marker.label.offsetWidth;
+    marker.labelHeight = marker.label.offsetHeight;
+  });
+}
 
 function ensurePlacesMapMarkers(map, state) {
   if (state.markers) return true;
@@ -165,14 +218,19 @@ function ensurePlacesMapMarkers(map, state) {
     var dot = document.createElement("a");
     dot.className = "places-map-dot";
     dot.setAttribute("href", "#" + place.id);
-    dot.setAttribute("aria-label", name);
+    dot.setAttribute("tabindex", "-1");
+    dot.setAttribute("aria-hidden", "true");
     dot.title = name;
     dot.style.display = "none";
     overlay.appendChild(dot);
     var label = document.createElement("a");
     label.className = "places-map-label";
     label.setAttribute("href", "#" + place.id);
-    label.textContent = name;
+    label.title = name;
+    var labelText = document.createElement("span");
+    labelText.className = "places-map-label-text";
+    labelText.textContent = name;
+    label.appendChild(labelText);
     label.style.left = "0px";
     label.style.top = "0px";
     label.style.visibility = "hidden";
@@ -195,10 +253,7 @@ function ensurePlacesMapMarkers(map, state) {
   }).filter(function (marker) {
     return marker;
   });
-  state.markers.forEach(function (marker) {
-    marker.labelWidth = marker.label.offsetWidth;
-    marker.labelHeight = marker.label.offsetHeight;
-  });
+  measurePlacesMapMarkers(state);
   return state.markers.length > 0;
 }
 
@@ -221,11 +276,28 @@ function renderPlacesMap(map) {
   var height = map.clientHeight;
   if (!width || !height) return;
   if (!ensurePlacesMapMarkers(map, state)) return;
+  if (state.markers.some(function (marker) { return !marker.labelWidth || !marker.labelHeight; })) {
+    measurePlacesMapMarkers(state);
+  }
   clampPlacesMapState(state, width, height);
   map.classList.toggle("is-zoomed", state.scale > 1.0001);
   image.style.transform =
     "translate(" + state.tx.toFixed(2) + "px, " + state.ty.toFixed(2) + "px) scale(" + state.scale.toFixed(4) + ")";
   state.lines.setAttribute("viewBox", "0 0 " + width + " " + height);
+  var controlRect = null;
+  var controls = map.querySelector(".places-map-controls");
+  if (controls) {
+    var mapRect = map.getBoundingClientRect();
+    var controlsBox = controls.getBoundingClientRect();
+    if (controlsBox.width && controlsBox.height) {
+      controlRect = {
+        left: controlsBox.left - mapRect.left - map.clientLeft - 4,
+        top: controlsBox.top - mapRect.top - map.clientTop - 4,
+        right: controlsBox.right - mapRect.left - map.clientLeft + 4,
+        bottom: controlsBox.bottom - mapRect.top - map.clientTop + 4
+      };
+    }
+  }
   var bounds = state.bounds;
   var visible = [];
   state.markers.forEach(function (marker) {
@@ -257,15 +329,16 @@ function renderPlacesMap(map) {
   visible.sort(function (a, b) {
     return a.y - b.y || a.x - b.x;
   });
+  var dotHalf = state.dotHalf || 6.5;
   var dotRects = visible.map(function (marker) {
     return {
-      left: marker.x - 5,
-      top: marker.y - 5,
-      right: marker.x + 5,
-      bottom: marker.y + 5
+      left: marker.x - dotHalf,
+      top: marker.y - dotHalf,
+      right: marker.x + dotHalf,
+      bottom: marker.y + dotHalf
     };
   });
-  var placedRects = [];
+  var placedRects = controlRect ? [controlRect] : [];
   visible.forEach(function (marker) {
     var position = placeMapLabelPosition(
       marker,
@@ -299,6 +372,17 @@ function renderPlacesMap(map) {
   });
 }
 
+function schedulePlacesMapRender(map) {
+  if (map._placesMapRenderFrame) return;
+  var raf = window.requestAnimationFrame || function (callback) {
+    return window.setTimeout(callback, 16);
+  };
+  map._placesMapRenderFrame = raf(function () {
+    map._placesMapRenderFrame = 0;
+    renderPlacesMap(map);
+  });
+}
+
 function zoomPlacesMap(map, focalX, focalY, nextScale) {
   var state = map._placesMapState;
   if (!state) return;
@@ -313,7 +397,7 @@ function zoomPlacesMap(map, focalX, focalY, nextScale) {
   state.tx = focalX - baseX * nextScale;
   state.ty = focalY - baseY * nextScale;
   clampPlacesMapState(state, width, height);
-  renderPlacesMap(map);
+  schedulePlacesMapRender(map);
 }
 
 function beginPlacesMapGesture(map) {
@@ -359,6 +443,7 @@ function placesMapPointerDown(map, event) {
   if (event.target.closest && event.target.closest(".places-map-controls, .places-map-label, .places-map-dot")) {
     return;
   }
+  if (state.scale <= 1.0001) return;
   state.pointers.set(event.pointerId, {
     id: event.pointerId,
     x: event.clientX,
@@ -389,7 +474,7 @@ function placesMapPointerMove(map, event) {
     state.tx = gesture.startTx + pointer.x - gesture.startX;
     state.ty = gesture.startTy + pointer.y - gesture.startY;
     clampPlacesMapState(state, map.clientWidth, map.clientHeight);
-    renderPlacesMap(map);
+    schedulePlacesMapRender(map);
   } else if (gesture.mode === "pinch") {
     var pointers = [];
     state.pointers.forEach(function (activePointer) {
@@ -408,7 +493,7 @@ function placesMapPointerMove(map, event) {
     state.tx = midX - gesture.baseX * nextScale;
     state.ty = midY - gesture.baseY * nextScale;
     clampPlacesMapState(state, map.clientWidth, map.clientHeight);
-    renderPlacesMap(map);
+    schedulePlacesMapRender(map);
   }
 }
 
@@ -514,7 +599,7 @@ function placesMapTouchMove(map, event) {
     state.tx = midX - gesture.baseX * nextScale;
     state.ty = midY - gesture.baseY * nextScale;
     clampPlacesMapState(state, map.clientWidth, map.clientHeight);
-    renderPlacesMap(map);
+    schedulePlacesMapRender(map);
   } else if (gesture.mode === "touch-pan") {
     if (state.scale <= 1.0001) {
       state.gesture = null;
@@ -527,7 +612,7 @@ function placesMapTouchMove(map, event) {
     state.tx = gesture.startTx + touch.clientX - gesture.startX;
     state.ty = gesture.startTy + touch.clientY - gesture.startY;
     clampPlacesMapState(state, map.clientWidth, map.clientHeight);
-    renderPlacesMap(map);
+    schedulePlacesMapRender(map);
   }
 }
 
@@ -554,7 +639,12 @@ function placesMapWheel(map, event) {
   var factor = Math.exp(-delta * 0.0015);
   var nextScale = state.scale * factor;
   nextScale = Math.max(1, Math.min(PLACES_MAP_MAX_SCALE, nextScale));
-  if (Math.abs(nextScale - state.scale) < 0.0005) return;
+  var modifier = event.ctrlKey || event.metaKey;
+  if (Math.abs(nextScale - state.scale) < 0.0005) {
+    if (modifier) event.preventDefault();
+    return;
+  }
+  if (state.scale <= 1.0001 && nextScale > state.scale && !modifier) return;
   event.preventDefault();
   var rect = map.getBoundingClientRect();
   zoomPlacesMap(map, event.clientX - rect.left, event.clientY - rect.top, nextScale);
@@ -631,6 +721,12 @@ function setupPlacesMap(root) {
             var labelText = state.showLabels ? "Hide place labels" : "Show place labels";
             button.setAttribute("aria-label", labelText);
             button.title = labelText;
+            if (state.showLabels && state.markers) {
+              state.markers.forEach(function (marker) {
+                marker.label.style.display = "";
+              });
+              measurePlacesMapMarkers(state);
+            }
             renderPlacesMap(map);
           } else if (action === "reset") {
             state.scale = 1;
@@ -749,6 +845,30 @@ function setupPlaceMaps(root) {
   });
 }
 
+function setupMediaPlaceholders(root) {
+  (root || document).querySelectorAll(".figure-body img, .gallery-item img").forEach(function (img) {
+    if (img.dataset.placeholderBound) return;
+    var width = parseInt(img.getAttribute("width"), 10);
+    var height = parseInt(img.getAttribute("height"), 10);
+    if (!width || !height) return;
+    img.dataset.placeholderBound = "true";
+    img.style.setProperty("--media-width", String(width));
+    img.style.setProperty("--media-height", String(height));
+    img.style.setProperty("--media-ratio", (width / height).toFixed(6));
+    img.style.aspectRatio = width + " / " + height;
+    function markReady() {
+      img.classList.remove("is-loading");
+    }
+    if (img.complete) {
+      markReady();
+      return;
+    }
+    img.classList.add("is-loading");
+    img.addEventListener("load", markReady, { once: true });
+    img.addEventListener("error", markReady, { once: true });
+  });
+}
+
 function setupNotes(root) {
   (root || document).querySelectorAll(".note-toggle").forEach(function (button) {
     if (button.dataset.bound) return;
@@ -766,6 +886,7 @@ function setupNotes(root) {
 if (typeof document$ !== "undefined") {
   document$.subscribe(function () {
     setupNotes(document);
+    setupMediaPlaceholders(document);
     setupGallery(document);
     setupPlaceFigures(document);
     setupPlaceMaps(document);
@@ -774,12 +895,14 @@ if (typeof document$ !== "undefined") {
 } else {
   document.addEventListener("DOMContentLoaded", function () {
     setupNotes(document);
+    setupMediaPlaceholders(document);
     setupGallery(document);
     setupPlaceFigures(document);
     setupPlaceMaps(document);
     setupPlacesMap(document);
   });
   setupNotes(document);
+  setupMediaPlaceholders(document);
   setupGallery(document);
   setupPlaceFigures(document);
   setupPlaceMaps(document);
@@ -794,7 +917,20 @@ window.addEventListener("resize", function () {
       layoutGalleryGrid(grid);
     });
     document.querySelectorAll(".places-map").forEach(function (map) {
+      var state = map._placesMapState;
+      if (state && state.markers) measurePlacesMapMarkers(state);
       renderPlacesMap(map);
     });
   }, 100);
 });
+
+if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+  document.fonts.ready.then(function () {
+    document.querySelectorAll(".places-map").forEach(function (map) {
+      var state = map._placesMapState;
+      if (!state || !state.markers) return;
+      measurePlacesMapMarkers(state);
+      renderPlacesMap(map);
+    });
+  });
+}
