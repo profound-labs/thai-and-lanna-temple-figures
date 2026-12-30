@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (209 JPEG files at the top level: 58 `-960px.jpg` display images, 55 `-orig.jpg` originals, 77 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (242 JPEG files at the top level: 69 `-960px.jpg` display images, 66 `-orig.jpg` originals, 88 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -38,12 +38,12 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 
 Always run `mkdocs build --strict` after changes and confirm:
 
-- 77 numbered figure frames (`.figure`) and captions remain.
-- 153 notes (`class="note"`) and 153 toggles remain.
-- 209 JPEG files at the top of `docs/images/`: 58 `-960px.jpg` display images, 55 `-orig.jpg` originals, and 77 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 34 `.place` blocks and 73 `.place-link` links; every `#place-…` target resolves.
+- 88 numbered figure frames (`.figure`) and captions remain.
+- 189 notes (`class="note"`) and 189 toggles remain.
+- 242 JPEG files at the top of `docs/images/`: 69 `-960px.jpg` display images, 66 `-orig.jpg` originals, and 88 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 36 `.place` blocks and 84 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
-- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 34 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
+- The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 36 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
 - No literal `{: .note-text }`, raw Typst syntax, or token placeholders leaked into built HTML.
 
@@ -105,8 +105,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 - Gallery images use dedicated `-thumb.jpg` files (long edge at most 320 px) derived from the figure display image; figure frames keep the full `-960px.jpg` (or original display) image. When replacing a figure photo, regenerate its gallery thumbnail as well and update the gallery `<img>` `src` and natural `width`/`height`.
 - Captions include the full `Figure N.` text; `alt` omits the figure number.
 - Links inside `.figure-caption` must be raw `<a href="...">` HTML. The `.figure` markup does **not** use `markdown="1"`, so Markdown link syntax there will not render.
-- Figure numbering is sequential 1–69 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
-- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–69 belong to entries.
+- Figure numbering is sequential 1–88 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
+- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–88 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
 
 ## Entry structure
 
@@ -216,6 +216,15 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: default` at scale 1 with `grab`/`grabbing` when zoomed; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2026-12-30)
+
+- Processed 13 `incoming/` photographs: 11 became paired `-orig.jpg`/`-960px.jpg` files with `-thumb.jpg` gallery thumbnails; 2 plaque-reference photographs supplied text only and were not published. Emptied `incoming/`.
+- Added Figure 7, Nāga-protected Buddha (Bayon style, Phimai Historical Park), at the top of `## Buddhas, bodhisattvas and sages`; renumbered old Figures 7–76 to 8–77 and old Figure 77 (calendar rats) to 88, including all captions, ids, anchors, gallery items, and prose cross-references.
+- Added `## Dhammacakka, pillars and sacred markers` (Figures 78–81) and `## Khmer temple art and architecture` (Figures 82–87) before `## Calendar animals`: reclining Buddha and Dhammacakka at Wat Thammachak Semaram; Dvaravati stone Dhammacakka and Buddha above a Vanaspati at Phimai; Prang Prathan; Five Buddhas lintel; Standing Buddha/Buddha above Kala lintels; Krishna lintels; Shiva Nataraja lintel.
+- Added places Phimai Historical Park and Wat Thammachak Semaram (Nakhon Ratchasima); total 88 figures, 189 notes/toggles, 36 places, 84 `.place-link` links, 242 top-level JPEGs (69 `-960px`, 66 `-orig`, 88 `-thumb`). Gallery items were inserted/renumbered individually rather than regenerated from captions, preserving intentional existing gallery descriptions. `extra.js` unchanged (`extra.js?v=17`).
+- The `143217` plaque title for the upper Dvaravati carved stone is ambiguously worded; the article describes it as a Dhammacakka/Wheel of the Law, following the plaque text and its appearance. The Shiva Nataraja identification is stated as probable because no explanatory plaque was photographed.
+- Audited the new entries against the source photographs/plaques and moved extended detail and source lists into four appendix subsections linked from the short notes (`app-thammachak`, `app-phimai`, `app-phimai-dvaravati`, `app-phimai-lintels`). Corrected the reclining Buddha/Dhammacakka dating distinction, the upper/lower order of the Krishna lintels (upper = subduing the Naga Galiya; lower = fighting a lion), the Figure 7 source (removed the unrelated Chaiya bronze from the Phimai note), and added the naga corner ornaments on the Prang Prathan. Counts unchanged.
 
 ## Session notes (2026-12-28, later additions)
 
