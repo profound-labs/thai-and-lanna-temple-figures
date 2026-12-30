@@ -749,6 +749,30 @@ function setupPlaceMaps(root) {
   });
 }
 
+function setupMediaPlaceholders(root) {
+  (root || document).querySelectorAll(".figure-body img, .gallery-item img").forEach(function (img) {
+    if (img.dataset.placeholderBound) return;
+    var width = parseInt(img.getAttribute("width"), 10);
+    var height = parseInt(img.getAttribute("height"), 10);
+    if (!width || !height) return;
+    img.dataset.placeholderBound = "true";
+    img.style.setProperty("--media-width", String(width));
+    img.style.setProperty("--media-height", String(height));
+    img.style.setProperty("--media-ratio", (width / height).toFixed(6));
+    img.style.aspectRatio = width + " / " + height;
+    function markReady() {
+      img.classList.remove("is-loading");
+    }
+    if (img.complete) {
+      markReady();
+      return;
+    }
+    img.classList.add("is-loading");
+    img.addEventListener("load", markReady, { once: true });
+    img.addEventListener("error", markReady, { once: true });
+  });
+}
+
 function setupNotes(root) {
   (root || document).querySelectorAll(".note-toggle").forEach(function (button) {
     if (button.dataset.bound) return;
@@ -766,6 +790,7 @@ function setupNotes(root) {
 if (typeof document$ !== "undefined") {
   document$.subscribe(function () {
     setupNotes(document);
+    setupMediaPlaceholders(document);
     setupGallery(document);
     setupPlaceFigures(document);
     setupPlaceMaps(document);
@@ -774,12 +799,14 @@ if (typeof document$ !== "undefined") {
 } else {
   document.addEventListener("DOMContentLoaded", function () {
     setupNotes(document);
+    setupMediaPlaceholders(document);
     setupGallery(document);
     setupPlaceFigures(document);
     setupPlaceMaps(document);
     setupPlacesMap(document);
   });
   setupNotes(document);
+  setupMediaPlaceholders(document);
   setupGallery(document);
   setupPlaceFigures(document);
   setupPlaceMaps(document);

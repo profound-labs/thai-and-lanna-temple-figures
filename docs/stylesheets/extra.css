@@ -92,6 +92,10 @@
   box-shadow: 0 1px 4px rgba(48, 44, 37, 0.18);
 }
 
+.md-typeset .gallery-item img.is-loading {
+  aspect-ratio: var(--media-width, 4) / var(--media-height, 3);
+}
+
 .md-typeset .gallery-desc {
   display: block;
   margin: 0.4rem 0.15rem 0.1rem;
@@ -134,6 +138,38 @@
   align-items: center;
   justify-content: center;
   min-height: 0;
+  --figure-media-max-height: min(75vh, 44rem);
+}
+
+@keyframes media-placeholder-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.md-typeset .figure-body img.is-loading,
+.md-typeset .gallery-item img.is-loading {
+  background-color: #e9e1d3;
+  background-image: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.55) 50%, transparent 80%);
+  background-repeat: no-repeat;
+  background-size: 200% 100%;
+  animation: media-placeholder-shimmer 1.6s ease-in-out infinite;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .figure-body img.is-loading,
+[data-md-color-scheme="slate"] .md-typeset .gallery-item img.is-loading {
+  background-color: #34302a;
+  background-image: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.12) 50%, transparent 80%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .figure-body img.is-loading,
+  .md-typeset .gallery-item img.is-loading {
+    animation: none;
+  }
 }
 
 .md-typeset .figure-body > a {
@@ -151,6 +187,16 @@
   margin: 0 auto;
   border-radius: 0.15rem;
   box-shadow: 0 1px 4px rgba(48, 44, 37, 0.18);
+}
+
+.md-typeset .figure-body img.is-loading {
+  width: min(
+    100%,
+    calc(var(--media-width, 960) * 1px),
+    calc(var(--figure-media-max-height) * var(--media-ratio, 1.333333))
+  );
+  max-height: none;
+  aspect-ratio: var(--media-width, 960) / var(--media-height, 720);
 }
 
 .md-typeset .figure-caption {
@@ -573,6 +619,10 @@
   .md-typeset .figure {
     margin: 1.2rem -0.4rem;
     padding: 0.2rem;
+  }
+
+  .md-typeset .figure-body {
+    --figure-media-max-height: 70vh;
   }
 
   .md-typeset .figure-body img {
