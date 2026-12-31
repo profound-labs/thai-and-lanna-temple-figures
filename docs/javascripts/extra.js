@@ -72,20 +72,36 @@ function setupTimelineMap(root) {
       np: [100.06, 13.82, "Nakhon Pathom", 1],
       ut: [99.9, 14.37, "U Thong", 1],
       st: [101.15, 15.47, "Si Thep"],
+      wt: [101.79, 14.92, "Wat Thammachak", 1],
       fd: [103.5, 16.3, "Fa Daet"],
       ch: [99.2, 9.38, "Chaiya", 1],
       ns: [99.96, 8.43, "Nakhon Si Thammarat"],
       ya: [101.3, 6.55, "Yarang"],
-      hp: [99, 18.58, "Lamphun"],
+      pt: [101.25, 6.87, "Pattani", 1],
+      hp: [99, 18.58, "Haripunchai"],
       lb: [100.6, 14.8, "Lopburi"],
       pm: [102.5, 15.22, "Phimai"],
       pr: [102.94, 14.53, "Phanom Rung"],
       ak: [103.87, 13.41, "Angkor"],
       sk: [99.8, 17, "Sukhothai", 1],
+      rm: [99.7077, 17.0178, "Ramkhamhaeng Museum"],
       cm: [98.98, 18.8, "Chiang Mai", 1],
+      cl: [98.9868, 18.7871, "Wat Chedi Luang", 0, 120, -85],
+      lm: [98.9827, 18.7962, "Wat Lok Moli", 0, 120, 55],
       cs: [100.08, 20.27, "Chiang Saen"],
       ay: [100.57, 14.35, "Ayutthaya"],
-      bk: [100.5, 13.75, "Bangkok"]
+      bk: [100.5, 13.75, "Bangkok"],
+      ws: [100.5011, 13.751, "Wat Suthat Thepwararam", 0, 160, -80],
+      yn: [100.5141, 13.7164, "Wat Yan Nawa", 0, 160, 55],
+      md: [100.4942, 13.7518, "Ministry of Defence", 0, -30, -80],
+      dp: [98.9407, 18.9107, "Wat Pa Dara Phirom", 0, 70, 10],
+      km: [98.8867, 18.1098, "Khruba Si Wichai Museum", 0, 70, -35],
+      bp: [98.8856, 18.1092, "Wat Ban Pang", 0, 70, 35],
+      dw: [99.0446, 19.4349, "Doi Wisutthaya", 0, 65, 20],
+      tp: [98.9283, 19.4035, "Tham Pakpiang", 0, 65, -60],
+      um: [98.9521, 18.7827, "Umong Putthatham", 0, 90, 60],
+      pd: [98.8833, 18.724, "Pa Dhammasanti", 0, 90, 105],
+      pk: [98.7995, 18.2952, "Pa Khantitham", 0, 90, 160]
     };
     var E = [
       {
@@ -95,16 +111,23 @@ function setupTimelineMap(root) {
         p: ["bc", "ut"],
         z: [[103, 17, 70, 50, "#8a7a55"], [100, 13.5, 45, 75, "#c77d2e"]],
         c: "Local spirit and ancestor beliefs meet Indian traders, bringing early Buddhist and Brahmanical ideas.",
-        b: ["Ancestor and nature spirits, later woven into Buddhism", "Indian contact grows; the story of Ashoka’s missionaries to Suvarnabhumi is tradition, not proven history"]
+        b: [
+          'Ancestor and nature spirits, later woven into Buddhism; sacred-tree and Vanaspati images are documented in Figures <a href="#figure-77">77</a> and <a href="#figure-81">81</a>',
+          "Indian contact grows; the story of Ashoka’s missionaries to Suvarnabhumi is tradition, not proven history"
+        ]
       },
       {
         n: "Dvaravati",
         t: "Mon Dvaravati",
         d: "c. 500s–1000s",
-        p: ["np", "ut", "st", "fd", "lb", "pp", "hp"],
+        p: ["np", "ut", "st", "wt", "fd", "lb", "pp", "hp", "pm"],
         z: [[100.5, 14.6, 70, 80, "#d69a00"], [102.9, 16.2, 70, 45, "#d69a00"]],
         c: "Mon-speaking towns spread mainly Theravada Buddhism, with Hindu rites also present.",
-        b: ["Stone wheels of the Law, large stupas and sacred boundary stones (sema), as at Phu Phrabat", "Si Thep shows religious diversity, not Buddhism alone", "A shared culture of many towns more than one unified state"]
+        b: [
+          'Stone wheels of the Law, large stupas and sacred boundary stones (sema), as at Phu Phrabat; documented examples include the Dhammacakka at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a> and the Dvaravati sculptures at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> (Figures <a href="#figure-79">79</a>, <a href="#figure-80">80</a> and <a href="#figure-81">81</a>)',
+          '<a class="place-link" href="#place-si-thep-historical-park">Si Thep</a> shows religious diversity, not Buddhism alone; its Khao Khlang Nai stucco bearers are documented in Figures <a href="#figure-57">57</a> and <a href="#figure-58">58</a>',
+          "A shared culture of many towns more than one unified state"
+        ]
       },
       {
         n: "Srivijaya",
@@ -122,43 +145,66 @@ function setupTimelineMap(root) {
         p: ["ak", "pm", "pr", "lb", "hp"],
         z: [[102.8, 14.8, 110, 55, "#a63d32"], [100.6, 14.9, 48, 55, "#a63d32"], [99.1, 18.4, 35, 45, "#d69a00"]],
         c: "Angkor’s power brings Hinduism and Mahayana Buddhism. Haripunchai, at Lamphun, stays a Mon Buddhist centre.",
-        b: ["Stone temples: Phimai (Buddhist), Phanom Rung (Shaiva)", "Lopburi style and prang towers; Theravada persists", "Lan Na’s founder Mangrai took Haripunchai in 1292"]
+        b: [
+          'Stone temples: <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> was a Mahayana Buddhist foundation with Hindu imagery (Krishna, Shiva Nataraja); Phanom Rung (Shaiva)',
+          'At Phimai the Prang Prathan, Bayon-style Nāga-protected Buddha and five Buddhist/Hindu lintels are documented in Figures <a href="#figure-7">7</a>, <a href="#figure-82">82</a>, <a href="#figure-83">83</a>, <a href="#figure-84">84</a>, <a href="#figure-85">85</a>, <a href="#figure-86">86</a> and <a href="#figure-87">87</a>',
+          "Lopburi style and prang towers; Theravada persists",
+          'Lan Na’s founder Mangrai took Haripunchai in 1292; <a class="place-link" href="#place-wat-phra-that-haripunchai-woramahawihan">Wat Phra That Haripunchai Woramahawihan</a> is documented in Figures <a href="#figure-3">3</a> and <a href="#figure-4">4</a>'
+        ]
       },
       {
         n: "Sukhothai",
         t: "Sukhothai and early Lan Na",
         d: "c. 1238–1438",
-        p: ["sk", "cm", "cs", "ns", "lb"],
+        p: ["sk", "rm", "cm", "cs", "ns", "lb"],
         z: [[99.9, 17, 55, 60, "#e07b16"], [99.5, 19.3, 65, 55, "#7b5aa6"], [99.9, 8.5, 35, 55, "#e07b16"]],
         c: "Tai rulers adopt Sri Lankan Theravada, linked through Nakhon Si Thammarat.",
-        b: ["Kings present themselves as righteous Buddhist rulers", "Walking Buddha images and lotus-bud chedis", "Chiang Mai founded in 1296"]
+        b: [
+          "Kings present themselves as righteous Buddhist rulers",
+          "Walking Buddha images, flame finials and lotus-bud chedis",
+          'Chiang Mai founded in 1296; Sukhothai material is documented at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a> (Figures <a href="#figure-25">25</a> and <a href="#figure-52">52</a>)'
+        ]
       },
       {
         n: "Ayutthaya",
         t: "Ayutthaya and Lan Na",
         d: "1351–1767",
-        p: ["ay", "cm", "ns", "lb"],
+        p: ["ay", "cm", "cl", "lm", "ns", "lb", "pt"],
         z: [[100.3, 13.8, 75, 130, "#e07b16"], [99.5, 19, 65, 60, "#7b5aa6"], [101, 6.8, 55, 40, "#3d8a4f"]],
         c: "Theravada kingship with Brahman court ritual. Islam grows in the far south.",
-        b: ["Khmer-derived royal ceremony joins Buddhist patronage", "Lan Na hosts a Buddhist council in 1477; Burmese rule from 1558", "Siamese monks help revive ordination in Sri Lanka in 1753"]
+        b: [
+          "Khmer-derived royal ceremony joins Buddhist patronage",
+          'Lan Na hosts a Buddhist council in 1477; Burmese rule from 1558. <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a> and <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a> in Chiang Mai are documented in the guide',
+          "Siamese monks help revive ordination in Sri Lanka in 1753"
+        ]
       },
       {
         n: "Bangkok",
         t: "Rattanakosin reform",
         d: "1782–1932",
-        p: ["bk", "cm", "ns"],
+        p: ["bk", "ws", "yn", "md", "cm", "dp", "km", "bp", "ns"],
         z: [[101, 14, 135, 190, "#e07b16"], [101, 6.7, 50, 35, "#3d8a4f"]],
-        c: "Bangkok restores texts and temples, then centralises the monkhood.",
-        b: ["Tipitaka council in 1788", "Prince-monk Mongkut begins the Thammayut reform in the 1830s", "Sangha Act of 1902 brings monks under national administration"]
+        c: "Bangkok restores texts and temples, centralises the monkhood, while Lanna’s khruba revival grows.",
+        b: [
+          "Tipitaka council in 1788",
+          "Prince-monk Mongkut begins the Thammayut reform in the 1830s",
+          'Bangkok examples in the guide include <a class="place-link" href="#place-wat-suthat-thepwararam">Wat Suthat Thepwararam</a>, <a class="place-link" href="#place-wat-yan-nawa">Wat Yan Nawa</a> and the <a class="place-link" href="#place-ministry-of-defence">Ministry of Defence</a>',
+          'Lanna’s khruba revival: <a class="place-link" href="#place-wat-ban-pang-khruba-si-wichai">Wat Ban Pang</a>, the <a class="place-link" href="#place-khruba-si-wichai-museum">Khruba Si Wichai Museum</a> and <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom</a> are documented in the guide',
+          "Sangha Act of 1902 brings monks under national administration"
+        ]
       },
       {
         n: "Today",
         t: "Modern plural Thailand",
         d: "1932–present",
-        p: ["bk", "cm", "ns", "ya"],
+        p: ["bk", "cm", "dw", "tp", "um", "pd", "pk", "ns", "pt"],
         z: [[101, 15, 150, 210, "#e07b16"], [101.2, 6.6, 55, 35, "#3d8a4f"]],
         c: "A 2021 official count: 92.5% Buddhist, 5.4% Muslim, 1.2% Christian.",
-        b: ["Forest tradition and new Buddhist movements", "Spirit shrines and Hindu deities remain part of daily practice", "Chinese Mahayana, Christian, Sikh and Hindu communities"]
+        b: [
+          'Forest tradition and new Buddhist movements; forest temples such as <a class="place-link" href="#place-wat-pa-dhammasanti">Wat Pa Dhammasanti</a> and <a class="place-link" href="#place-wat-pa-khantitham">Wat Pa Khantitham</a> appear in the guide',
+          'Spirit shrines, local figures such as Phra Ruesi Ta Fai (<a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>) and Nang Kwak (<a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>) and Hindu deities remain part of daily practice',
+          'Chinese Mahayana and Guanyin are documented at <a class="place-link" href="#place-wat-umong-suan-putthatham">Wat Umong Suan Putthatham</a> and <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>; Christian, Sikh and Hindu communities are also present'
+        ]
       }
     ];
     var S = [
@@ -257,26 +303,50 @@ function setupTimelineMap(root) {
           zone[4] +
           '" opacity=".34"/>';
       });
+      var markerLines = "";
+      var markerDots = "";
+      var markerLabels = "";
       era.p.forEach(function (key) {
         var place = P[key];
         var cx = timelineX(place[0]);
         var cy = timelineY(place[1]);
-        html +=
-          '<circle cx="' +
-          cx +
-          '" cy="' +
-          cy +
-          '" r="11" fill="#1d2a35"/><text x="' +
-          (cx + (place[3] ? -18 : 18)) +
+        var hasOffset = typeof place[4] === "number" && typeof place[5] === "number";
+        var tx;
+        var ty;
+        var anchor;
+        if (hasOffset) {
+          tx = cx + place[4];
+          ty = cy + place[5];
+          anchor = place[4] > 8 ? "start" : place[4] < -8 ? "end" : "middle";
+          var ex = anchor === "start" ? tx - 8 : anchor === "end" ? tx + 8 : tx;
+          markerLines +=
+            '<line x1="' +
+            cx +
+            '" y1="' +
+            cy +
+            '" x2="' +
+            ex +
+            '" y2="' +
+            (ty - 9) +
+            '" stroke="#1d2a35" stroke-width="2.5" opacity=".45"/>';
+        } else {
+          tx = cx + (place[3] ? -18 : 18);
+          ty = cy + 11;
+          anchor = place[3] ? "end" : "start";
+        }
+        markerDots += '<circle cx="' + cx + '" cy="' + cy + '" r="11" fill="#1d2a35"/>';
+        markerLabels +=
+          '<text x="' +
+          tx +
           '" y="' +
-          (cy + 11) +
+          ty +
           '" text-anchor="' +
-          (place[3] ? "end" : "start") +
+          anchor +
           '" font-size="35" fill="#1d2a35" stroke="#fff" stroke-width="8" paint-order="stroke">' +
           place[2] +
           "</text>";
       });
-      return html;
+      return html + markerLines + markerDots + markerLabels;
     };
 
     var show = function (index) {
