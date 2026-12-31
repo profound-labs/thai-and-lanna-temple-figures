@@ -375,10 +375,10 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <h3 class="trw-title">Religious cultures of Thailand</h3>
       <nav class="bar" aria-label="Time periods"></nav>
       <div class="cap"></div>
+      <div class="legend"></div>
       <div class="map">
         <img alt="" src="images/svg/Thailand_location_map.svg" loading="lazy" decoding="async" width="1051" height="1849">
         <svg viewBox="0 0 1051.164 1849.133" role="img" font-family="Georgia,serif"></svg>
-        <div class="legend"></div>
       </div>
       <div class="ctl"><button type="button" data-a="prev">Previous</button><button type="button" data-a="play"></button><button type="button" data-a="next">Next</button></div>
       <div class="src"></div>
