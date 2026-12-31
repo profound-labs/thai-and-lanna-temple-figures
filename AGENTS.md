@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (242 JPEG files at the top level: 69 `-960px.jpg` display images, 66 `-orig.jpg` originals, 88 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (257 JPEG files at the top level: 74 `-960px.jpg` display images, 71 `-orig.jpg` originals, 93 `-thumb.jpg` gallery thumbnails, plus other Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map and the Timeline map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, Timeline map, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, Timeline map toggle/carousel, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -38,9 +38,9 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 
 Always run `mkdocs build --strict` after changes and confirm:
 
-- 88 numbered figure frames (`.figure`) and captions remain.
-- 189 notes (`class="note"`) and 189 toggles remain.
-- 242 JPEG files at the top of `docs/images/`: 69 `-960px.jpg` display images, 66 `-orig.jpg` originals, and 88 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 93 numbered figure frames (`.figure`) and captions remain.
+- 193 notes (`class="note"`) and 193 toggles remain.
+- 257 JPEG files at the top of `docs/images/`: 74 `-960px.jpg` display images, 71 `-orig.jpg` originals, and 93 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
 - 36 `.place` blocks and 84 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
 - The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 36 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
@@ -105,8 +105,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 - Gallery images use dedicated `-thumb.jpg` files (long edge at most 320 px) derived from the figure display image; figure frames keep the full `-960px.jpg` (or original display) image. When replacing a figure photo, regenerate its gallery thumbnail as well and update the gallery `<img>` `src` and natural `width`/`height`.
 - Captions include the full `Figure N.` text; `alt` omits the figure number.
 - Links inside `.figure-caption` must be raw `<a href="...">` HTML. The `.figure` markup does **not** use `markdown="1"`, so Markdown link syntax there will not render.
-- Figure numbering is sequential 1–88 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
-- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–88 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
+- Figure numbering is sequential 1–93 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
+- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–93 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
 
 ## Entry structure
 
@@ -216,6 +216,14 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: default` at scale 1 with `grab`/`grabbing` when zoomed; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2026-12-31, Phra Malai update)
+
+- Used `incoming/ksitigarbha_phra_malai_research.md` to expand the Kṣitigarbha and Guanyin notes and add the Phra Malai entry, with the appendix section “Phra Malai and Kṣitigarbha: shared themes, distinct figures” (`#app-malai`).
+- Added `phra-malai-figure-at-honolulu-museum-of-art` (`-orig.jpg`, `-960px.jpg`, `-thumb.jpg`) from the CC0 Wikimedia Commons photograph of the Bangkok-style gilt-bronze figure (Figure 11); its lost fan is noted as probable, with identification resting on the museum record.
+- Added `phra-malai-figure-at-asian-art-museum` (Figure 12) and `phra-malai-alms-bowl-at-asian-art-museum` (Figure 13), front and back views of Asian Art Museum object 2006.27.37 showing the fan and shoulder-slung alms bowl; source object 15081 links added to the entry and source list. Emptied `incoming/`.
+- Renumbered old Figures 12–89 to 14–91, including gallery ids/descriptions, captions, prose cross-references and appendix references; total 91 figures, 193 notes/toggles, 36 places, 84 `.place-link` links, 91 gallery items, 251 top-level JPEGs (72 `-960px`, 69 `-orig`, 91 `-thumb`). `mkdocs build --strict` passes; JS unchanged.
+- Added `ksitigarbha-monk-form` as Figure 10 (contributor-supplied photograph, no collection source recorded) and `phra-malai-manuscript-leaves` from Galerie Zacke lot 383 as Figure 15; old Figures 10–13 became 11–14 and old Figures 14–91 became 16–93. Total 93 figures, 193 notes/toggles, 36 places, 84 `.place-link` links, 93 gallery items, 257 top-level JPEGs (74 `-960px`, 71 `-orig`, 93 `-thumb`). `mkdocs build --strict` passes; JS unchanged.
 
 ## Session notes (2026-12-31)
 
