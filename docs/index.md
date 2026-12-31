@@ -643,7 +643,7 @@ phra phuttharūp pāng nāk prok song khrueang • Buddha image • Sheltered by
 </div>
 
 <div class="note" markdown="1">
-**Meaning and symbolism.** Protection, spiritual composure and steadfastness in the face of adversity. In Thai weekday imagery the Nāga-protected Buddha is associated with Saturday. The contrast of a black finish with gold ornament is distinctive; it may be aesthetic or symbolic, but there is not enough evidence to link it specifically to Rahu.
+**Meaning and symbolism.** Protection, spiritual composure and steadfastness in the face of adversity. In Thai weekday imagery the Nāga-protected Buddha is associated with Saturday. The golden faces on the base are those of [Phra Rahu](#figure-28), and the black finish is probably a reference to the eclipse associated with Rahu.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -657,7 +657,7 @@ phra phuttharūp pāng nāk prok song khrueang • Buddha image • Sheltered by
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A black Buddha with gold crown, earrings, necklace, armlets and patterned royal garments, seated in an asymmetrical royal-ease posture with one knee raised rather than full cross-legged meditation. A seven-headed Nāga forms the canopy and its coiled body the throne. The pedestal carries gold guardian-like faces and an animal frieze possibly representing the zodiac, above curling ornament; both the zodiac reading and a Rahu association for the faces remain provisional. The absence of lotus petals does not affect the identification.
+**Visual identification.** A black Buddha with gold crown, earrings, necklace, armlets and patterned royal garments, seated in an asymmetrical royal-ease posture with one knee raised rather than full cross-legged meditation. A seven-headed Nāga forms the canopy and its coiled body the throne. The pedestal carries golden Rahu faces (compare [Figure 28](#figure-28)) and an animal frieze representing the zodiac above curling ornament, with golden lotus petals at the bottom of the base.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
