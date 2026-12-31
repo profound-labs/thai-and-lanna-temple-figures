@@ -4,7 +4,9 @@
 
 An illustrated guide to venerable monks, sacred beings and mythical creatures.
 
-<div class="gallery" id="gallery">
+## Gallery
+
+<div class="gallery">
   <button class="gallery-toggle" type="button" aria-expanded="false" aria-controls="gallery-grid">open gallery</button>
   <div class="gallery-viewport">
     <div class="gallery-grid" id="gallery-grid">
@@ -3032,171 +3034,6 @@ Buddha images and the monks who preserved the teaching are the heart of devotion
 4. Check local evidence: plaques, inscriptions, temple staff, custodians, artisans and local-language publications.
 5. Keep uncertainty visible. Mom, Makara and Hēra are distinct categories even when weathering makes a sculpture hard to read.
 
-## Appendix: further detail
-
-Additional detail on selected figures and practices.
-
-<a id="app-funerary"></a>
-
-### The Nok Hatsadiling in funerary practice
-
-Figure 72 shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
-
-In older **poi lo** (ปอยล้อ) processions, the structure rested on coconut-palm logs and was hauled by the community. A 1973 account near Mae Sariang records a tug-of-war in which participants said they gained merit; the researcher interpreted the pulling as a way of drawing out the deceased monk's merit. This is valuable evidence, but it is one documented account, not proof that every procession had the same meaning. Craftsmen could animate the bird from inside, turning its head, curling its trunk, flapping its ears, blinking its eyes and scattering puffed rice. Contemporary bird pyres are rarely hauled through streets; they are generally assembled at the cremation ground, and are chiefly commissioned for senior monks and revered **khruba**. The study's chronology traces the earliest recorded royal use to Queen Wisutthithewi's funeral in 1578, under Burmese suzerainty; this is the earliest recorded case, not proof that the custom originated then.
-
-<a id="app-alms"></a>
-
-### Peng Pud: the midnight alms-round
-
-**Name and date.** *Peng* (เป็ง) is the full moon and *Pud* (ปุ๊ด) is Wednesday. The alms-round is held only when the fifteenth day of the waxing moon falls on a Wednesday. That may happen once or twice in a year, or not at all.
-
-**Belief.** Phra Upakhut, an arahant with extraordinary powers, is believed to rise from the “navel of the ocean” (สะดือทะเล) on this night and go among people in the form of a novice. Giving him alms is hoped to bring blessing, good fortune and prosperity.
-
-**How it is observed.** In Chiang Mai a well-known gathering is at Wat Upakhut on Tha Phae Road, where people also pay respect to images of Upakhut. The night runs from Tuesday into Wednesday. Devotees bring rice, dry food and drinking water and wait in the temple and along the alms route. In 2026, on the night of 28–29 July, monks and novices chanted from about 22:00 and set out on their alms-round at midnight. Crowds were large and nearby roads were temporarily closed.
-
-**Background.** The custom is described as part of Lanna culture that blends Tai Lue practice, shaped by contact with Burma and southern China, with Shan culture.
-
-**Sources.** [The Standard (2026)](https://thestandard.co/peng-pud-midnight-alms-chiang-mai/); [Thai News Agency](https://tna.mcot.net/tna-180312); [Thairath](https://www.thairath.co.th/news/local/north/1524091); [Chiang Mai study of midnight alms](https://harrt.in.th/handle/123456789/5656); [research on Lanna monastic life](https://knowledge.uchicago.edu/nanna/record/1328).
-
-<a id="app-thammachak"></a>
-
-### Wat Thammachak Semaram: reclining Buddha, Dhammacakka and museum
-
-**Site.** Wat Thammachak Semaram (วัดธรรมจักรเสมาราม), also called Wat Phra Non Khlong Khwang (วัดพระนอนคลองขวาง), stands at Ban Khlong Khwang, Tambon Sema, Sung Noen district, Nakhon Ratchasima, southwest of the ancient city of Mueang Sema. The SAC archaeological database gives coordinates of about 14.9160 N, 101.7934 E and describes a Dvaravati-period sacred site with later Khmer elements.
-
-**Reclining Buddha.** The image is made of red sandstone (หินทรายแดง) from several large blocks arranged along a north–south axis. SAC gives its length as about 13.3 m and height as about 2.8 m. It lies on its right side with the head to the south and the face turned east. The head is built from four stacked sandstone slabs; the long body is a single large block, broken from the navel down to the feet, whose soles remain recognizable. The style combines Dvaravati traits with local features, dated by SAC to around the 15th Buddhist century (c. 10th century CE); the site's broader archaeological date spans the 13th–14th and 15th–17th Buddhist centuries. A brick viharn originally enclosed the image. The present steel-framed shelter was built in 1993–94 (พ.ศ. 2536–2537). The site is a registered ancient monument: SAC lists ancient-monument declarations in 1936 and 1952, while the supplied plaque transcription mentions Royal Gazette registration with dates 21 January 1989 and 18 June 2022, but its volume and page wording is garbled and should be checked against the plaque.
-
-**Dhammacakka.** The sandstone wheel was found in front of the reclining Buddha and is now displayed in the temple's wheel museum (อาคารจัดแสดงโบราณวัตถุเสมาธรรมจักร, built 1996). The site plaque assigns it to Dvaravati art, 13th Buddhist century, describes it as a free-standing Dhammacakka with alternating circular and rhombus-shaped floral patterns around the rim, and notes a mythical creature resembling a Garuda or Kala at the bottom. The supplied transcription also says it features “11 different Dharma Chakra designs,” but that wording is ambiguous and is not treated as a firm count in the main entry. SAC records a diameter of 1.2 m and hub diameter of 31 cm; excavation also found a crouching deer and a Dhammacakka pillar, suggesting the wheel originally stood on a pillar with a deer in front. SAC suggests the wheel was probably made at the same time as the reclining Buddha and Mueang Sema (around the 15th Buddhist century), while the temple plaque gives the 13th Buddhist century; the sources therefore differ slightly on date. The museum display shows the wheel with a carved pillar, a large circular base and a reconstruction diagram.
-
-**Sources.** Site plaque (transcription supplied by the contributor); [Princess Maha Chakri Sirindhorn Anthropology Centre, พระนอน](https://archaeology.sac.or.th/archaeology/176); [Thai Wikipedia, วัดธรรมจักรเสมาราม](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1); [Wikipedia, Dharma wheel](https://en.wikipedia.org/wiki/Dharma_wheel); [Wikipedia, Dvaravati](https://en.wikipedia.org/wiki/Dvaravati).
-
-<a id="app-phimai"></a>
-
-### Prasat Hin Phimai: the Prang Prathan and its ornaments
-
-**The temple and its tower.** Prasat Hin Phimai (ปราสาทหินพิมาย), at Phimai in Nakhon Ratchasima, is the largest ancient Khmer temple in Thailand. The main sanctuary, Prang Prathan, was built of white sandstone and faces south, an unusual orientation. The Arts in Southeast Asia record dates the complex principally to the 11th–12th centuries and describes Baphuon and Angkor Wat elements; an older brick tower lies beneath the present sanctuary. It was a Mahayana Buddhist foundation, though its sculpture also includes Hindu mythology. The temple was restored in the 1960s using anastylosis, and the SAC record notes that its curving tower and high base moulding reflect local Khmer-Thai aesthetics shared with Prasat Phanom Rung.
-
-**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of Figure 82; the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga (Figure 7); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in Figure 82, and that specific makara or naga identifications on the foreground mandapa require closer evidence.
-
-**Nāga-protected Buddha (Figure 7).** The seated stone Buddha in the inner chamber is a Bayon-style Khmer Buddhist image sheltered by a Nāga, associated with the late 12th–early 13th century and Jayavarman VII. It should not be confused with the crowned, bejewelled Nāga-protected Buddha in royal attire at Wat Tham Pakpiang (Figure 8).
-
-**Other motifs.** Nāgas are multi-headed serpents associated with water, fertility and protection, appearing in the entrance balustrades and as protectors of the Buddha. Garuda is the divine bird and vehicle of Vishnu, representing divine authority and protection, and appears in the temple's Hindu iconography. Shiva Nataraja, Shiva as Lord of the Cosmic Dance, represents cosmic creation and destruction. Makara is a mythical aquatic composite creature associated with water and protective thresholds; specific examples in the photograph remain unidentified. Kala is the protective time-face found on lintels and entrance decoration. Apsaras and devatas are celestial female and divine figures identifiable by elaborate headdresses, jewellery and garments; on the weathered mandapa they should not be identified individually without closer photographs.
-
-**Sources.** [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/69?lang=en); [Phimai Historical Park – Fine Arts Department, Thailand](https://qrcode.finearts.go.th/index.php/th/historicalpark/phimai/phimai-01); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/).
-
-<a id="app-phimai-dvaravati"></a>
-
-### Dvaravati sculptures from Phimai
-
-Two Dvaravati objects in the Phimai museum are shown in Figure 81. The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
-
-The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati art, 8th–10th centuries (1,100–1,300 years old), found at Phimai Temple, Phimai district, Nakhon Ratchasima. The label calls the Buddha-above-Vanaspati a distinctive Dvaravati feature and evidence for the transmission of Dvaravati influence from the central region to the Khorat Plateau. The stele shows a central standing Buddha in a long robe, flanked by two standing figures and standing on a crouching Vanaspati face or mask. Vanaspati is a tree or vegetation deity (“lord of plants”), so the image is generally read as the Buddha's teaching surpassing nature spirits and is linked to tree veneration.
-
-**Sources.** Museum labels at Phimai Historical Park; [Wikipedia, Dvaravati](https://en.wikipedia.org/wiki/Dvaravati); [Wikipedia, Vanaspati](https://en.wikipedia.org/wiki/Vanaspati).
-
-<a id="app-phimai-lintels"></a>
-
-### Prasat Hin Phimai lintels: plaques, iconography and sources
-
-The lintels in Figures 83–87 are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
-
-**Five Buddhas (Figure 83).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
-
-**Standing Buddha and Buddha above Kala's face (Figure 84).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
-
-**Krishna lintels (Figure 85).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
-
-Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and provenance. It describes a person standing on a lion's back and ripping off its hind leg, while two other lions spit floral garlands from their mouths. The garland ends are carved with the kan to dok pattern; above the garlands are standing leaves, and below them are downward-curled leaves. The plaque says it is speculated that this relief depicts Krishna, the eighth avatar of Narayana, but notes that he never fights a lion in Indian Krishna legends, so the depiction of his fight against a lion is unique to ancient Khmer culture.
-
-**Shiva Nataraja (Figures 86–87).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
-
-**Sources.** Site plaques at Phimai; [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180); [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message); [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1); [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg); [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747); [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/); [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja).
-
-## Sources and further reading
-
-The links attached to individual entries provide focused further reading. The sources below are starting points; popular devotional practices are often shrine-specific, so local temple explanations should take precedence over generalisations.
-
-- [WatThai, Wat Umong](https://watthai.co/temples/wat-umong?lang=en)
-- [Wikipedia, Manussiha](https://en.wikipedia.org/wiki/Manussiha)
-- [Wikipedia, Kandy Esala Perahera](https://en.wikipedia.org/wiki/Kandy_Esala_Perahera)
-- [LankaLibrary, Elephant lore](https://lankalibrary.com/myths/elephant.htm)
-- [Pantip, Wat Pha Lat visitor account](https://2g.pantip.com/cafe/blueplanet/topic/E12231983/E12231983.html)
-- Thailand Foundation, “Thai Mythical Creatures: Where to Find Them?” — <https://thailandfoundation.or.th/thai-mythical-creatures-where-to-find-them/>
-- Chiang Mai University, “Sihuhata” — <https://accl.cmu.ac.th/Knowledge/details/2681>
-- Phra Siddhipong Visuddhivangso, “The Faith and Benefits of the Midnight Alms-Round in Muang District, Chiang Mai Province” — <https://harrt.in.th/handle/123456789/5656>
-- “Making Monks, Making Men: The Role of Buddhist Monasticism in Shaping Northern Thai Identities” — <https://knowledge.uchicago.edu/nanna/record/1328>
-- Wikipedia, “Chofa” — <https://en.wikipedia.org/wiki/Chofa>
-- Prasirt Runra and Sukanya Sujachaya, “Tradition and Creativity of the Rahu Symbol in Buddhist Temples”, **Manusya** 22 (2019) — <https://digital.car.chula.ac.th/manusya/vol22/iss2/6/>
-- Asian Civilisations Museum, “Seated Phra Sangkachai” — <https://www.nhb.gov.sg/~/media/nhb/files/resources/publications/muse%20sg/bemuse_v5_issue1-vol5_issue1_battle_for_singapore.pdf>
-- Rebecca Hall, “Onward toward Heaven: Burning the Nok Hatsadiling”, Ars Orientalis 44 (2014) — <https://www.researchgate.net/publication/276444130_Onward_toward_Heaven_Burning_the_Nok_Hatsadiling>
-- Piyadech Arkarapotiwong, “Bringing Heaven Down, Carrying the Dead Up: The Phra Merumat and the Nok Hatsadiling as Ephemeral Funerary Art in Siam and Lanna”, **Arts** 15 (2026), 294 — <https://doi.org/10.3390/arts15120294>. See especially pp. 6–7 (cosmological comparison), 11–13 (Nok legends, structure and **poi lo**), and 15–18 (historical chronology and contemporary use).
-- Thanawat Taonoke, “Style and Origin of Upholders as Carrying Dwarfs at the Khlang Nai Archeological Site, Si Thep”, **IJAD** (2024) — <https://so07.tci-thaijo.org/index.php/ijad/article/download/5675/3902>
-- Wikipedia, “Mihintale” — <https://en.wikipedia.org/wiki/Mihintale>
-- “Artistic Connectivity between Amarāvatī and Sri Lanka” — <https://www.wisdomlib.org/history/essay/amaravati-art-study/d/doc1147548.html>
-- Khao Khlang Nai site information sign, Si Thep Historical Park.
-- Wikipedia, “Himavanta” — <https://en.wikipedia.org/wiki/Himavanta>
-- Fine Arts Department, Thailand, “Garuda” — <https://www.finearts.go.th/main/view/40440>
-- Chiang Mai University, Lanna Traditional House Museum, “Mom” (ตัวมอม) — <https://accl.cmu.ac.th/Knowledge/details/2549>
-- Phan Anh Tú, “The Signification of Naga in Thai Architectural and Sculptural Ornaments.”
-- Lamphun Provincial Government, “Wat Phra Yuen.”
-- MGR Online (2011), Thai-language visit to Wat Phra Yuen noting stucco Mom figures at an entrance stair — <https://mgronline.com/travel/detail/9540000124297>
-- [Hiram W. Woodward, “The Buddha’s Radiance”, Journal of the Siam Society 61.1 (1973)](https://thesiamsociety.org/wp-content/uploads/1973/03/JSS_061_1g_Woodward_BuddhasRadiance.pdf#page=2)
-- [Fine Arts Department, Buddha image terminology](https://finearts.go.th/storage/contents/2023/02/file/oXTU8RKfFytZh8iR4kl5hpbd3xOeCrJiJDsdhELK.pdf#page=57)
-- [Thai Archaeological Terminology Database, ประภาวลี](https://archaeology.sac.or.th/terminology/291)
-- [Thai Archaeological Terminology Database, ประภามณฑล](https://archaeology.sac.or.th/terminology/289)
-- [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm)
-- [Thailand Cultural Encyclopedia, lotus architectural elements](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=6077)
-- [Fine Arts Department, Lanna Buddha pedestal](https://www.finearts.go.th/storage/contents/BNnjF7rn86NcI1K0BGpBM0DxWxo31QYd7FIeE3H9.pdf#page=38)
-- [Chiang Mai National Museum, miniature chedi](https://www.finearts.go.th/chiangmaimuseum/categorie/general?dropdown_1=14&page=7)
-- [Thailand Cultural Encyclopedia, chedi in Northern Thailand](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=8834)
-- [Smarthistory, Thai Buddhist monasteries](https://smarthistory.org/thai-buddhist-monasteries/)
-- [Fine Arts Department, royal ceremonial vessels](https://www.finearts.go.th/storage/contents/2021/08/file/8K84nSwMcBH9aPxPTwWNzJFVXWOqUU3WuGIUL3wW.pdf#page=317)
-- [Vajirayana, พระเต้า and their ceremonial uses](https://vajirayana.org/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B4%E0%B8%9E%E0%B8%99%E0%B8%98%E0%B9%8C-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B9%80%E0%B8%98%E0%B8%AD-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%9E%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A0%E0%B8%9E%E0%B8%A4%E0%B8%92%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%99%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2)
-- [Penn Museum, elephant tusk carving 60-5-4](https://collections.penn.museum/collections/object/150161)
-- [Nan National Museum, Lanna altar platform](https://www.finearts.go.th/nanmuseum/view/47150-%E0%B9%81%E0%B8%97%E0%B9%88%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%8A%E0%B8%B5)
-- [Wikipedia, Jīvaka](https://en.wikipedia.org/wiki/J%C4%ABvaka)
-- [Insamian and Thitapanyo, Doctor Jīvaka Komārabhacca and the treatment of disease in Buddhism](https://so06.tci-thaijo.org/index.php/prij/article/download/243166/168824)
-- [THAILEX, Jivaka Komarabhacca](https://thailex.info/THAILEX/THAILEXENG/LEXICON/Jivaka%20Komarabhacca%20(%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%81%20%E0%B9%82%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%A0%E0%B8%B1%E0%B8%88%E0%B8%88%E0%B9%8C).htm)
-- [Wikipedia, Hopea ferrea](https://en.wikipedia.org/wiki/Hopea_ferrea)
-- [Wikipedia, Tree worship](https://en.wikipedia.org/wiki/Tree_worship)
-
-- [Fine Arts Department, Crowned and Bejeweled Naga-enthroned Buddha](https://www.finearts.go.th/storage/contents/2023/06/detail_file/83JH05kHYZxOz7qLwh1rl6ohSeypqZxE8oI1Sopm.pdf#page=70), p. 70.
-- [Asian Art Museum, Crowned and Bejeweled Naga-enthroned Buddha](https://searchcollection.asianart.org/objects/18617/crowned-and-bejeweled-nagaenthroned-buddha).
-- [Princess Maha Chakri Sirindhorn Anthropology Centre, Naga-Protected Buddha](https://seaarts.sac.or.th/artwork/230?lang=en).
-- [University of Michigan Museum of Art, Buddha Sheltered by Mucalinda](https://umma.umich.edu/objects/buddha-seated-in-the-ardha-padmasana-pose-in-dhyana-mudra-and-sheltered-by-mucalinda-1978-2-28/).
-- [Chung Tai World Museum, Posture of Royal Ease](https://www.ctwm.org.tw/en/pedia/posture-of-royal-ease).
-- Journal of Mekong Societies, “Types of Folktales and Representation of Nagas” — <https://so03.tci-thaijo.org/index.php/mekongjournal/article/download/84923/67652/>.
-- [Encyclopedia of Buddhism, Kṣitigarbha](https://www.encyclopediaofbuddhism.org/wiki/K%E1%B9%A3itigarbha).
-- [Buddha Tooth Relic Temple, Bodhisattva Kshitigarbha](https://www.goldenpagoda.org.sg/bodhisattva-kshitigarbha).
-- [Tsz Shan Monastery, Aeonic Illumination](https://www.tszshan.org/home/new/uploads/%E8%90%AC%E5%8F%A4%E4%B8%80%E7%87%88_A4_%E7%B2%BE%E8%A3%85%E7%89%88_.pdf#page=13).
-- [Smithsonian National Museum of Asian Art, Guanyin with Child](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/).
-- [Tsz Shan Monastery, Child-Giving Guanyin](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78).
-- [National Gallery of Victoria, Guanyin](https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/170601_BuddhasSmile_Labels.pdf#page=52).
-- [THAILEX, Ruesi Ta Fai](https://thailex.info/THAILEX/THAILEXENG/LEXICON/Thailand%20Lexicon%20-%20reusi%20tah%20fai%20%28%E0%B8%A4%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B8%95%E0%B8%B2%E0%B9%84%E0%B8%9F%29.htm).
-- [Buddha Magic, The Ruesi – Thai Hermits](https://www.buddhamagic.net/the-ruesi-thai-hermits/).
-- [Merit Messenger, Ruesi (Lersi): Thailand’s Hermit Sages](https://www.meritmessenger.com/en/articles/ruesi-lersi-thai-hermit-sage-amulet-guide).
-- [Thai Heritage, Shiva](https://thai-heritage.org/sukhothai/).
-- [Tourism Authority of Thailand, educational resource on King Naresuan](https://edutour.vantagestudio.net/node/18).
-- [Tourism Authority of Thailand, Connecting to Spiritual Thailand](https://api.tat.or.th/upload/live/multimedia/9730/Connecting_to_spiritual_Thailand.pdf#page=68).
-- [Department of Mineral Resources, Chiang Dao cave system guide](https://data.dmr.go.th/dataset/606facac-99ab-4a81-94b2-e9630f68861e/resource/9a4f13b3-281e-4962-88a5-201e972e3297/download/66_.pdf#page=21).
-- [Arts in Southeast Asia, Prasat Phimai](https://seaarts.sac.or.th/artwork/69?lang=en)
-- [Arts in Southeast Asia, The Main Sanctuary of Prasat Phimai](https://seaarts.sac.or.th/artwork/70?lang=en)
-- [Fine Arts Department, Phimai Historical Park](https://qrcode.finearts.go.th/index.php/th/historicalpark/phimai/phimai-01)
-- [Muang Boran Museum, The Phimai Sanctuary](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/)
-- [Thai Wikipedia, วัดธรรมจักรเสมาราม](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1)
-- [Princess Maha Chakri Sirindhorn Anthropology Centre, พระนอน](https://archaeology.sac.or.th/archaeology/176)
-- [Wikipedia, Dharma wheel](https://en.wikipedia.org/wiki/Dharma_wheel)
-- [Wikipedia, Dvaravati](https://en.wikipedia.org/wiki/Dvaravati)
-- [Wikipedia, Vanaspati](https://en.wikipedia.org/wiki/Vanaspati)
-- [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja)
-- [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180)
-- [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message)
-- [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1)
-- [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg)
-- [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747)
-
-**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. Figure 1 is a supplied annotated illustration, not a documentary photograph of a named temple. Photographs with `-960px.jpg` names are display versions; the image link opens the `-orig.jpg` original where available. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures 37 and 42 are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”.
-
 ## Places
 
 <div class="places-map" role="group" aria-label="Interactive location map" data-map-north="20.6" data-map-south="5.4" data-map-west="97.1" data-map-east="106.0">
@@ -3462,3 +3299,169 @@ The links attached to individual entries provide focused further reading. The so
   <p class="place-province">Tak Province</p>
   <p class="place-maps"><a href="https://www.google.com/maps?ll=17.239941,99.041751&amp;q=17.239941,99.041751&amp;hl=en&amp;t=m&amp;z=15" target="_blank" rel="noopener">Google Maps</a></p>
 </div>
+
+## Appendix: further detail
+
+Additional detail on selected figures and practices.
+
+<a id="app-funerary"></a>
+
+### The Nok Hatsadiling in funerary practice
+
+Figure 72 shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
+
+In older **poi lo** (ปอยล้อ) processions, the structure rested on coconut-palm logs and was hauled by the community. A 1973 account near Mae Sariang records a tug-of-war in which participants said they gained merit; the researcher interpreted the pulling as a way of drawing out the deceased monk's merit. This is valuable evidence, but it is one documented account, not proof that every procession had the same meaning. Craftsmen could animate the bird from inside, turning its head, curling its trunk, flapping its ears, blinking its eyes and scattering puffed rice. Contemporary bird pyres are rarely hauled through streets; they are generally assembled at the cremation ground, and are chiefly commissioned for senior monks and revered **khruba**. The study's chronology traces the earliest recorded royal use to Queen Wisutthithewi's funeral in 1578, under Burmese suzerainty; this is the earliest recorded case, not proof that the custom originated then.
+
+<a id="app-alms"></a>
+
+### Peng Pud: the midnight alms-round
+
+**Name and date.** *Peng* (เป็ง) is the full moon and *Pud* (ปุ๊ด) is Wednesday. The alms-round is held only when the fifteenth day of the waxing moon falls on a Wednesday. That may happen once or twice in a year, or not at all.
+
+**Belief.** Phra Upakhut, an arahant with extraordinary powers, is believed to rise from the “navel of the ocean” (สะดือทะเล) on this night and go among people in the form of a novice. Giving him alms is hoped to bring blessing, good fortune and prosperity.
+
+**How it is observed.** In Chiang Mai a well-known gathering is at Wat Upakhut on Tha Phae Road, where people also pay respect to images of Upakhut. The night runs from Tuesday into Wednesday. Devotees bring rice, dry food and drinking water and wait in the temple and along the alms route. In 2026, on the night of 28–29 July, monks and novices chanted from about 22:00 and set out on their alms-round at midnight. Crowds were large and nearby roads were temporarily closed.
+
+**Background.** The custom is described as part of Lanna culture that blends Tai Lue practice, shaped by contact with Burma and southern China, with Shan culture.
+
+**Sources.** [The Standard (2026)](https://thestandard.co/peng-pud-midnight-alms-chiang-mai/); [Thai News Agency](https://tna.mcot.net/tna-180312); [Thairath](https://www.thairath.co.th/news/local/north/1524091); [Chiang Mai study of midnight alms](https://harrt.in.th/handle/123456789/5656); [research on Lanna monastic life](https://knowledge.uchicago.edu/nanna/record/1328).
+
+<a id="app-thammachak"></a>
+
+### Wat Thammachak Semaram: reclining Buddha, Dhammacakka and museum
+
+**Site.** Wat Thammachak Semaram (วัดธรรมจักรเสมาราม), also called Wat Phra Non Khlong Khwang (วัดพระนอนคลองขวาง), stands at Ban Khlong Khwang, Tambon Sema, Sung Noen district, Nakhon Ratchasima, southwest of the ancient city of Mueang Sema. The SAC archaeological database gives coordinates of about 14.9160 N, 101.7934 E and describes a Dvaravati-period sacred site with later Khmer elements.
+
+**Reclining Buddha.** The image is made of red sandstone (หินทรายแดง) from several large blocks arranged along a north–south axis. SAC gives its length as about 13.3 m and height as about 2.8 m. It lies on its right side with the head to the south and the face turned east. The head is built from four stacked sandstone slabs; the long body is a single large block, broken from the navel down to the feet, whose soles remain recognizable. The style combines Dvaravati traits with local features, dated by SAC to around the 15th Buddhist century (c. 10th century CE); the site's broader archaeological date spans the 13th–14th and 15th–17th Buddhist centuries. A brick viharn originally enclosed the image. The present steel-framed shelter was built in 1993–94 (พ.ศ. 2536–2537). The site is a registered ancient monument: SAC lists ancient-monument declarations in 1936 and 1952, while the supplied plaque transcription mentions Royal Gazette registration with dates 21 January 1989 and 18 June 2022, but its volume and page wording is garbled and should be checked against the plaque.
+
+**Dhammacakka.** The sandstone wheel was found in front of the reclining Buddha and is now displayed in the temple's wheel museum (อาคารจัดแสดงโบราณวัตถุเสมาธรรมจักร, built 1996). The site plaque assigns it to Dvaravati art, 13th Buddhist century, describes it as a free-standing Dhammacakka with alternating circular and rhombus-shaped floral patterns around the rim, and notes a mythical creature resembling a Garuda or Kala at the bottom. The supplied transcription also says it features “11 different Dharma Chakra designs,” but that wording is ambiguous and is not treated as a firm count in the main entry. SAC records a diameter of 1.2 m and hub diameter of 31 cm; excavation also found a crouching deer and a Dhammacakka pillar, suggesting the wheel originally stood on a pillar with a deer in front. SAC suggests the wheel was probably made at the same time as the reclining Buddha and Mueang Sema (around the 15th Buddhist century), while the temple plaque gives the 13th Buddhist century; the sources therefore differ slightly on date. The museum display shows the wheel with a carved pillar, a large circular base and a reconstruction diagram.
+
+**Sources.** Site plaque (transcription supplied by the contributor); [Princess Maha Chakri Sirindhorn Anthropology Centre, พระนอน](https://archaeology.sac.or.th/archaeology/176); [Thai Wikipedia, วัดธรรมจักรเสมาราม](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1); [Wikipedia, Dharma wheel](https://en.wikipedia.org/wiki/Dharma_wheel); [Wikipedia, Dvaravati](https://en.wikipedia.org/wiki/Dvaravati).
+
+<a id="app-phimai"></a>
+
+### Prasat Hin Phimai: the Prang Prathan and its ornaments
+
+**The temple and its tower.** Prasat Hin Phimai (ปราสาทหินพิมาย), at Phimai in Nakhon Ratchasima, is the largest ancient Khmer temple in Thailand. The main sanctuary, Prang Prathan, was built of white sandstone and faces south, an unusual orientation. The Arts in Southeast Asia record dates the complex principally to the 11th–12th centuries and describes Baphuon and Angkor Wat elements; an older brick tower lies beneath the present sanctuary. It was a Mahayana Buddhist foundation, though its sculpture also includes Hindu mythology. The temple was restored in the 1960s using anastylosis, and the SAC record notes that its curving tower and high base moulding reflect local Khmer-Thai aesthetics shared with Prasat Phanom Rung.
+
+**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of Figure 82; the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga (Figure 7); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in Figure 82, and that specific makara or naga identifications on the foreground mandapa require closer evidence.
+
+**Nāga-protected Buddha (Figure 7).** The seated stone Buddha in the inner chamber is a Bayon-style Khmer Buddhist image sheltered by a Nāga, associated with the late 12th–early 13th century and Jayavarman VII. It should not be confused with the crowned, bejewelled Nāga-protected Buddha in royal attire at Wat Tham Pakpiang (Figure 8).
+
+**Other motifs.** Nāgas are multi-headed serpents associated with water, fertility and protection, appearing in the entrance balustrades and as protectors of the Buddha. Garuda is the divine bird and vehicle of Vishnu, representing divine authority and protection, and appears in the temple's Hindu iconography. Shiva Nataraja, Shiva as Lord of the Cosmic Dance, represents cosmic creation and destruction. Makara is a mythical aquatic composite creature associated with water and protective thresholds; specific examples in the photograph remain unidentified. Kala is the protective time-face found on lintels and entrance decoration. Apsaras and devatas are celestial female and divine figures identifiable by elaborate headdresses, jewellery and garments; on the weathered mandapa they should not be identified individually without closer photographs.
+
+**Sources.** [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/69?lang=en); [Phimai Historical Park – Fine Arts Department, Thailand](https://qrcode.finearts.go.th/index.php/th/historicalpark/phimai/phimai-01); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/).
+
+<a id="app-phimai-dvaravati"></a>
+
+### Dvaravati sculptures from Phimai
+
+Two Dvaravati objects in the Phimai museum are shown in Figure 81. The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
+
+The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati art, 8th–10th centuries (1,100–1,300 years old), found at Phimai Temple, Phimai district, Nakhon Ratchasima. The label calls the Buddha-above-Vanaspati a distinctive Dvaravati feature and evidence for the transmission of Dvaravati influence from the central region to the Khorat Plateau. The stele shows a central standing Buddha in a long robe, flanked by two standing figures and standing on a crouching Vanaspati face or mask. Vanaspati is a tree or vegetation deity (“lord of plants”), so the image is generally read as the Buddha's teaching surpassing nature spirits and is linked to tree veneration.
+
+**Sources.** Museum labels at Phimai Historical Park; [Wikipedia, Dvaravati](https://en.wikipedia.org/wiki/Dvaravati); [Wikipedia, Vanaspati](https://en.wikipedia.org/wiki/Vanaspati).
+
+<a id="app-phimai-lintels"></a>
+
+### Prasat Hin Phimai lintels: plaques, iconography and sources
+
+The lintels in Figures 83–87 are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
+
+**Five Buddhas (Figure 83).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
+
+**Standing Buddha and Buddha above Kala's face (Figure 84).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
+
+**Krishna lintels (Figure 85).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
+
+Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and provenance. It describes a person standing on a lion's back and ripping off its hind leg, while two other lions spit floral garlands from their mouths. The garland ends are carved with the kan to dok pattern; above the garlands are standing leaves, and below them are downward-curled leaves. The plaque says it is speculated that this relief depicts Krishna, the eighth avatar of Narayana, but notes that he never fights a lion in Indian Krishna legends, so the depiction of his fight against a lion is unique to ancient Khmer culture.
+
+**Shiva Nataraja (Figures 86–87).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
+
+**Sources.** Site plaques at Phimai; [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180); [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message); [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1); [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg); [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747); [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/); [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja).
+
+## Sources and further reading
+
+The links attached to individual entries provide focused further reading. The sources below are starting points; popular devotional practices are often shrine-specific, so local temple explanations should take precedence over generalisations.
+
+- [WatThai, Wat Umong](https://watthai.co/temples/wat-umong?lang=en)
+- [Wikipedia, Manussiha](https://en.wikipedia.org/wiki/Manussiha)
+- [Wikipedia, Kandy Esala Perahera](https://en.wikipedia.org/wiki/Kandy_Esala_Perahera)
+- [LankaLibrary, Elephant lore](https://lankalibrary.com/myths/elephant.htm)
+- [Pantip, Wat Pha Lat visitor account](https://2g.pantip.com/cafe/blueplanet/topic/E12231983/E12231983.html)
+- Thailand Foundation, “Thai Mythical Creatures: Where to Find Them?” — <https://thailandfoundation.or.th/thai-mythical-creatures-where-to-find-them/>
+- Chiang Mai University, “Sihuhata” — <https://accl.cmu.ac.th/Knowledge/details/2681>
+- Phra Siddhipong Visuddhivangso, “The Faith and Benefits of the Midnight Alms-Round in Muang District, Chiang Mai Province” — <https://harrt.in.th/handle/123456789/5656>
+- “Making Monks, Making Men: The Role of Buddhist Monasticism in Shaping Northern Thai Identities” — <https://knowledge.uchicago.edu/nanna/record/1328>
+- Wikipedia, “Chofa” — <https://en.wikipedia.org/wiki/Chofa>
+- Prasirt Runra and Sukanya Sujachaya, “Tradition and Creativity of the Rahu Symbol in Buddhist Temples”, **Manusya** 22 (2019) — <https://digital.car.chula.ac.th/manusya/vol22/iss2/6/>
+- Asian Civilisations Museum, “Seated Phra Sangkachai” — <https://www.nhb.gov.sg/~/media/nhb/files/resources/publications/muse%20sg/bemuse_v5_issue1-vol5_issue1_battle_for_singapore.pdf>
+- Rebecca Hall, “Onward toward Heaven: Burning the Nok Hatsadiling”, Ars Orientalis 44 (2014) — <https://www.researchgate.net/publication/276444130_Onward_toward_Heaven_Burning_the_Nok_Hatsadiling>
+- Piyadech Arkarapotiwong, “Bringing Heaven Down, Carrying the Dead Up: The Phra Merumat and the Nok Hatsadiling as Ephemeral Funerary Art in Siam and Lanna”, **Arts** 15 (2026), 294 — <https://doi.org/10.3390/arts15120294>. See especially pp. 6–7 (cosmological comparison), 11–13 (Nok legends, structure and **poi lo**), and 15–18 (historical chronology and contemporary use).
+- Thanawat Taonoke, “Style and Origin of Upholders as Carrying Dwarfs at the Khlang Nai Archeological Site, Si Thep”, **IJAD** (2024) — <https://so07.tci-thaijo.org/index.php/ijad/article/download/5675/3902>
+- Wikipedia, “Mihintale” — <https://en.wikipedia.org/wiki/Mihintale>
+- “Artistic Connectivity between Amarāvatī and Sri Lanka” — <https://www.wisdomlib.org/history/essay/amaravati-art-study/d/doc1147548.html>
+- Khao Khlang Nai site information sign, Si Thep Historical Park.
+- Wikipedia, “Himavanta” — <https://en.wikipedia.org/wiki/Himavanta>
+- Fine Arts Department, Thailand, “Garuda” — <https://www.finearts.go.th/main/view/40440>
+- Chiang Mai University, Lanna Traditional House Museum, “Mom” (ตัวมอม) — <https://accl.cmu.ac.th/Knowledge/details/2549>
+- Phan Anh Tú, “The Signification of Naga in Thai Architectural and Sculptural Ornaments.”
+- Lamphun Provincial Government, “Wat Phra Yuen.”
+- MGR Online (2011), Thai-language visit to Wat Phra Yuen noting stucco Mom figures at an entrance stair — <https://mgronline.com/travel/detail/9540000124297>
+- [Hiram W. Woodward, “The Buddha’s Radiance”, Journal of the Siam Society 61.1 (1973)](https://thesiamsociety.org/wp-content/uploads/1973/03/JSS_061_1g_Woodward_BuddhasRadiance.pdf#page=2)
+- [Fine Arts Department, Buddha image terminology](https://finearts.go.th/storage/contents/2023/02/file/oXTU8RKfFytZh8iR4kl5hpbd3xOeCrJiJDsdhELK.pdf#page=57)
+- [Thai Archaeological Terminology Database, ประภาวลี](https://archaeology.sac.or.th/terminology/291)
+- [Thai Archaeological Terminology Database, ประภามณฑล](https://archaeology.sac.or.th/terminology/289)
+- [THAILEX, chedi and chattra terminology](https://thailex.info/THAILEX/THAILEXENG/LEXICON/c.htm)
+- [Thailand Cultural Encyclopedia, lotus architectural elements](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=6077)
+- [Fine Arts Department, Lanna Buddha pedestal](https://www.finearts.go.th/storage/contents/BNnjF7rn86NcI1K0BGpBM0DxWxo31QYd7FIeE3H9.pdf#page=38)
+- [Chiang Mai National Museum, miniature chedi](https://www.finearts.go.th/chiangmaimuseum/categorie/general?dropdown_1=14&page=7)
+- [Thailand Cultural Encyclopedia, chedi in Northern Thailand](https://db.sac.or.th/thailand-cultural-encyclopedia/detail.php?id=8834)
+- [Smarthistory, Thai Buddhist monasteries](https://smarthistory.org/thai-buddhist-monasteries/)
+- [Fine Arts Department, royal ceremonial vessels](https://www.finearts.go.th/storage/contents/2021/08/file/8K84nSwMcBH9aPxPTwWNzJFVXWOqUU3WuGIUL3wW.pdf#page=317)
+- [Vajirayana, พระเต้า and their ceremonial uses](https://vajirayana.org/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%99%E0%B8%B4%E0%B8%9E%E0%B8%99%E0%B8%98%E0%B9%8C-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%87%E0%B8%A8%E0%B9%8C%E0%B9%80%E0%B8%98%E0%B8%AD-%E0%B8%81%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%9E%E0%B8%B4%E0%B8%97%E0%B8%A2%E0%B8%A5%E0%B8%B2%E0%B8%A0%E0%B8%9E%E0%B8%A4%E0%B8%92%E0%B8%B4%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%99%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%A9%E0%B8%B2)
+- [Penn Museum, elephant tusk carving 60-5-4](https://collections.penn.museum/collections/object/150161)
+- [Nan National Museum, Lanna altar platform](https://www.finearts.go.th/nanmuseum/view/47150-%E0%B9%81%E0%B8%97%E0%B9%88%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%8A%E0%B8%B8%E0%B8%81%E0%B8%8A%E0%B8%B5)
+- [Wikipedia, Jīvaka](https://en.wikipedia.org/wiki/J%C4%ABvaka)
+- [Insamian and Thitapanyo, Doctor Jīvaka Komārabhacca and the treatment of disease in Buddhism](https://so06.tci-thaijo.org/index.php/prij/article/download/243166/168824)
+- [THAILEX, Jivaka Komarabhacca](https://thailex.info/THAILEX/THAILEXENG/LEXICON/Jivaka%20Komarabhacca%20(%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%81%20%E0%B9%82%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%A0%E0%B8%B1%E0%B8%88%E0%B8%88%E0%B9%8C).htm)
+- [Wikipedia, Hopea ferrea](https://en.wikipedia.org/wiki/Hopea_ferrea)
+- [Wikipedia, Tree worship](https://en.wikipedia.org/wiki/Tree_worship)
+
+- [Fine Arts Department, Crowned and Bejeweled Naga-enthroned Buddha](https://www.finearts.go.th/storage/contents/2023/06/detail_file/83JH05kHYZxOz7qLwh1rl6ohSeypqZxE8oI1Sopm.pdf#page=70), p. 70.
+- [Asian Art Museum, Crowned and Bejeweled Naga-enthroned Buddha](https://searchcollection.asianart.org/objects/18617/crowned-and-bejeweled-nagaenthroned-buddha).
+- [Princess Maha Chakri Sirindhorn Anthropology Centre, Naga-Protected Buddha](https://seaarts.sac.or.th/artwork/230?lang=en).
+- [University of Michigan Museum of Art, Buddha Sheltered by Mucalinda](https://umma.umich.edu/objects/buddha-seated-in-the-ardha-padmasana-pose-in-dhyana-mudra-and-sheltered-by-mucalinda-1978-2-28/).
+- [Chung Tai World Museum, Posture of Royal Ease](https://www.ctwm.org.tw/en/pedia/posture-of-royal-ease).
+- Journal of Mekong Societies, “Types of Folktales and Representation of Nagas” — <https://so03.tci-thaijo.org/index.php/mekongjournal/article/download/84923/67652/>.
+- [Encyclopedia of Buddhism, Kṣitigarbha](https://www.encyclopediaofbuddhism.org/wiki/K%E1%B9%A3itigarbha).
+- [Buddha Tooth Relic Temple, Bodhisattva Kshitigarbha](https://www.goldenpagoda.org.sg/bodhisattva-kshitigarbha).
+- [Tsz Shan Monastery, Aeonic Illumination](https://www.tszshan.org/home/new/uploads/%E8%90%AC%E5%8F%A4%E4%B8%80%E7%87%88_A4_%E7%B2%BE%E8%A3%85%E7%89%88_.pdf#page=13).
+- [Smithsonian National Museum of Asian Art, Guanyin with Child](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/).
+- [Tsz Shan Monastery, Child-Giving Guanyin](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78).
+- [National Gallery of Victoria, Guanyin](https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/170601_BuddhasSmile_Labels.pdf#page=52).
+- [THAILEX, Ruesi Ta Fai](https://thailex.info/THAILEX/THAILEXENG/LEXICON/Thailand%20Lexicon%20-%20reusi%20tah%20fai%20%28%E0%B8%A4%E0%B8%B2%E0%B8%A9%E0%B8%B5%E0%B8%95%E0%B8%B2%E0%B9%84%E0%B8%9F%29.htm).
+- [Buddha Magic, The Ruesi – Thai Hermits](https://www.buddhamagic.net/the-ruesi-thai-hermits/).
+- [Merit Messenger, Ruesi (Lersi): Thailand’s Hermit Sages](https://www.meritmessenger.com/en/articles/ruesi-lersi-thai-hermit-sage-amulet-guide).
+- [Thai Heritage, Shiva](https://thai-heritage.org/sukhothai/).
+- [Tourism Authority of Thailand, educational resource on King Naresuan](https://edutour.vantagestudio.net/node/18).
+- [Tourism Authority of Thailand, Connecting to Spiritual Thailand](https://api.tat.or.th/upload/live/multimedia/9730/Connecting_to_spiritual_Thailand.pdf#page=68).
+- [Department of Mineral Resources, Chiang Dao cave system guide](https://data.dmr.go.th/dataset/606facac-99ab-4a81-94b2-e9630f68861e/resource/9a4f13b3-281e-4962-88a5-201e972e3297/download/66_.pdf#page=21).
+- [Arts in Southeast Asia, Prasat Phimai](https://seaarts.sac.or.th/artwork/69?lang=en)
+- [Arts in Southeast Asia, The Main Sanctuary of Prasat Phimai](https://seaarts.sac.or.th/artwork/70?lang=en)
+- [Fine Arts Department, Phimai Historical Park](https://qrcode.finearts.go.th/index.php/th/historicalpark/phimai/phimai-01)
+- [Muang Boran Museum, The Phimai Sanctuary](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/)
+- [Thai Wikipedia, วัดธรรมจักรเสมาราม](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1)
+- [Princess Maha Chakri Sirindhorn Anthropology Centre, พระนอน](https://archaeology.sac.or.th/archaeology/176)
+- [Wikipedia, Dharma wheel](https://en.wikipedia.org/wiki/Dharma_wheel)
+- [Wikipedia, Dvaravati](https://en.wikipedia.org/wiki/Dvaravati)
+- [Wikipedia, Vanaspati](https://en.wikipedia.org/wiki/Vanaspati)
+- [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja)
+- [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180)
+- [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message)
+- [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1)
+- [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg)
+- [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747)
+
+**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. Figure 1 is a supplied annotated illustration, not a documentary photograph of a named temple. Photographs with `-960px.jpg` names are display versions; the image link opens the `-orig.jpg` original where available. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures 37 and 42 are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”.
+
