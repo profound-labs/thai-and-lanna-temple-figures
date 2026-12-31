@@ -13,10 +13,10 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
 - `docs/images/` — all photographs used by `docs/index.md` (242 JPEG files at the top level: 69 `-960px.jpg` display images, 66 `-orig.jpg` originals, 88 `-thumb.jpg` gallery thumbnails, plus Wikimedia-sourced photos).
-- `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map.
-- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
-- `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
-- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=17` cache-buster), `attr_list` and `md_in_html`.
+- `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map and the Timeline map.
+- `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, Timeline map, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
+- `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, Timeline map toggle/carousel, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
+- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=19` cache-buster), `attr_list` and `md_in_html`.
 - `Makefile` — production build goes to `../thai-and-lanna-temple-figures_gh-pages/`.
 - `incoming/` — local-only staging for unprocessed photos; gitignored and should be emptied after processing. Never commit it.
 
@@ -141,8 +141,8 @@ Markup for each note:
 
 ## JavaScript, caching, and browser checks
 
-- `docs/javascripts/extra.js` handles note toggles, gallery masonry/toggle, place figure lists, and the interactive Places map (markers, labels, zoom, pan, and controls). Place links and map marker/label links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
-- `mkdocs.yml` loads `javascripts/extra.js?v=17` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
+- `docs/javascripts/extra.js` handles note toggles, gallery masonry/toggle, place figure lists, the Timeline map toggle/carousel, and the interactive Places map (markers, labels, zoom, pan, and controls). Place links and map marker/label links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
+- `mkdocs.yml` loads `javascripts/extra.js?v=19` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
 - `mkdocs build --strict` and `node --check` do not prove interactive behavior. This environment had no browser or jsdom; do not report click/drag/pinch/scroll behavior as verified without testing in a real browser. If a user reports stale behavior, inspect the built `<script src>` and browser cache/console before changing logic.
 - After JS changes, also run `node --check docs/javascripts/extra.js`; after CSS/JS changes, re-run the strict build and check that the built HTML has the current `?v=` URL.
 
@@ -216,6 +216,14 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: default` at scale 1 with `grab`/`grabbing` when zoomed; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2026-12-31)
+
+- Integrated the handoff `incoming/thai-religious-culture-maps.html` widget as `## Timeline` immediately after the gallery and before `## General features of a Buddha shrine`; removed the handoff file and emptied `incoming/`.
+- Timeline markup lives in `docs/index.md` using the existing `images/svg/Thailand_location_map.svg` background (not the handoff base64 copy); styles were ported into `docs/stylesheets/extra.css` under `.md-typeset .trw`, and the carousel/data/controls into `setupTimelineMap` in `docs/javascripts/extra.js` (re-bound through `document$`).
+- The Timeline map is collapsed initially like the gallery: `.timeline-map-toggle` sits above `.timeline-map-viewport`, which clips the whole `.trw` widget to 22.5vh with a bottom fade and toggles `.is-open` on `.timeline-map` ("open map"/"close map"). Internal widget headings were demoted to h3; source URLs were canonicalised and the Commons attribution corrected to NordNordWest, CC BY 3.0.
+- Timeline autoplay is paused while collapsed: opening starts it (unless `prefers-reduced-motion`), closing stops it.
+- Counts unchanged (88 figures, 189 notes/toggles, 36 places, 84 `.place-link` links, 242 JPEGs). `extra.js` cache-buster bumped to `?v=19`; `mkdocs build --strict` passes, but interactive Timeline behavior was not browser-tested here.
 
 ## Session notes (2026-12-30)
 

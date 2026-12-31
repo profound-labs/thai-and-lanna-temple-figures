@@ -366,6 +366,29 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
   </div>
 </div>
 
+## Timeline
+
+<div class="timeline-map">
+  <button class="timeline-map-toggle" type="button" aria-expanded="false" aria-controls="timeline-map-viewport">open map</button>
+  <div class="timeline-map-viewport" id="timeline-map-viewport">
+    <div class="trw" id="trw">
+      <h3 class="trw-title">Religious cultures of Thailand</h3>
+      <nav class="bar" aria-label="Time periods"></nav>
+      <div class="cap"></div>
+      <div class="map">
+        <img alt="" src="images/svg/Thailand_location_map.svg" loading="lazy" decoding="async" width="1051" height="1849">
+        <svg viewBox="0 0 1051.164 1849.133" role="img" font-family="Georgia,serif"></svg>
+        <div class="legend"></div>
+      </div>
+      <div class="ctl"><button type="button" data-a="prev">Previous</button><button type="button" data-a="play"></button><button type="button" data-a="next">Next</button></div>
+      <div class="src"></div>
+      <p><small>Shaded areas are an interpretive sketch of influence, not borders. Eras overlap. Background: <a href="https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg">Thailand location map</a> by NordNordWest, CC BY 3.0, via Wikimedia Commons; markers and shading added.</small></p>
+      <h3>Timeline and sources</h3>
+      <ol class="tl"></ol>
+    </div>
+  </div>
+</div>
+
 ## General features of a Buddha shrine
 
 <div class="figure" id="figure-1">

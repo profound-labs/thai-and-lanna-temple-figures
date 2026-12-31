@@ -58,6 +58,326 @@ function setupGallery(root) {
   });
 }
 
+function setupTimelineMap(root) {
+  (root || document).querySelectorAll(".trw").forEach(function (widget) {
+    if (widget.dataset.timelineBound) return;
+    widget.dataset.timelineBound = "true";
+
+    var $ = function (selector) {
+      return widget.querySelector(selector);
+    };
+    var P = {
+      pp: [102.36, 17.73, "Phu Phrabat", 1],
+      bc: [103.24, 17.41, "Ban Chiang"],
+      np: [100.06, 13.82, "Nakhon Pathom", 1],
+      ut: [99.9, 14.37, "U Thong", 1],
+      st: [101.15, 15.47, "Si Thep"],
+      fd: [103.5, 16.3, "Fa Daet"],
+      ch: [99.2, 9.38, "Chaiya", 1],
+      ns: [99.96, 8.43, "Nakhon Si Thammarat"],
+      ya: [101.3, 6.55, "Yarang"],
+      hp: [99, 18.58, "Lamphun"],
+      lb: [100.6, 14.8, "Lopburi"],
+      pm: [102.5, 15.22, "Phimai"],
+      pr: [102.94, 14.53, "Phanom Rung"],
+      ak: [103.87, 13.41, "Angkor"],
+      sk: [99.8, 17, "Sukhothai", 1],
+      cm: [98.98, 18.8, "Chiang Mai", 1],
+      cs: [100.08, 20.27, "Chiang Saen"],
+      ay: [100.57, 14.35, "Ayutthaya"],
+      bk: [100.5, 13.75, "Bangkok"]
+    };
+    var E = [
+      {
+        n: "Early",
+        t: "Spirits and first Indian contact",
+        d: "Before c. 500 CE",
+        p: ["bc", "ut"],
+        z: [[103, 17, 70, 50, "#8a7a55"], [100, 13.5, 45, 75, "#c77d2e"]],
+        c: "Local spirit and ancestor beliefs meet Indian traders, bringing early Buddhist and Brahmanical ideas.",
+        b: ["Ancestor and nature spirits, later woven into Buddhism", "Indian contact grows; the story of Ashoka’s missionaries to Suvarnabhumi is tradition, not proven history"]
+      },
+      {
+        n: "Dvaravati",
+        t: "Mon Dvaravati",
+        d: "c. 500s–1000s",
+        p: ["np", "ut", "st", "fd", "lb", "pp", "hp"],
+        z: [[100.5, 14.6, 70, 80, "#d69a00"], [102.9, 16.2, 70, 45, "#d69a00"]],
+        c: "Mon-speaking towns spread mainly Theravada Buddhism, with Hindu rites also present.",
+        b: ["Stone wheels of the Law, large stupas and sacred boundary stones (sema), as at Phu Phrabat", "Si Thep shows religious diversity, not Buddhism alone", "A shared culture of many towns more than one unified state"]
+      },
+      {
+        n: "Srivijaya",
+        t: "Srivijaya and Mahayana in the south",
+        d: "c. 600s–1200s",
+        p: ["ch", "ns", "ya", "np"],
+        z: [[100, 8.3, 60, 95, "#2b7a8c"], [100.3, 14.5, 60, 70, "#d69a00"]],
+        c: "Maritime links carry Mahayana Buddhism into the peninsula while Dvaravati continues farther north.",
+        b: ["Bodhisattva images, notably the 7th–8th century Avalokiteshvara of Chaiya", "Nakhon Si Thammarat (Tambralinga) was its own polity, at times tied to Srivijaya", "Hindu shrines and Theravada communities coexist"]
+      },
+      {
+        n: "Khmer",
+        t: "Khmer and Lopburi",
+        d: "c. 900s–1200s",
+        p: ["ak", "pm", "pr", "lb", "hp"],
+        z: [[102.8, 14.8, 110, 55, "#a63d32"], [100.6, 14.9, 48, 55, "#a63d32"], [99.1, 18.4, 35, 45, "#d69a00"]],
+        c: "Angkor’s power brings Hinduism and Mahayana Buddhism. Haripunchai, at Lamphun, stays a Mon Buddhist centre.",
+        b: ["Stone temples: Phimai (Buddhist), Phanom Rung (Shaiva)", "Lopburi style and prang towers; Theravada persists", "Lan Na’s founder Mangrai took Haripunchai in 1292"]
+      },
+      {
+        n: "Sukhothai",
+        t: "Sukhothai and early Lan Na",
+        d: "c. 1238–1438",
+        p: ["sk", "cm", "cs", "ns", "lb"],
+        z: [[99.9, 17, 55, 60, "#e07b16"], [99.5, 19.3, 65, 55, "#7b5aa6"], [99.9, 8.5, 35, 55, "#e07b16"]],
+        c: "Tai rulers adopt Sri Lankan Theravada, linked through Nakhon Si Thammarat.",
+        b: ["Kings present themselves as righteous Buddhist rulers", "Walking Buddha images and lotus-bud chedis", "Chiang Mai founded in 1296"]
+      },
+      {
+        n: "Ayutthaya",
+        t: "Ayutthaya and Lan Na",
+        d: "1351–1767",
+        p: ["ay", "cm", "ns", "lb"],
+        z: [[100.3, 13.8, 75, 130, "#e07b16"], [99.5, 19, 65, 60, "#7b5aa6"], [101, 6.8, 55, 40, "#3d8a4f"]],
+        c: "Theravada kingship with Brahman court ritual. Islam grows in the far south.",
+        b: ["Khmer-derived royal ceremony joins Buddhist patronage", "Lan Na hosts a Buddhist council in 1477; Burmese rule from 1558", "Siamese monks help revive ordination in Sri Lanka in 1753"]
+      },
+      {
+        n: "Bangkok",
+        t: "Rattanakosin reform",
+        d: "1782–1932",
+        p: ["bk", "cm", "ns"],
+        z: [[101, 14, 135, 190, "#e07b16"], [101, 6.7, 50, 35, "#3d8a4f"]],
+        c: "Bangkok restores texts and temples, then centralises the monkhood.",
+        b: ["Tipitaka council in 1788", "Prince-monk Mongkut begins the Thammayut reform in the 1830s", "Sangha Act of 1902 brings monks under national administration"]
+      },
+      {
+        n: "Today",
+        t: "Modern plural Thailand",
+        d: "1932–present",
+        p: ["bk", "cm", "ns", "ya"],
+        z: [[101, 15, 150, 210, "#e07b16"], [101.2, 6.6, 55, 35, "#3d8a4f"]],
+        c: "A 2021 official count: 92.5% Buddhist, 5.4% Muslim, 1.2% Christian.",
+        b: ["Forest tradition and new Buddhist movements", "Spirit shrines and Hindu deities remain part of daily practice", "Chinese Mahayana, Christian, Sikh and Hindu communities"]
+      }
+    ];
+    var S = [
+      [
+        ["Ban Chiang (UNESCO list)", "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Thailand"],
+        ["Early history of Thailand", "https://en.wikipedia.org/wiki/Early_history_of_Thailand"]
+      ],
+      [
+        ["UNESCO: Si Thep", "https://whc.unesco.org/en/list/1662/"],
+        ["Phu Phrabat, Thai MFA", "https://mfa.go.th/en/content/phu-phrabat-world-heritage-eng"],
+        ["Lavo Kingdom", "https://en.wikipedia.org/wiki/Lavo_Kingdom"]
+      ],
+      [
+        ["Avalokiteshvara of Chaiya", "https://en.wikipedia.org/wiki/Avalokiteshvara_of_Chaiya"],
+        ["Tambralinga", "https://en.wikipedia.org/wiki/Tambralinga"]
+      ],
+      [
+        ["Phanom Rung (UNESCO list)", "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Thailand"],
+        ["Haripunchai", "https://en.wikipedia.org/wiki/Haripunchai"],
+        ["Si Thep and Phimai", "https://en.wikipedia.org/wiki/Si_Thep_(ancient_city)"]
+      ],
+      [
+        ["Thai art", "https://en.wikipedia.org/wiki/Thai_art"],
+        ["Rough Guides: history", "https://www.roughguides.com/thailand/history/"]
+      ],
+      [
+        ["Lan Na and the 1477 council", "https://en.wikipedia.org/wiki/Lanna"],
+        ["Siam Nikaya, 1753", "https://en.wikipedia.org/wiki/Siam_Nikaya"]
+      ],
+      [
+        ["Thammayut order", "https://en.wikipedia.org/wiki/Thammayut"],
+        ["Sangha law of 1902", "https://countrystudies.us/thailand/54.htm"],
+        ["Councils in Thailand", "https://www.wisdomlib.org/history/essay/buddhist-education-in-thailand/d/doc1210913.html"]
+      ],
+      [
+        ["US religious freedom report 2023", "https://www.ecoi.net/en/document/2111971.html"],
+        ["Buddhism in Thailand", "https://en.wikipedia.org/wiki/Buddhism_in_Thailand"]
+      ]
+    ];
+    var K = {
+      "#8a7a55": "Spirit and ancestor beliefs",
+      "#c77d2e": "Early Indian contact",
+      "#d69a00": "Mon Buddhism",
+      "#2b7a8c": "Peninsular Mahayana and Hindu",
+      "#a63d32": "Khmer Hindu and Mahayana",
+      "#e07b16": "Theravada",
+      "#7b5aa6": "Lan Na Theravada",
+      "#3d8a4f": "Islam"
+    };
+    var L = ["Early", "500s", "600s", "900s", "1238", "1351", "1782", "1932"];
+
+    var map = $(".map svg");
+    var cap = $(".cap");
+    var play = $('[data-a="play"]');
+    var bar = $(".bar");
+    var src = $(".src");
+    var legend = $(".legend");
+    var list = $(".tl");
+    var wrapper = widget.closest(".timeline-map");
+    var toggle = wrapper ? wrapper.querySelector(".timeline-map-toggle") : null;
+    if (!map || !cap || !play || !bar || !src || !legend || !list) return;
+
+    var current = 0;
+    var timer = null;
+
+    var timelineX = function (lon) {
+      return 30.47 + (lon - 97.344) * 117.87;
+    };
+    var timelineY = function (lat) {
+      return 16.63 + (20.465 - lat) * 121.67;
+    };
+    var links = function (index) {
+      return (
+        "<p><small>Sources: " +
+        S[index]
+          .map(function (entry) {
+            return '<a href="' + entry[1] + '" target="_blank" rel="noopener">' + entry[0] + "</a>";
+          })
+          .join("; ") +
+        "</small></p>"
+      );
+    };
+    var draw = function (era) {
+      var html = "";
+      era.z.forEach(function (zone) {
+        html +=
+          '<ellipse cx="' +
+          timelineX(zone[0]) +
+          '" cy="' +
+          timelineY(zone[1]) +
+          '" rx="' +
+          zone[2] * 2.95 +
+          '" ry="' +
+          zone[3] * 3 +
+          '" fill="' +
+          zone[4] +
+          '" opacity=".34"/>';
+      });
+      era.p.forEach(function (key) {
+        var place = P[key];
+        var cx = timelineX(place[0]);
+        var cy = timelineY(place[1]);
+        html +=
+          '<circle cx="' +
+          cx +
+          '" cy="' +
+          cy +
+          '" r="11" fill="#1d2a35"/><text x="' +
+          (cx + (place[3] ? -18 : 18)) +
+          '" y="' +
+          (cy + 11) +
+          '" text-anchor="' +
+          (place[3] ? "end" : "start") +
+          '" font-size="35" fill="#1d2a35" stroke="#fff" stroke-width="8" paint-order="stroke">' +
+          place[2] +
+          "</text>";
+      });
+      return html;
+    };
+
+    var show = function (index) {
+      current = (index + E.length) % E.length;
+      var era = E[current];
+      map.innerHTML = draw(era);
+      map.setAttribute("aria-label", "Map: " + era.t);
+      cap.innerHTML = "<h3>" + (current + 1) + ". " + era.t + " (" + era.d + ")</h3><p>" + era.c + "</p>";
+      src.innerHTML = links(current);
+      var seen = {};
+      var legendHtml = "";
+      era.z.forEach(function (zone) {
+        var colour = zone[4];
+        if (seen[colour]) return;
+        seen[colour] = true;
+        legendHtml += '<div><i style="background:' + colour + '"></i>' + K[colour] + "</div>";
+      });
+      legend.innerHTML = legendHtml;
+      Array.prototype.forEach.call(bar.children, function (button, j) {
+        button.setAttribute("aria-current", j === current ? "true" : "false");
+      });
+    };
+
+    var run = function (on) {
+      if (timer) {
+        window.clearInterval(timer);
+        timer = null;
+      }
+      if (on) {
+        timer = window.setInterval(function () {
+          if (!widget.isConnected) {
+            run(false);
+            return;
+          }
+          show(current + 1);
+        }, 8000);
+      }
+      play.textContent = on ? "Pause" : "Play";
+    };
+
+    var go = function (index) {
+      run(false);
+      show(index);
+    };
+
+    E.forEach(function (era, j) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.textContent = L[j];
+      button.title = era.t;
+      button.setAttribute("aria-label", era.t + ", " + era.d);
+      button.addEventListener("click", function () {
+        go(j);
+      });
+      bar.appendChild(button);
+
+      var li = document.createElement("li");
+      li.innerHTML =
+        "<h3>" +
+        era.t +
+        "</h3>" +
+        era.d +
+        "<ul>" +
+        era.b
+          .map(function (item) {
+            return "<li>" + item + "</li>";
+          })
+          .join("") +
+        "</ul>" +
+        links(j);
+      list.appendChild(li);
+    });
+
+    if (toggle) {
+      toggle.addEventListener("click", function () {
+        var open = wrapper.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.textContent = open ? "close map" : "open map";
+        if (open) {
+          run(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+        } else {
+          run(false);
+        }
+      });
+    }
+
+    $('[data-a="prev"]').addEventListener("click", function () {
+      go(current - 1);
+    });
+    $('[data-a="next"]').addEventListener("click", function () {
+      go(current + 1);
+    });
+    play.addEventListener("click", function () {
+      run(!timer);
+    });
+
+    show(0);
+    run(false);
+  });
+}
+
 function placeMapName(place) {
   var heading = place.querySelector(".place-name");
   return heading ? heading.textContent.trim() : place.id;
@@ -888,6 +1208,7 @@ if (typeof document$ !== "undefined") {
     setupNotes(document);
     setupMediaPlaceholders(document);
     setupGallery(document);
+    setupTimelineMap(document);
     setupPlaceFigures(document);
     setupPlaceMaps(document);
     setupPlacesMap(document);
@@ -897,6 +1218,7 @@ if (typeof document$ !== "undefined") {
     setupNotes(document);
     setupMediaPlaceholders(document);
     setupGallery(document);
+    setupTimelineMap(document);
     setupPlaceFigures(document);
     setupPlaceMaps(document);
     setupPlacesMap(document);
@@ -904,6 +1226,7 @@ if (typeof document$ !== "undefined") {
   setupNotes(document);
   setupMediaPlaceholders(document);
   setupGallery(document);
+  setupTimelineMap(document);
   setupPlaceFigures(document);
   setupPlaceMaps(document);
   setupPlacesMap(document);
