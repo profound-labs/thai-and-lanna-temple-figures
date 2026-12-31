@@ -834,6 +834,22 @@
   inset: 0;
 }
 
+.md-typeset .trw .map svg a {
+  cursor: pointer;
+}
+
+.md-typeset .trw .map svg a text {
+  font-weight: 600;
+}
+
+.md-typeset .trw .map svg a:hover text,
+.md-typeset .trw .map svg a:focus-visible text {
+  fill: #fff;
+  stroke: #b3261e;
+  stroke-width: 14px;
+  text-decoration: none;
+}
+
 .md-typeset .trw .legend {
   position: absolute;
   top: 4px;

@@ -103,6 +103,26 @@ function setupTimelineMap(root) {
       pd: [98.8833, 18.724, "Pa Dhammasanti", 0, 90, 105],
       pk: [98.7995, 18.2952, "Pa Khantitham", 0, 90, 160]
     };
+    var LK = {
+      ws: "#place-wat-suthat-thepwararam",
+      yn: "#place-wat-yan-nawa",
+      md: "#place-ministry-of-defence",
+      cl: "#place-wat-chedi-luang",
+      lm: "#place-wat-lok-moli",
+      dp: "#place-wat-pa-dara-phirom-phra-aram-luang",
+      dw: "#place-wat-phra-that-doi-wisutthaya",
+      tp: "#place-wat-tham-pakpiang",
+      um: "#place-wat-umong-suan-putthatham",
+      pd: "#place-wat-pa-dhammasanti",
+      pk: "#place-wat-pa-khantitham",
+      km: "#place-khruba-si-wichai-museum",
+      bp: "#place-wat-ban-pang-khruba-si-wichai",
+      st: "#place-si-thep-historical-park",
+      wt: "#place-wat-thammachak-semaram",
+      pm: "#place-phimai-historical-park",
+      rm: "#place-ramkhamhaeng-national-museum",
+      hp: "#place-wat-phra-that-haripunchai-woramahawihan"
+    };
     var E = [
       {
         n: "Early",
@@ -110,10 +130,12 @@ function setupTimelineMap(root) {
         d: "Before c. 500 CE",
         p: ["bc", "ut"],
         z: [[103, 17, 70, 50, "#8a7a55"], [100, 13.5, 45, 75, "#c77d2e"]],
-        c: "Local spirit and ancestor beliefs meet Indian traders, bringing early Buddhist and Brahmanical ideas.",
+        c: "Local spirit and ancestor beliefs meet Indian traders and monks from eastern and southern India, bringing early Buddhist and Brahmanical ideas.",
         b: [
           'Ancestor and nature spirits, later woven into Buddhism; sacred-tree and Vanaspati images are documented in Figures <a href="#figure-77">77</a> and <a href="#figure-81">81</a>',
-          "Indian contact grows; the story of Ashoka’s missionaries to Suvarnabhumi is tradition, not proven history"
+          "Indian traders and monks from the Andhra and Tamil coasts and eastern India bring Brahmanical and Buddhist ideas across the Bay of Bengal",
+          "Buddha images in Amaravati (Andhra), Gupta and early Sri Lankan (Anuradhapura) styles, some probably imported, have been found in Thailand",
+          "The story of Ashoka’s missionaries to Suvarnabhumi is tradition, not proven history"
         ]
       },
       {
@@ -122,10 +144,12 @@ function setupTimelineMap(root) {
         d: "c. 500s–1000s",
         p: ["np", "ut", "st", "wt", "fd", "lb", "pp", "hp", "pm"],
         z: [[100.5, 14.6, 70, 80, "#d69a00"], [102.9, 16.2, 70, 45, "#d69a00"]],
-        c: "Mon-speaking towns spread mainly Theravada Buddhism, with Hindu rites also present.",
+        c: "Mon-speaking towns spread Theravada, with Hindu rites present; their art blends Indian Gupta and post-Gupta (Amaravati, Sarnath) and Sri Lankan models with local Mon skill.",
         b: [
           'Stone wheels of the Law, large stupas and sacred boundary stones (sema), as at Phu Phrabat; documented examples include the Dhammacakka at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a> and the Dvaravati sculptures at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> (Figures <a href="#figure-79">79</a>, <a href="#figure-80">80</a> and <a href="#figure-81">81</a>)',
-          '<a class="place-link" href="#place-si-thep-historical-park">Si Thep</a> shows religious diversity, not Buddhism alone; its Khao Khlang Nai stucco bearers are documented in Figures <a href="#figure-57">57</a> and <a href="#figure-58">58</a>',
+          'Dvaravati Buddha images combine late Gupta and post-Gupta Indian models (Amaravati/Andhra and Sarnath) with Sri Lankan (Anuradhapura) and local Mon features; later Pala influence appears',
+          '<a class="place-link" href="#place-si-thep-historical-park">Si Thep</a> shows religious diversity, not Buddhism alone; its Khao Khlang Nai stucco bearers are traced mainly to South Indian art, with related Sri Lankan (<a href="https://en.wikipedia.org/wiki/Mihintale">Mihintale</a>) parallels (Figures <a href="#figure-57">57</a> and <a href="#figure-58">58</a>)',
+          'Haripunchai at Lamphun continues Mon Buddhist traditions and later absorbs Sri Lankan and Pala (via Pagan) art, as at <a class="place-link" href="#place-wat-phra-that-haripunchai-woramahawihan">Wat Phra That Haripunchai Woramahawihan</a> (Figures <a href="#figure-3">3</a> and <a href="#figure-4">4</a>)',
           "A shared culture of many towns more than one unified state"
         ]
       },
@@ -135,8 +159,13 @@ function setupTimelineMap(root) {
         d: "c. 600s–1200s",
         p: ["ch", "ns", "ya", "np"],
         z: [[100, 8.3, 60, 95, "#2b7a8c"], [100.3, 14.5, 60, 70, "#d69a00"]],
-        c: "Maritime links carry Mahayana Buddhism into the peninsula while Dvaravati continues farther north.",
-        b: ["Bodhisattva images, notably the 7th–8th century Avalokiteshvara of Chaiya", "Nakhon Si Thammarat (Tambralinga) was its own polity, at times tied to Srivijaya", "Hindu shrines and Theravada communities coexist"]
+        c: "Maritime trade with Pala Bengal, South India, Central Java and China carries Mahayana and Hindu traditions into the peninsula, while Dvaravati continues farther north.",
+        b: [
+          "Bodhisattva images, notably the 7th–8th century Avalokiteshvara of Chaiya, whose style blends post-Gupta/Pala Indian, Central Javanese, Cham and local Srivijayan elements",
+          "Vajrayana and Mahayana networks link Chaiya to Nalanda and Pala Bengal, central Java and Champa",
+          "Nakhon Si Thammarat (Tambralinga) was its own polity, at times tied to Srivijaya and later a hub for Sri Lankan (Lankavong) monks",
+          "Hindu shrines and Theravada communities coexist; Tamil (Chola) and other Indian Ocean trade influences reach the peninsula"
+        ]
       },
       {
         n: "Khmer",
@@ -144,12 +173,13 @@ function setupTimelineMap(root) {
         d: "c. 900s–1200s",
         p: ["ak", "pm", "pr", "lb", "hp"],
         z: [[102.8, 14.8, 110, 55, "#a63d32"], [100.6, 14.9, 48, 55, "#a63d32"], [99.1, 18.4, 35, 45, "#d69a00"]],
-        c: "Angkor’s power brings Hinduism and Mahayana Buddhism. Haripunchai, at Lamphun, stays a Mon Buddhist centre.",
+        c: "Angkor’s power brings Hindu (Shaiva, Vaishnava) and Mahayana Buddhist traditions of Indian origin; Lopburi blends Khmer and local styles, while Haripunchai (Lamphun) stays a Mon Buddhist centre.",
         b: [
-          'Stone temples: <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> was a Mahayana Buddhist foundation with Hindu imagery (Krishna, Shiva Nataraja); Phanom Rung (Shaiva)',
+          'Stone temples: <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> was a Mahayana Buddhist foundation with Hindu imagery (Krishna, Shiva Nataraja); Phanom Rung (Shaiva), both drawing on Indian Puranic and epic sources in Khmer style',
           'At Phimai the Prang Prathan, Bayon-style Nāga-protected Buddha and five Buddhist/Hindu lintels are documented in Figures <a href="#figure-7">7</a>, <a href="#figure-82">82</a>, <a href="#figure-83">83</a>, <a href="#figure-84">84</a>, <a href="#figure-85">85</a>, <a href="#figure-86">86</a> and <a href="#figure-87">87</a>',
-          "Lopburi style and prang towers; Theravada persists",
-          'Lan Na’s founder Mangrai took Haripunchai in 1292; <a class="place-link" href="#place-wat-phra-that-haripunchai-woramahawihan">Wat Phra That Haripunchai Woramahawihan</a> is documented in Figures <a href="#figure-3">3</a> and <a href="#figure-4">4</a>'
+          "Lopburi style and prang towers show Khmer forms adapted locally; Theravada persists",
+          'Haripunchai at Lamphun stays a Mon Buddhist centre; its art shows Dvaravati roots with Sri Lankan and Pala (via Pagan) and Khmer influences (<a class="place-link" href="#place-wat-phra-that-haripunchai-woramahawihan">Wat Phra That Haripunchai Woramahawihan</a>, Figures <a href="#figure-3">3</a> and <a href="#figure-4">4</a>)',
+          'Lan Na’s founder Mangrai took Haripunchai in 1292'
         ]
       },
       {
@@ -158,10 +188,12 @@ function setupTimelineMap(root) {
         d: "c. 1238–1438",
         p: ["sk", "rm", "cm", "cs", "ns", "lb"],
         z: [[99.9, 17, 55, 60, "#e07b16"], [99.5, 19.3, 65, 55, "#7b5aa6"], [99.9, 8.5, 35, 55, "#e07b16"]],
-        c: "Tai rulers adopt Sri Lankan Theravada, linked through Nakhon Si Thammarat.",
+        c: "Tai rulers adopt Sri Lankan (Lankavong) Theravada via Nakhon Si Thammarat; Sukhothai art blends Sinhala, Mon and Khmer models.",
         b: [
           "Kings present themselves as righteous Buddhist rulers",
-          "Walking Buddha images, flame finials and lotus-bud chedis",
+          "Ramkhamhaeng invites Sri Lankan (Sinhalese) monks from Nakhon Si Thammarat, establishing the Lankavong lineage at Sukhothai",
+          'Walking Buddha images, flame finials (see <a href="#figure-1">Figure 1</a>, feature 1; Figures <a href="#figure-2">2</a> and <a href="#figure-3">3</a>) and lotus-bud chedis; Sukhothai Buddha images draw on Sri Lankan (Sinhala) proportions with Mon and Khmer precedents',
+          "Early Lan Na art grows from Mon Haripunchai, Sukhothai and Sri Lankan models, with Pala-derived features arriving via Pagan (Burma)",
           'Chiang Mai founded in 1296; Sukhothai material is documented at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a> (Figures <a href="#figure-25">25</a> and <a href="#figure-52">52</a>)'
         ]
       },
@@ -171,11 +203,13 @@ function setupTimelineMap(root) {
         d: "1351–1767",
         p: ["ay", "cm", "cl", "lm", "ns", "lb", "pt"],
         z: [[100.3, 13.8, 75, 130, "#e07b16"], [99.5, 19, 65, 60, "#7b5aa6"], [101, 6.8, 55, 40, "#3d8a4f"]],
-        c: "Theravada kingship with Brahman court ritual. Islam grows in the far south.",
+        c: "Theravada kingship with Brahmanical court ritual from Indian and Khmer tradition; Ayutthaya art blends Khmer, Sri Lankan, Chinese and Indo-Persian elements. Islam grows in the far south.",
         b: [
-          "Khmer-derived royal ceremony joins Buddhist patronage",
-          'Lan Na hosts a Buddhist council in 1477; Burmese rule from 1558. <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a> and <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a> in Chiang Mai are documented in the guide',
-          "Siamese monks help revive ordination in Sri Lanka in 1753"
+          "Khmer-derived royal ceremony joins Indian Brahmanical rites and Buddhist patronage; Brahmanical ritual continues at the Thai court",
+          "Ayutthaya art synthesises Khmer, Sukhothai, Sri Lankan (Sinhala) and Mon traditions, while murals, textiles and architecture also show Chinese, Indo-Persian (Persian and Deccan Muslim) and European influences",
+          'Lan Na hosts a Buddhist council in 1477 in the Sri Lankan (Lankavong) lineage; Burmese rule from 1558. <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a> and <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a> in Chiang Mai are documented in the guide (Figures <a href="#figure-13">13</a>, <a href="#figure-30">30</a>, <a href="#figure-53">53</a>, <a href="#figure-60">60</a>, <a href="#figure-61">61</a> and <a href="#figure-64">64</a>); a Chinese-style beast-mask door fitting at Wat Chedi Luang is shown in <a href="#figure-56">Figure 56</a>',
+          "Islam grows in the far south through Malay, Arab, Persian and Indian (Gujarati and Tamil) traders and scholars",
+          "Siamese monks help revive ordination in Sri Lanka in 1753 (Upali Thera and the Siyam Nikaya)"
         ]
       },
       {
@@ -184,12 +218,12 @@ function setupTimelineMap(root) {
         d: "1782–1932",
         p: ["bk", "ws", "yn", "md", "cm", "dp", "km", "bp", "ns"],
         z: [[101, 14, 135, 190, "#e07b16"], [101, 6.7, 50, 35, "#3d8a4f"]],
-        c: "Bangkok restores texts and temples, centralises the monkhood, while Lanna’s khruba revival grows.",
+        c: "Bangkok restores Pali texts and temples and centralises the monkhood; the Thammayut reform draws on Mon strict observance, Pali study and Sri Lankan links, while Lanna’s khruba revival grows.",
         b: [
-          "Tipitaka council in 1788",
-          "Prince-monk Mongkut begins the Thammayut reform in the 1830s",
-          'Bangkok examples in the guide include <a class="place-link" href="#place-wat-suthat-thepwararam">Wat Suthat Thepwararam</a>, <a class="place-link" href="#place-wat-yan-nawa">Wat Yan Nawa</a> and the <a class="place-link" href="#place-ministry-of-defence">Ministry of Defence</a>',
-          'Lanna’s khruba revival: <a class="place-link" href="#place-wat-ban-pang-khruba-si-wichai">Wat Ban Pang</a>, the <a class="place-link" href="#place-khruba-si-wichai-museum">Khruba Si Wichai Museum</a> and <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom</a> are documented in the guide',
+          "Tipitaka council in 1788; Rama I restores texts and temples after Ayutthaya’s fall, with Mon and Sri Lankan monastic contacts",
+          "Prince-monk Mongkut begins the Thammayut reform in the 1830s, inspired by Mon strict Vinaya and Pali study and in correspondence with Sri Lankan monks",
+          'Bangkok examples in the guide include <a class="place-link" href="#place-wat-suthat-thepwararam">Wat Suthat Thepwararam</a> (Figure <a href="#figure-59">59</a>), <a class="place-link" href="#place-wat-yan-nawa">Wat Yan Nawa</a> (Figure <a href="#figure-12">12</a>) and the <a class="place-link" href="#place-ministry-of-defence">Ministry of Defence</a> (Figure <a href="#figure-40">40</a>); Brahmanical state ritual from Indian tradition continues, e.g. the Giant Swing ceremony associated with Wat Suthat',
+          'Lanna’s khruba revival: <a class="place-link" href="#place-wat-ban-pang-khruba-si-wichai">Wat Ban Pang</a> (Figure <a href="#figure-66">66</a>), the <a class="place-link" href="#place-khruba-si-wichai-museum">Khruba Si Wichai Museum</a> (Figure <a href="#figure-50">50</a>) and <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom</a> (Figures <a href="#figure-16">16</a>, <a href="#figure-33">33</a> and <a href="#figure-73">73</a>) are documented in the guide',
           "Sangha Act of 1902 brings monks under national administration"
         ]
       },
@@ -199,49 +233,65 @@ function setupTimelineMap(root) {
         d: "1932–present",
         p: ["bk", "cm", "dw", "tp", "um", "pd", "pk", "ns", "pt"],
         z: [[101, 15, 150, 210, "#e07b16"], [101.2, 6.6, 55, 35, "#3d8a4f"]],
-        c: "A 2021 official count: 92.5% Buddhist, 5.4% Muslim, 1.2% Christian.",
+        c: "A 2021 official count: 92.5% Buddhist, 5.4% Muslim, 1.2% Christian. Theravada of Sri Lankan-derived lineage predominates, alongside Chinese Mahayana, Indian-origin Hindu and Sikh, Christian and Muslim communities.",
         b: [
-          'Forest tradition and new Buddhist movements; forest temples such as <a class="place-link" href="#place-wat-pa-dhammasanti">Wat Pa Dhammasanti</a> and <a class="place-link" href="#place-wat-pa-khantitham">Wat Pa Khantitham</a> appear in the guide',
-          'Spirit shrines, local figures such as Phra Ruesi Ta Fai (<a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>) and Nang Kwak (<a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>) and Hindu deities remain part of daily practice',
-          'Chinese Mahayana and Guanyin are documented at <a class="place-link" href="#place-wat-umong-suan-putthatham">Wat Umong Suan Putthatham</a> and <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>; Christian, Sikh and Hindu communities are also present'
+          'Forest tradition and new Buddhist movements; forest temples such as <a class="place-link" href="#place-wat-pa-dhammasanti">Wat Pa Dhammasanti</a> and <a class="place-link" href="#place-wat-pa-khantitham">Wat Pa Khantitham</a> appear in the guide; the Theravada majority keeps the Sri Lankan (Lankavong) lineage alongside the Mon-influenced Thammayut order',
+          'Spirit shrines and local figures such as Phra Ruesi Ta Fai (<a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Figure <a href="#figure-11">11</a>, from the Indian rishi tradition) and Nang Kwak (<a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>, Figure <a href="#figure-32">32</a>) sit beside Hindu deities of Indian origin, such as the Ganesha relief at Wat Phra Phutthabat Huai Tom (Figure <a href="#figure-18">18</a>) and Phra Rahu (Figure <a href="#figure-28">28</a>)',
+          'Chinese Mahayana (Chan and Pure Land) and Guanyin are documented at <a class="place-link" href="#place-wat-umong-suan-putthatham">Wat Umong Suan Putthatham</a> (Kṣitigarbha, Figure <a href="#figure-9">9</a>) and <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a> (Guanyin, Figure <a href="#figure-10">10</a>; Avalokiteśvara from Indian Mahayana Buddhism)',
+          "Christian (Western missionary) communities, Sikh (Punjabi) and Hindu (Tamil, Gujarati and North Indian) communities, and Muslim (Sunni, Malay, Indian and Arab heritage) communities are also present"
         ]
       }
     ];
     var S = [
       [
         ["Ban Chiang (UNESCO list)", "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Thailand"],
-        ["Early history of Thailand", "https://en.wikipedia.org/wiki/Early_history_of_Thailand"]
+        ["Early history of Thailand", "https://en.wikipedia.org/wiki/Early_history_of_Thailand"],
+        ["Amaravati art and Sri Lanka", "https://www.wisdomlib.org/history/essay/amaravati-art-study/d/doc1147548.html"]
       ],
       [
         ["UNESCO: Si Thep", "https://whc.unesco.org/en/list/1662/"],
         ["Phu Phrabat, Thai MFA", "https://mfa.go.th/en/content/phu-phrabat-world-heritage-eng"],
-        ["Lavo Kingdom", "https://en.wikipedia.org/wiki/Lavo_Kingdom"]
+        ["Lavo Kingdom", "https://en.wikipedia.org/wiki/Lavo_Kingdom"],
+        ["The Arts of Thailand: Dvaravati sculpture", "https://publish.iupress.indiana.edu/read/the-arts-of-thailand/section/ce498f0b-6287-4f06-b616-8bd42e91d4b9"]
       ],
       [
         ["Avalokiteshvara of Chaiya", "https://en.wikipedia.org/wiki/Avalokiteshvara_of_Chaiya"],
-        ["Tambralinga", "https://en.wikipedia.org/wiki/Tambralinga"]
+        ["Tambralinga", "https://en.wikipedia.org/wiki/Tambralinga"],
+        ["Maritime trade and the arts of Chaiya", "https://so04.tci-thaijo.org/index.php/NAJUA/article/view/107109"],
+        ["Srivijaya", "https://en.wikipedia.org/wiki/Srivijaya"]
       ],
       [
         ["Phanom Rung (UNESCO list)", "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Thailand"],
         ["Haripunchai", "https://en.wikipedia.org/wiki/Haripunchai"],
-        ["Si Thep and Phimai", "https://en.wikipedia.org/wiki/Si_Thep_(ancient_city)"]
+        ["Si Thep and Phimai", "https://en.wikipedia.org/wiki/Si_Thep_(ancient_city)"],
+        ["Khmer Empire", "https://en.wikipedia.org/wiki/Khmer_Empire"]
       ],
       [
         ["Thai art", "https://en.wikipedia.org/wiki/Thai_art"],
+        ["Sukhothai Kingdom", "https://en.wikipedia.org/wiki/Sukhothai_Kingdom"],
+        ["Lankavamsa in Siam and Siamvamsa in Sri Lanka", "https://so04.tci-thaijo.org/index.php/JMA/article/view/141202"],
         ["Rough Guides: history", "https://www.roughguides.com/thailand/history/"]
       ],
       [
         ["Lan Na and the 1477 council", "https://en.wikipedia.org/wiki/Lanna"],
-        ["Siam Nikaya, 1753", "https://en.wikipedia.org/wiki/Siam_Nikaya"]
+        ["Siam Nikaya, 1753", "https://en.wikipedia.org/wiki/Siam_Nikaya"],
+        ["Ayutthaya Kingdom", "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom"],
+        ["UNESCO: Historic City of Ayutthaya", "https://whc.unesco.org/en/list/576/"],
+        ["Indo-Persian influence on late Ayutthaya art", "https://thesiamsociety.org/knowledge-hub/uploads/research/79/663c8b28cf3bc.pdf"],
+        ["Islam in Thailand", "https://en.wikipedia.org/wiki/Islam_in_Thailand"]
       ],
       [
         ["Thammayut order", "https://en.wikipedia.org/wiki/Thammayut"],
+        ["Dhammayuttika Nikaya", "https://en.wikipedia.org/wiki/Dhammayuttika_Nikaya"],
         ["Sangha law of 1902", "https://countrystudies.us/thailand/54.htm"],
         ["Councils in Thailand", "https://www.wisdomlib.org/history/essay/buddhist-education-in-thailand/d/doc1210913.html"]
       ],
       [
         ["US religious freedom report 2023", "https://www.ecoi.net/en/document/2111971.html"],
-        ["Buddhism in Thailand", "https://en.wikipedia.org/wiki/Buddhism_in_Thailand"]
+        ["Buddhism in Thailand", "https://en.wikipedia.org/wiki/Buddhism_in_Thailand"],
+        ["Religion in Thailand", "https://en.wikipedia.org/wiki/Religion_in_Thailand"],
+        ["Hinduism in Thailand", "https://en.wikipedia.org/wiki/Hinduism_in_Thailand"],
+        ["Islam in Thailand", "https://en.wikipedia.org/wiki/Islam_in_Thailand"]
       ]
     ];
     var K = {
@@ -250,7 +300,7 @@ function setupTimelineMap(root) {
       "#d69a00": "Mon Buddhism",
       "#2b7a8c": "Peninsular Mahayana and Hindu",
       "#a63d32": "Khmer Hindu and Mahayana",
-      "#e07b16": "Theravada",
+      "#e07b16": "Sri Lankan-lineage Theravada",
       "#7b5aa6": "Lan Na Theravada",
       "#3d8a4f": "Islam"
     };
@@ -310,6 +360,10 @@ function setupTimelineMap(root) {
         var place = P[key];
         var cx = timelineX(place[0]);
         var cy = timelineY(place[1]);
+        var href =
+          LK[key] || "https://www.google.com/maps?q=" + place[1] + "," + place[0];
+        var external = href.indexOf("#") !== 0;
+        var linkAttrs = external ? ' target="_blank" rel="noopener"' : "";
         var hasOffset = typeof place[4] === "number" && typeof place[5] === "number";
         var tx;
         var ty;
@@ -334,17 +388,34 @@ function setupTimelineMap(root) {
           ty = cy + 11;
           anchor = place[3] ? "end" : "start";
         }
-        markerDots += '<circle cx="' + cx + '" cy="' + cy + '" r="11" fill="#1d2a35"/>';
+        markerDots +=
+          '<a href="' +
+          href +
+          '"' +
+          linkAttrs +
+          ' aria-hidden="true" tabindex="-1"><circle cx="' +
+          cx +
+          '" cy="' +
+          cy +
+          '" r="14" fill="none" stroke="rgba(120,10,10,.35)" stroke-width="3"/><circle cx="' +
+          cx +
+          '" cy="' +
+          cy +
+          '" r="10.5" fill="#d32f2f" stroke="#fff" stroke-width="4"/></a>';
         markerLabels +=
-          '<text x="' +
+          '<a class="trw-place-link" href="' +
+          href +
+          '"' +
+          linkAttrs +
+          '><text x="' +
           tx +
           '" y="' +
           ty +
           '" text-anchor="' +
           anchor +
-          '" font-size="35" fill="#1d2a35" stroke="#fff" stroke-width="8" paint-order="stroke">' +
+          '" font-size="42" fill="#8b1a1a" stroke="#fff" stroke-width="8" paint-order="stroke">' +
           place[2] +
-          "</text>";
+          "</text></a>";
       });
       return html + markerLines + markerDots + markerLabels;
     };

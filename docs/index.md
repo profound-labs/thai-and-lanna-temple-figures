@@ -382,7 +382,7 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       </div>
       <div class="ctl"><button type="button" data-a="prev">Previous</button><button type="button" data-a="play"></button><button type="button" data-a="next">Next</button></div>
       <div class="src"></div>
-      <p><small>Shaded areas are an interpretive sketch of influence, not borders. Eras overlap. Background: <a href="https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg">Thailand location map</a> by NordNordWest, CC BY 3.0, via Wikimedia Commons; markers and shading added.</small></p>
+      <p><small>Select a place label to open its guide entry or Google Maps. Shaded areas are an interpretive sketch of influence, not borders. Eras overlap. Background: <a href="https://commons.wikimedia.org/wiki/File:Thailand_location_map.svg">Thailand location map</a> by NordNordWest, CC BY 3.0, via Wikimedia Commons; markers and shading added.</small></p>
       <h3>Timeline and sources</h3>
       <ol class="tl"></ol>
     </div>
