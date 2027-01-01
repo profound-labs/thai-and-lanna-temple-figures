@@ -55,8 +55,8 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">11. Standing Kṣitigarbha in monk’s form, holding a tall ringed staff, on a lotus pedestal.</span>
     </a>
     <a class="gallery-item" href="#figure-12">
-      <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting a small seated figure on her left hand, with an inscription plaque at the base." loading="lazy" src="images/guanyin-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="166" height="320">
-      <span class="gallery-desc">12. Standing crowned Guanyin on a cloud pedestal, supporting a small seated figure on her left hand, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
+      <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting the small seated Sudhana on her left hand, with an inscription plaque at the base." loading="lazy" src="images/guanyin-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="166" height="320">
+      <span class="gallery-desc">12. Standing crowned Guanyin on a cloud pedestal, supporting the small seated Sudhana on her left hand, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-13">
       <img alt="Standing gilt-bronze Thai monk with a shaven head and a long patterned robe." loading="lazy" src="images/phra-malai-figure-at-honolulu-museum-of-art-thumb.jpg" decoding="async" width="93" height="320">
@@ -163,8 +163,8 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">38. Nang Kwak in red and gold, raising her right hand in a beckoning gesture, beside a temple donation box, Wat Tham Pakpiang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-39">
-      <img alt="White viharn entrance with a green-tiled stair flanked by white Naga balustrades with blue mosaic scales, under a dark timber roof with gold-trimmed gable and chofa finials." loading="lazy" src="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">39. White viharn with a green-tiled stair flanked by white Nāga balustrades with blue mosaic scales, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
+      <img alt="White viharn entrance with a green-tiled stair flanked by white Naga balustrades with blue mosaic scales, under a dark timber roof with a gold-trimmed gable, a row of Nok Hatsadiling birds along the roof ridge and peacock ornaments above the side doors." loading="lazy" src="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">39. White viharn with a green-tiled stair flanked by white Nāga balustrades with blue mosaic scales, peacock ornaments above the side doors and a row of Nok Hatsadiling birds along the roof ridge, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-40">
       <img alt="Gilded and painted four-armed crowned deity seated on a red-faced Garuda with outspread gold wings and a jewelled headdress, set in a dark timber gable with gold ornament." loading="lazy" src="images/vishnu-on-garuda-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
@@ -812,37 +812,37 @@ phra phōthisat kūan'im • Bodhisattva • Compassion
 <div class="figure" id="figure-12" data-place="wat-phra-that-doi-wisutthaya" data-name="Guanyin">
   <div class="figure-body">
     <a href="images/guanyin-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
-      <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting a small seated figure on her left hand, with an inscription plaque at the base." src="images/guanyin-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="499" height="960">
+      <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting the small seated Sudhana on her left hand, with an inscription plaque at the base." src="images/guanyin-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="499" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 12. Standing crowned <a href="https://en.wikipedia.org/wiki/Guanyin">Guanyin</a> on a cloud pedestal, supporting a small seated figure on her left hand, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai. The inscription plaque names her.
+    Figure 12. Standing crowned <a href="https://en.wikipedia.org/wiki/Guanyin">Guanyin</a> on a cloud pedestal, supporting the small seated <a href="https://en.wikipedia.org/wiki/Sudhana">Sudhana</a> (善財童子) on her left hand, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai. The inscription plaque names her.
   </div>
 </div>
 
 <div class="note" markdown="1">
-**Cultural origin.** Avalokiteśvara arose in Indian Mahāyāna Buddhism and developed in China into the widely venerated Guanyin (觀音菩薩). Thai devotees know her as Phra Phothisat Kuan Im. Chinese artistic convention often depicts Guanyin in feminine form, although the bodhisattva is not historically defined by gender. Guanyin and [Kṣitigarbha](#figure-10) belong to the same Mahāyāna bodhisattva tradition, distinct from the Theravāda monk figure [Phra Malai](#figure-13), though all three are associated with compassion for suffering beings. See the [Smithsonian National Museum of Asian Art](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/) and [Tsz Shan Monastery](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78) for East Asian forms.
+**Cultural origin.** Avalokiteśvara arose in Indian Mahāyāna Buddhism and developed in China into the widely venerated Guanyin (觀音菩薩). Thai devotees know her as Phra Phothisat Kuan Im. Chinese artistic convention often depicts Guanyin in feminine form, although the bodhisattva is not historically defined by gender. Guanyin and [Kṣitigarbha](#figure-10) belong to the same Mahāyāna bodhisattva tradition, distinct from the Theravāda monk figure [Phra Malai](#figure-13), though all three are associated with compassion for suffering beings. The small figure on her hand is Sudhana (善財童子, Shàncái Tóngzǐ; Thai: สุธนกุมาร), a youthful pilgrim from the [Gaṇḍavyūha Sūtra](https://en.wikipedia.org/wiki/Ga%E1%B9%87%E1%B8%8Davy%C5%ABha_S%C5%ABtra), the final section of the [Mahāvaipulya Buddhāvataṃsaka Sūtra](https://en.wikipedia.org/wiki/Avatamsaka_Sutra), central to Mahāyāna Buddhism. See the [Smithsonian National Museum of Asian Art](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/) and [Tsz Shan Monastery](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78) for East Asian forms.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Meaning and symbolism.** Compassion, the hearing of suffering and the answering of appeals. The small Amitābha Buddha in Guanyin’s crown recalls her close association with Amitābha, while the cloud pedestal suggests a celestial, transcendent presence. In Chinese-influenced devotion Guanyin is often paired with Kṣitigarbha: Guanyin is invoked for present needs and protection, while Kṣitigarbha is especially linked to death, the deceased and the hell realms.
+**Meaning and symbolism.** Compassion, the hearing of suffering and the answering of appeals. The small Amitābha Buddha in Guanyin’s crown recalls her close association with Amitābha, while the cloud pedestal suggests a celestial, transcendent presence. In the [Gaṇḍavyūha Sūtra](https://84000.co/translation/toh44-45), Sudhana embarks on a spiritual pilgrimage in search of enlightenment, visiting 53 spiritual teachers from different walks of life; his journey culminates in an encounter with Guanyin, who teaches him compassion and the path of the bodhisattva. Guanyin holding Sudhana therefore expresses guidance and spiritual protection. In Chinese-influenced devotion Guanyin is often paired with Kṣitigarbha: Guanyin is invoked for present needs and protection, while Kṣitigarbha is especially linked to death, the deceased and the hell realms.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Role.** A protector and compassionate saviour invoked for relief from suffering, safety, healing and family well-being. Devotees may offer flowers, fruit and incense; the figure stands outdoors near forest vegetation at this hill temple. The [National Gallery of Victoria](https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/170601_BuddhasSmile_Labels.pdf#page=52) provides further context on Guanyin’s iconography and devotional role.
+**Role.** A protector and compassionate saviour invoked for relief from suffering, safety, healing and family well-being. Devotees may offer flowers, fruit and incense; the figure stands outdoors near forest vegetation at this hill temple. Sudhana represents the sincere spiritual seeker, devotion, humility and the pursuit of wisdom; in East Asian Buddhist imagery he appears as a youthful attendant of Guanyin, often accompanied by the Dragon Maiden (Longnü). The [National Gallery of Victoria](https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/170601_BuddhasSmile_Labels.pdf#page=52) provides further context on Guanyin’s iconography and devotional role.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A standing crowned female-form bodhisattva with flowing robes, elongated earlobes and an Amitābha emblem in the headdress. The right hand is lowered and the left supports a small seated Buddha-like figure on a tray; the figure is not an infant, and its precise identity is unclear, so it should not be identified as the child-giving Songzi Guanyin. She stands on a stylised cloud pedestal, above a plaque naming her. The inscription, not the general resemblance to other bodhisattva images, secures the identification.
+**Visual identification.** A standing crowned female-form bodhisattva with flowing robes, elongated earlobes and an Amitābha emblem in the headdress. The right hand is lowered and the left supports the small seated boy Sudhana on a tray; he is not an infant, and the sculpture should not be identified as the child-giving Songzi Guanyin. In East Asian imagery Sudhana is depicted as a young boy, sometimes wearing a small jacket and seated or standing beside Guanyin; here he is seated on Guanyin’s raised hand, suggesting a close relationship of guidance and spiritual protection. She stands on a stylised cloud pedestal, above a plaque naming her. The inscription, not the general resemblance to other bodhisattva images, secures the identification.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1467,7 +1467,7 @@ phra rāhū • Celestial power • Eclipse and astrology
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Often shown as a dark, fierce head or upper body swallowing or holding the sun or moon. The reference image shows the familiar dark Rahu figure with an orb.
+**Visual identification.** Often shown as a dark, fierce head or upper body swallowing or holding the sun or moon. The reference image shows the familiar dark Rahu figure with an orb. Rahu faces also appear on the pedestal of the Nāga-protected Buddha in royal attire (compare [Figure 8](#figure-8)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1629,11 +1629,11 @@ phra nārāi song suban kap bandai nākh • Hindu deity and guardians • Viṣ
 <div class="figure" id="figure-39" data-place="wat-phra-that-doi-wisutthaya" data-name="Naga staircase">
   <div class="figure-body">
     <a href="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
-      <img alt="White viharn entrance with a green-tiled stair flanked by large white Naga balustrades with blue mosaic scales and open mouths, under a dark timber roof with gold-trimmed gable and chofa finials." src="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
+      <img alt="White viharn entrance with a green-tiled stair flanked by large white Naga balustrades with blue mosaic scales and open mouths, under a dark timber roof with a gold-trimmed gable, a row of Nok Hatsadiling birds along the roof ridge and peacock ornaments above the side doors." src="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 39. White viharn with a green-tiled stair flanked by white <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Nāga</a> balustrades with blue mosaic scales, and gold-trimmed gables with chofa finials, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
+    Figure 39. White viharn with a green-tiled stair flanked by white <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Nāga</a> balustrades with blue mosaic scales, a gold-trimmed gable, a row of <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a> birds along the roof ridge, and <a href="#peacock">peacock</a> ornaments above the side doors, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1649,7 +1649,7 @@ phra nārāi song suban kap bandai nākh • Hindu deity and guardians • Viṣ
 </div>
 
 <div class="note" markdown="1">
-**Cultural origin.** Indian Hindu mythology was incorporated into Thai Buddhist architecture over many centuries. Viṣṇu (Phra Narai) and Garuḍa are Hindu figures, while Nāgas belong to both Hindu and Buddhist traditions. The building shown uses contemporary Northern Thai (Lanna-influenced) features: a multi-tiered dark timber roof, ornate gables, gold-trimmed eaves and traditional chofa finials. Its construction date and the particular ritual history of this building have not been documented here. See [Appendix: Erawan, Viṣṇu and Garuḍa](#app-hindu-figures).
+**Cultural origin.** Indian Hindu mythology was incorporated into Thai Buddhist architecture over many centuries. Viṣṇu (Phra Narai) and Garuḍa are Hindu figures, while Nāgas belong to both Hindu and Buddhist traditions. The building shown uses contemporary Northern Thai (Lanna-influenced) features: a multi-tiered dark timber roof, ornate gables, gold-trimmed eaves, a roof ridge lined with Nok Hatsadiling birds and peacock ornaments above the side doors. Its construction date and the particular ritual history of this building have not been documented here. See [Appendix: Erawan, Viṣṇu and Garuḍa](#app-hindu-figures).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1670,7 +1670,7 @@ phra nārāi song suban kap bandai nākh • Hindu deity and guardians • Viṣ
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** In [Figure 39](#figure-39) the Nāgas are symmetrical white serpent-dragon sculptures with raised heads, elaborate crests, open mouths and blue-turquoise mosaic scales, forming the staircase balustrades. In [Figure 40](#figure-40) Viṣṇu is a four-armed, crowned deity wearing elaborate gold jewellery, seated above Garuḍa. His attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), representing divine power, protection, authority and purity, but not all are clear enough in the photograph to identify with confidence. Garuḍa is a large birdlike divine mount with outspread wings supporting Viṣṇu. The building has a raised entrance, multi-tiered dark timber roof, gold-trimmed eaves, chofa finials and elaborate white stucco gable decoration.
+**Visual identification.** In [Figure 39](#figure-39) the Nāgas are symmetrical white serpent-dragon sculptures with raised heads, elaborate crests, open mouths and blue-turquoise mosaic scales, forming the staircase balustrades. In [Figure 40](#figure-40) Viṣṇu is a four-armed, crowned deity wearing elaborate gold jewellery, seated above Garuḍa. His attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), representing divine power, protection, authority and purity, but not all are clear enough in the photograph to identify with confidence. Garuḍa is a large birdlike divine mount with outspread wings supporting Viṣṇu. The building has a raised entrance, multi-tiered dark timber roof, gold-trimmed eaves and elaborate white stucco gable decoration; a row of Nok Hatsadiling birds runs along the roof ridge, and peacock ornaments sit above the side doors (compare the [Peacock](#peacock) entry, [Figures 81](#figure-81)–[82](#figure-82)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -3700,7 +3700,7 @@ Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and
 
 **Viṣṇu and Garuḍa.** Viṣṇu (Phra Narai) is the Hindu preserver deity; Garuḍa is his celestial vehicle and a divine bird-being, also an emblem of Thai kingship. The gable figure in [Figure 40](#figure-40) is identified as Viṣṇu riding Garuḍa from the four arms, crown, elaborate jewellery and large birdlike mount. His four attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), but the individual objects in the photograph are not all clear enough to identify. The staircase Nāgas in [Figure 39](#figure-39) are protective serpent beings shared by Hindu and Buddhist traditions.
 
-**Construction customs and religious association.** Viṣṇu’s role as preserver makes him an appropriate symbol of protection and continuity in sacred architecture. Thai construction traditions may also involve Brahmin auspicious-date calculations, land-spirit offerings, foundation ceremonies and Buddhist blessings. These are distinct practices; the presence of Viṣṇu does not establish that a specific Viṣṇu ceremony was performed. The building’s contemporary Lanna-influenced style is visible in its multi-tiered dark timber roof, ornate gables, gold-trimmed eaves and chofa finials.
+**Construction customs and religious association.** Viṣṇu’s role as preserver makes him an appropriate symbol of protection and continuity in sacred architecture. Thai construction traditions may also involve Brahmin auspicious-date calculations, land-spirit offerings, foundation ceremonies and Buddhist blessings. These are distinct practices; the presence of Viṣṇu does not establish that a specific Viṣṇu ceremony was performed. The building’s contemporary Lanna-influenced style is visible in its multi-tiered dark timber roof, ornate gables, gold-trimmed eaves, a roof ridge lined with Nok Hatsadiling birds and peacock ornaments above the side doors.
 
 **Sources.** [Asian Art Museum – Vishnu](https://education.asianart.org/resources/vishnu/); [Encyclopaedia Britannica – Vishnu](https://www.britannica.com/topic/Vishnu); [Encyclopaedia Britannica – Garuda](https://www.britannica.com/topic/Garuda); [Encyclopaedia Britannica – Naga](https://www.britannica.com/topic/naga-Hindu-mythology); [Erawan Museum](https://www.erawanmuseum.com/); [Wikipedia, Airavata](https://en.wikipedia.org/wiki/Airavata).
 
@@ -3779,6 +3779,8 @@ The links attached to individual entries provide focused further reading. The so
 - [Smithsonian National Museum of Asian Art, Guanyin with Child](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/).
 - [Tsz Shan Monastery, Child-Giving Guanyin](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78).
 - [National Gallery of Victoria, Guanyin](https://www.ngv.vic.gov.au/wp-content/uploads/2016/09/170601_BuddhasSmile_Labels.pdf#page=52).
+- [84000, The Gaṇḍavyūha Sūtra](https://84000.co/translation/toh44-45).
+- [Wikipedia, Sudhana](https://en.wikipedia.org/wiki/Sudhana); [Gaṇḍavyūha Sūtra](https://en.wikipedia.org/wiki/Ga%E1%B9%87%E1%B8%8Davy%C5%ABha_S%C5%ABtra); [Buddhāvataṃsaka Sūtra](https://en.wikipedia.org/wiki/Avatamsaka_Sutra).
 - [Library of Congress, Buddhist Texts, Including the Legend of Phra Malai](https://www.loc.gov/item/2021668041/) and [digitised manuscript](https://www.loc.gov/resource/gdcwdl.wdl_14289/?st=gallery).
 - [Jana Igunma, “A Buddhist Monk’s Journeys to Heaven and Hell” (2013)](https://so06.tci-thaijo.org/index.php/Jiabu/article/view/217855); [PDF version](https://www.ps.mcu.ac.th/books/ebook3.pdf).
 - [Martin Heijdra, “The Legend of Phra Malai” (Princeton University Library, 2018)](https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/).
