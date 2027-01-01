@@ -647,7 +647,7 @@ phra phuttharūp pāng nāk prok • Buddha image • Sheltered by the Nāga kin
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A pale sandstone Buddha seated cross-legged on the Nāga's coils, hands resting in the lap. A weathered Nāga hood rises behind and arches over the head, with its individual heads indistinct. The Buddha wears a plain monastic robe with no crown or royal jewellery, distinguishing the image from the crowned Nāga Buddha in Figure 8.
+**Visual identification.** A pale sandstone Buddha seated cross-legged on the Nāga's coils, hands resting in the lap. A weathered Nāga hood rises behind and arches over the head, with its individual heads indistinct. The Buddha wears a plain monastic robe with no crown or royal jewellery, distinguishing the image from the crowned Nāga Buddha in [Figure 8](#figure-8).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -725,7 +725,7 @@ phra phuttharūp song khrueang prathap chang erawan • Buddha image • Seated 
 </div>
 
 <div class="note" markdown="1">
-**Meaning and symbolism.** Erawan represents celestial power, sovereignty, rain and abundance. In a Buddhist setting the elephant is also an auspicious emblem of the Buddha: Queen Maya dreamed of a white elephant before his birth, and white elephants are associated with royal and sacred status. Placing the Buddha above Erawan presents the Buddha as supreme over celestial beings while Erawan supports and honours him. Compare the elephant as a symbol of the Buddha (Figure 83).
+**Meaning and symbolism.** Erawan represents celestial power, sovereignty, rain and abundance. In a Buddhist setting the elephant is also an auspicious emblem of the Buddha: Queen Maya dreamed of a white elephant before his birth, and white elephants are associated with royal and sacred status. Placing the Buddha above Erawan presents the Buddha as supreme over celestial beings while Erawan supports and honours him. Compare the elephant as a symbol of the Buddha ([Figure 83](#figure-83)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -770,7 +770,7 @@ phra kasitikhanlapho thisat • Bodhisattva • Earth Treasury
     </a>
   </div>
   <div class="figure-caption">
-    Figure 11. Standing Kṣitigarbha Bodhisattva in monk’s form, holding a tall ringed staff and standing on a lotus pedestal. The shaven head, monastic robe and staff distinguish this form from the crowned, princely bodhisattva in Figure 11. Photo: contributor-supplied image.
+    Figure 11. Standing Kṣitigarbha Bodhisattva in monk’s form, holding a tall ringed staff and standing on a lotus pedestal. The shaven head, monastic robe and staff distinguish this form from the crowned, princely bodhisattva in <a href="#figure-10">Figure 10</a>. Photo: contributor-supplied image.
   </div>
 </div>
 
@@ -796,7 +796,7 @@ phra kasitikhanlapho thisat • Bodhisattva • Earth Treasury
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A crowned bodhisattva seated cross-legged in meditation on a double lotus pedestal, wearing layered robes with a diagonal sash. A long ringed monastic staff (khakkhara) rests in the right hand, and the open left hand is positioned to hold the wish-fulfilling cintāmaṇi jewel, although no jewel is clearly visible here. In East Asian imagery Kṣitigarbha often appears as a shaven-headed monk; the [National Museum of Korea](https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=1818780&schM=view) and [Tsz Shan Monastery](https://www.tszshanmuseum.org/en/collection/item/standing%20k%E1%B9%A3itigarbha%20bodhisattva/23) discuss the six-ring staff as a symbol of the six realms and the jewel as an emblem of compassionate wishes, though the number of rings varies between images. Figure 11 shows the monk form, with a shaven head, monastic robe and tall ringed staff; the elaborate crown here distinguishes this royal form from that monk form. The staff finial is ornate and a six-ring arrangement cannot be confirmed from the photograph. A ringed khakkhara is not the same as an ordinary walking stick, and monastic dress alone does not identify [Phra Malai](#figure-13).
+**Visual identification.** A crowned bodhisattva seated cross-legged in meditation on a double lotus pedestal, wearing layered robes with a diagonal sash. A long ringed monastic staff (khakkhara) rests in the right hand, and the open left hand is positioned to hold the wish-fulfilling cintāmaṇi jewel, although no jewel is clearly visible here. In East Asian imagery Kṣitigarbha often appears as a shaven-headed monk; the [National Museum of Korea](https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=1818780&schM=view) and [Tsz Shan Monastery](https://www.tszshanmuseum.org/en/collection/item/standing%20k%E1%B9%A3itigarbha%20bodhisattva/23) discuss the six-ring staff as a symbol of the six realms and the jewel as an emblem of compassionate wishes, though the number of rings varies between images. [Figure 11](#figure-11) shows the monk form, with a shaven head, monastic robe and tall ringed staff; the elaborate crown here distinguishes this royal form from that monk form. The staff finial is ornate and a six-ring arrangement cannot be confirmed from the photograph. A ringed khakkhara is not the same as an ordinary walking stick, and monastic dress alone does not identify [Phra Malai](#figure-13).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -907,21 +907,21 @@ phra malai • Legendary arahant monk • Journeys to hell and heaven
 </div>
 
 <div class="note" markdown="1">
-**Meaning and symbolism.** The story concerns journeys to hell and heaven, the fate of the dead and the power of merit. Suffering beings ask Phra Malai to carry messages to their living relatives, urging them to keep precepts, make merit and perform religious acts on their behalf. A poor man gives him lotus flowers to improve his future rebirth; Phra Malai carries them to the Chulamani Cetiya in Tāvatiṃsa heaven—the [Princeton account](https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/) describes eight flowers offered in the eight directions—and encounters Indra (Sakka) and the future Buddha Metteyya. The [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label describes the story as focused on the rewards of pious donations and the punishments in hell, noting that sculptures tend to emphasise the hell visit: on Figure 14 four human beings on the base pay respect to Phra Malai from hell. The manuscript leaves in Figure 16 show Phra Malai with his fan in scenes of hell and heaven. The narrative parallels the [Kṣitigarbha Sūtra](https://www.fgsitc.org/the-original-vows-of-ksitigarbha-bodhisattva-sutra/) in its concern with hell, compassion and merit for the deceased, but the figures and texts remain distinct; the [Library of Congress](https://www.loc.gov/item/2021668041/) notes the parallels without establishing direct derivation.
+**Meaning and symbolism.** The story concerns journeys to hell and heaven, the fate of the dead and the power of merit. Suffering beings ask Phra Malai to carry messages to their living relatives, urging them to keep precepts, make merit and perform religious acts on their behalf. A poor man gives him lotus flowers to improve his future rebirth; Phra Malai carries them to the Chulamani Cetiya in Tāvatiṃsa heaven—the [Princeton account](https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/) describes eight flowers offered in the eight directions—and encounters Indra (Sakka) and the future Buddha Metteyya. The [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label describes the story as focused on the rewards of pious donations and the punishments in hell, noting that sculptures tend to emphasise the hell visit: on [Figure 14](#figure-14) four human beings on the base pay respect to Phra Malai from hell. The manuscript leaves in [Figure 16](#figure-16) show Phra Malai with his fan in scenes of hell and heaven. The narrative parallels the [Kṣitigarbha Sūtra](https://www.fgsitc.org/the-original-vows-of-ksitigarbha-bodhisattva-sutra/) in its concern with hell, compassion and merit for the deceased, but the figures and texts remain distinct; the [Library of Congress](https://www.loc.gov/item/2021668041/) notes the parallels without establishing direct derivation.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Role.** Phra Malai is central to Thai death and afterlife ritual culture. His story was popular in nineteenth-century illustrated folding books (samut khoi) and became a widely used chanting text for weddings and funerals; [manuscripts](https://blogs.rollins.edu/libraryarchives/2023/10/20/the-illustrated-phra-malai-manuscript-in-khom-script-held-at-the-rollins-college-library/) were often commissioned for funerals or commemorations, sometimes by elderly or seriously ill people. The narrative teaches kamma, merit-making and the duty of the living toward the dead. Figure 16 is a pair of illustrated leaves in this tradition. For further manuscript images see the [Library of Congress](https://www.loc.gov/resource/gdcwdl.wdl_14289/?st=gallery), [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra) and [IRFA](https://irfa.paris/en/phra-malais-legend/).
+**Role.** Phra Malai is central to Thai death and afterlife ritual culture. His story was popular in nineteenth-century illustrated folding books (samut khoi) and became a widely used chanting text for weddings and funerals; [manuscripts](https://blogs.rollins.edu/libraryarchives/2023/10/20/the-illustrated-phra-malai-manuscript-in-khom-script-held-at-the-rollins-college-library/) were often commissioned for funerals or commemorations, sometimes by elderly or seriously ill people. The narrative teaches kamma, merit-making and the duty of the living toward the dead. [Figure 16](#figure-16) is a pair of illustrated leaves in this tradition. For further manuscript images see the [Library of Congress](https://www.loc.gov/resource/gdcwdl.wdl_14289/?st=gallery), [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra) and [IRFA](https://irfa.paris/en/phra-malais-legend/).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Phra Malai is depicted as a Thai monk with a shaven head and monastic robes. In Thai manuscript painting his most useful attribute is a palm-leaf fan (talapat), called his “telltale fan” by the [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra); an [alms bowl](https://umma.umich.edu/objects/phra-malai-the-monk-2005-1-453/) is also documented, and manuscript monks may carry walking sticks, umbrellas, fans and bowls. The Figure 13 statue is identified as Phra Malai by its museum record; a fan may once have been held in the hand but appears not to have survived, so no attribute now confirms the name. Figures 14 and 15 show both diagnostic belongings on a single sculpture: the fan in his right hand and the alms bowl in a sling over his shoulder, matching the [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label’s description of a monastic fan and an alms bowl as Phra Malai’s identifying monk’s belongings. Figure 16 shows the fan clearly in manuscript painting. Compare [Kṣitigarbha](#figure-10): shaven heads and robes are shared conventions and are not by themselves decisive, while Kṣitigarbha may take a crowned princely form (Figure 10) or a monk form (Figure 11) with a ringed khakkhara and cintāmaṇi jewel. A walking stick alone identifies neither figure.
+**Visual identification.** Phra Malai is depicted as a Thai monk with a shaven head and monastic robes. In Thai manuscript painting his most useful attribute is a palm-leaf fan (talapat), called his “telltale fan” by the [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra); an [alms bowl](https://umma.umich.edu/objects/phra-malai-the-monk-2005-1-453/) is also documented, and manuscript monks may carry walking sticks, umbrellas, fans and bowls. The [Figure 13](#figure-13) statue is identified as Phra Malai by its museum record; a fan may once have been held in the hand but appears not to have survived, so no attribute now confirms the name. Figures [14](#figure-14) and [15](#figure-15) show both diagnostic belongings on a single sculpture: the fan in his right hand and the alms bowl in a sling over his shoulder, matching the [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label’s description of a monastic fan and an alms bowl as Phra Malai’s identifying monk’s belongings. [Figure 16](#figure-16) shows the fan clearly in manuscript painting. Compare [Kṣitigarbha](#figure-10): shaven heads and robes are shared conventions and are not by themselves decisive, while Kṣitigarbha may take a crowned princely form ([Figure 10](#figure-10)) or a monk form ([Figure 11](#figure-11)) with a ringed khakkhara and cintāmaṇi jewel. A walking stick alone identifies neither figure.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1129,7 +1129,7 @@ phra ʻuppakhut • Venerable arahant • Protector
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A seated figure with an alms bowl in the lap, one hand reaching into it; the figure at Wat Lok Moli is identified by its plaque (Figure 21). The figure at Wat Pa Dara Phirom wears a golden crown and robe and sits in royal ease beneath a tree (Figure 22).
+**Visual identification.** A seated figure with an alms bowl in the lap, one hand reaching into it; the figure at Wat Lok Moli is identified by its plaque ([Figure 21](#figure-21)). The figure at Wat Pa Dara Phirom wears a golden crown and robe and sits in royal ease beneath a tree ([Figure 22](#figure-22)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1299,7 +1299,7 @@ thēp phanom • Celestial being • Adorant
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A crowned figure, kneeling or standing, with palms together. Another sits above the Kala on the museum arch (Figure 31).
+**Visual identification.** A crowned figure, kneeling or standing, with palms together. Another sits above the Kala on the museum arch ([Figure 31](#figure-31)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1670,7 +1670,7 @@ phra nārāi song suban kap bandai nākh • Hindu deity and guardians • Viṣ
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** In Figure 39 the Nāgas are symmetrical white serpent-dragon sculptures with raised heads, elaborate crests, open mouths and blue-turquoise mosaic scales, forming the staircase balustrades. In Figure 40 Viṣṇu is a four-armed, crowned deity wearing elaborate gold jewellery, seated above Garuḍa. His attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), representing divine power, protection, authority and purity, but not all are clear enough in the photograph to identify with confidence. Garuḍa is a large birdlike divine mount with outspread wings supporting Viṣṇu. The building has a raised entrance, multi-tiered dark timber roof, gold-trimmed eaves, chofa finials and elaborate white stucco gable decoration.
+**Visual identification.** In [Figure 39](#figure-39) the Nāgas are symmetrical white serpent-dragon sculptures with raised heads, elaborate crests, open mouths and blue-turquoise mosaic scales, forming the staircase balustrades. In [Figure 40](#figure-40) Viṣṇu is a four-armed, crowned deity wearing elaborate gold jewellery, seated above Garuḍa. His attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), representing divine power, protection, authority and purity, but not all are clear enough in the photograph to identify with confidence. Garuḍa is a large birdlike divine mount with outspread wings supporting Viṣṇu. The building has a raised entrance, multi-tiered dark timber roof, gold-trimmed eaves, chofa finials and elaborate white stucco gable decoration.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1740,7 +1740,7 @@ yak • Giant • Gate guardian
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Fierce face, bulging eyes, tusks and a weapon. Figure 41 is a seated white-bodied guardian holding a sword; Figures 42 and 38 carry modern weapons in place of the traditional club.
+**Visual identification.** Fierce face, bulging eyes, tusks and a weapon. [Figure 41](#figure-41) is a seated white-bodied guardian holding a sword; Figures [42](#figure-42) and [38](#figure-38) carry modern weapons in place of the traditional club.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1807,7 +1807,7 @@ sing • Guardian • Lion form
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Lion-like body, prominent paws, open mouth and stylised mane. Figures 44 and 42 show different local treatments. Himmapan art also names distinct lions, such as the white Kraisorn Rajasri (ไกรสรราชสีห์) with red lips, tail tip and claws; a statue should not be given one of these names on colour alone. The sentinel at Wat Phra Yuen (Figure 45), raised on a pedestal beside the temple fence, sits upright with large paws, open toothed jaws, a crested head and rows of scale-like curls down the neck and chest. It has no trunk, unlike the Kochasi. Its identification rests on form; no temple label was available.
+**Visual identification.** Lion-like body, prominent paws, open mouth and stylised mane. Figures [44](#figure-44) and [42](#figure-42) show different local treatments. Himmapan art also names distinct lions, such as the white Kraisorn Rajasri (ไกรสรราชสีห์) with red lips, tail tip and claws; a statue should not be given one of these names on colour alone. The sentinel at Wat Phra Yuen ([Figure 45](#figure-45)), raised on a pedestal beside the temple fence, sits upright with large paws, open toothed jaws, a crested head and rows of scale-like curls down the neck and chest. It has no trunk, unlike the Kochasi. Its identification rests on form; no temple label was available.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1930,7 +1930,7 @@ khotchasī • Composite guardian • Himmapan bestiary
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for an elephant head with trunk, tusks and large ears joined to a lion-like body, legs and curled tail; figures are often decorated with elaborate red and gold ornament. The dark guardian in Figure 48 has a long trunk and a powerful quadruped body; the identification as Kochasi is plausible from those features. The guardian at Wat Phra Yuen (Figure 50) stands free on a pedestal, with elephant head, curled trunk and tusks on a seated lion body, a layered ornamental neck, flame-like shoulder ornament and upswept tail. No temple label was available. The grey guardian at Wat Phra Phutthabat Tak Pha (Figure 51) has an elephant head with raised trunk, tusks and large ears and elaborate red and gold trappings, beside a white crowned guardian holding a sword. Thakthor (ทักทอ) is a closely related trunked lion.
+**Visual identification.** Look for an elephant head with trunk, tusks and large ears joined to a lion-like body, legs and curled tail; figures are often decorated with elaborate red and gold ornament. The dark guardian in [Figure 48](#figure-48) has a long trunk and a powerful quadruped body; the identification as Kochasi is plausible from those features. The guardian at Wat Phra Yuen ([Figure 50](#figure-50)) stands free on a pedestal, with elephant head, curled trunk and tusks on a seated lion body, a layered ornamental neck, flame-like shoulder ornament and upswept tail. No temple label was available. The grey guardian at Wat Phra Phutthabat Tak Pha ([Figure 51](#figure-51)) has an elephant head with raised trunk, tusks and large ears and elaborate red and gold trappings, beside a white crowned guardian holding a sword. Thakthor (ทักทอ) is a closely related trunked lion.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2019,7 +2019,7 @@ mǭm • Lanna guardian • Composite beast
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A compact, fantastical quadruped with mixed animal features, often crouching or climbing down a stair rail. Figure 52 shows a white Mom stretched head-downward along a stair balustrade, with a broad toothed mouth and a body covered in small scales. Compare also Hera (เหรา), described with a Naga-like body, legs, horns, a flame-like crest, a long face and rows of sharp teeth.
+**Visual identification.** A compact, fantastical quadruped with mixed animal features, often crouching or climbing down a stair rail. [Figure 52](#figure-52) shows a white Mom stretched head-downward along a stair balustrade, with a broad toothed mouth and a body covered in small scales. Compare also Hera (เหรา), described with a Naga-like body, legs, horns, a flame-like crest, a long face and rows of sharp teeth.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2086,7 +2086,7 @@ makǭn • Aquatic composite • Architectural threshold
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for crocodile-like jaws, tusks, a short trunk-like snout and curling vegetal forms. A Naga issuing from the mouth is the clearest clue, and helps separate it from Mom. In Figure 57, the lower head with clawed legs is the Makara; the tall-crested neck rising from its mouth is the Naga.
+**Visual identification.** Look for crocodile-like jaws, tusks, a short trunk-like snout and curling vegetal forms. A Naga issuing from the mouth is the clearest clue, and helps separate it from Mom. In [Figure 57](#figure-57), the lower head with clawed legs is the Makara; the tall-crested neck rising from its mouth is the Naga.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2164,7 +2164,7 @@ nā kān • Guardian face • Arches and lintels
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A fierce face with bulging eyes and a broad row of teeth, usually with no lower jaw or body, though sometimes with arms and hands. Look at the crest of an arch or pediment. It tops the gate at Wat Lok Moli, sits in the carved pediment above a window with Naga bodies arching over it, and crowns the museum arch in Figure 31.
+**Visual identification.** A fierce face with bulging eyes and a broad row of teeth, usually with no lower jaw or body, though sometimes with arms and hands. Look at the crest of an arch or pediment. It tops the gate at Wat Lok Moli, sits in the carved pediment above a window with Naga bodies arching over it, and crowns the museum arch in [Figure 31](#figure-31).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2265,7 +2265,7 @@ khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Squat, pot-bellied figures with bent knees and raised arms under the cornice. In Figure 66 an elephant is at left, an animal-faced (probably lion) dwarf in the centre and a human-headed dwarf with large round earrings at right.
+**Visual identification.** Squat, pot-bellied figures with bent knees and raised arms under the cornice. In [Figure 66](#figure-66) an elephant is at left, an animal-faced (probably lion) dwarf in the centre and a human-headed dwarf with large round earrings at right.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2345,7 +2345,7 @@ nākh / phayā nākh • Serpent • Water and threshold guardian
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Serpentine body, scales, crest and often multiple heads. In the stone relief the serpent-like forms are intertwined with other aquatic beings; the precise identities of individual heads require site-specific confirmation. Figure 57, under Makara, shows Naga heads emerging from Makara mouths on a stair balustrade. Thai tradition names four Naga families: Virupaksa (golden), Erapatha (green), Chabbayaputta (rainbow) and Kanha-Gotama (black). A statue’s paint alone does not establish its family. For a Naga-protected Buddha image, see the entry on the Nāga-protected Buddha in royal attire (Figure 8).
+**Visual identification.** Serpentine body, scales, crest and often multiple heads. In the stone relief the serpent-like forms are intertwined with other aquatic beings; the precise identities of individual heads require site-specific confirmation. [Figure 57](#figure-57), under Makara, shows Naga heads emerging from Makara mouths on a stair balustrade. Thai tradition names four Naga families: Virupaksa (golden), Erapatha (green), Chabbayaputta (rainbow) and Kanha-Gotama (black). A statue’s paint alone does not establish its family. For a Naga-protected Buddha image, see the entry on the Nāga-protected Buddha in royal attire ([Figure 8](#figure-8)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2560,7 +2560,7 @@ hong • Sacred bird • Auspicious finial
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Usually a swan- or goose-like bird with a long neck and ornamental tail. The elephant-headed finial in Figure 78 is a different bird, the Nok Hatsadiling (next entry).
+**Visual identification.** Usually a swan- or goose-like bird with a long neck and ornamental tail. The elephant-headed finial in [Figure 78](#figure-78) is a different bird, the Nok Hatsadiling (next entry).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2627,7 +2627,7 @@ nok hatsadīling • Elephant-headed bird • Himmapan creature
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A bird body with an elephant's head, trunk and tusks, as in Figures 78–79. Do not confuse the small roof finial with the much larger funerary vehicle and pavilion. See the [appendix](#app-funerary) for the funerary practice.
+**Visual identification.** A bird body with an elephant's head, trunk and tusks, as in Figures [78](#figure-78)–[79](#figure-79). Do not confuse the small roof finial with the much larger funerary vehicle and pavilion. See the [appendix](#app-funerary) for the funerary practice.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2683,7 +2683,7 @@ nok yung • Auspicious bird • Ornament
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible in the gilded ornament in Figure 81 and in the roof gable in Figure 82; the photographs do not establish a more specific ritual function.
+**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible in the gilded ornament in [Figure 81](#figure-81) and in the roof gable in [Figure 82](#figure-82); the photographs do not establish a more specific ritual function.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2730,7 +2730,7 @@ chāng • Sacred animal • Emblem of the Buddha
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A carved elephant with a decorated headcloth and back cloth, standing before images of the Buddha (Figure 83).
+**Visual identification.** A carved elephant with a decorated headcloth and back cloth, standing before images of the Buddha ([Figure 83](#figure-83)).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2865,7 +2865,7 @@ rǭi phra phutthabāt sī rǭi • Sacred footprint • Four Buddhas of the pres
 </div>
 
 <div class="note" markdown="1">
-**Role.** A devotional monument for paying homage to the four Buddhas, making offerings and reflecting on their teachings. It is set outdoors on the ground and can be approached directly. Compare the Dhammacakka wheel (Figures 88–89), another aniconic marker of the Buddha and his teaching.
+**Role.** A devotional monument for paying homage to the four Buddhas, making offerings and reflecting on their teachings. It is set outdoors on the ground and can be approached directly. Compare the Dhammacakka wheel (Figures [88](#figure-88)–[89](#figure-89)), another aniconic marker of the Buddha and his teaching.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -3071,7 +3071,7 @@ prāng prathān • Khmer sanctuary tower • Mount Meru
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Tall white-sandstone tower with an indented square plan, curved superstructure and diminishing stepped roofs. Each tier repeats a miniature sanctuary form; the roofs carry projecting cornices, corner antefixes and finials (brali), with naga ornaments at the corners. The summit has a lotus-bud/kalasa finial that originally supported a metal nine-tiered trident. The inner chamber contains a Bayon-style Buddha sheltered by a Nāga (Figure 7). The foreground building is the mandapa, connected to the main sanctuary by an antarala; its weathered pediment carvings should not be identified individually without closer evidence.
+**Visual identification.** Tall white-sandstone tower with an indented square plan, curved superstructure and diminishing stepped roofs. Each tier repeats a miniature sanctuary form; the roofs carry projecting cornices, corner antefixes and finials (brali), with naga ornaments at the corners. The summit has a lotus-bud/kalasa finial that originally supported a metal nine-tiered trident. The inner chamber contains a Bayon-style Buddha sheltered by a Nāga ([Figure 7](#figure-7)). The foreground building is the mandapa, connected to the main sanctuary by an antarala; its weathered pediment carvings should not be identified individually without closer evidence.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -3606,7 +3606,7 @@ Additional detail on selected figures and practices.
 
 ### The Nok Hatsadiling in funerary practice
 
-Figure 80 shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
+[Figure 80](#figure-80) shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
 
 In older **poi lo** (ปอยล้อ) processions, the structure rested on coconut-palm logs and was hauled by the community. A 1973 account near Mae Sariang records a tug-of-war in which participants said they gained merit; the researcher interpreted the pulling as a way of drawing out the deceased monk's merit. This is valuable evidence, but it is one documented account, not proof that every procession had the same meaning. Craftsmen could animate the bird from inside, turning its head, curling its trunk, flapping its ears, blinking its eyes and scattering puffed rice. Contemporary bird pyres are rarely hauled through streets; they are generally assembled at the cremation ground, and are chiefly commissioned for senior monks and revered **khruba**. The study's chronology traces the earliest recorded royal use to Queen Wisutthithewi's funeral in 1578, under Burmese suzerainty; this is the earliest recorded case, not proof that the custom originated then.
 
@@ -3642,9 +3642,9 @@ In older **poi lo** (ปอยล้อ) processions, the structure rested on co
 
 **The temple and its tower.** Prasat Hin Phimai (ปราสาทหินพิมาย), at Phimai in Nakhon Ratchasima, is the largest ancient Khmer temple in Thailand. The main sanctuary, Prang Prathan, was built of white sandstone and faces south, an unusual orientation. The Arts in Southeast Asia record dates the complex principally to the 11th–12th centuries and describes Baphuon and Angkor Wat elements; an older brick tower lies beneath the present sanctuary. It was a Mahayana Buddhist foundation, though its sculpture also includes Hindu mythology. The temple was restored in the 1960s using anastylosis, and the SAC record notes that its curving tower and high base moulding reflect local Khmer-Thai aesthetics shared with Prasat Phanom Rung.
 
-**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of Figure 91; the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga (Figure 7); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in Figure 91, and that specific makara or naga identifications on the foreground mandapa require closer evidence.
+**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of [Figure 91](#figure-91); the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga ([Figure 7](#figure-7)); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in [Figure 91](#figure-91), and that specific makara or naga identifications on the foreground mandapa require closer evidence.
 
-**Nāga-protected Buddha (Figure 7).** The seated stone Buddha in the inner chamber is a Bayon-style Khmer Buddhist image sheltered by a Nāga, associated with the late 12th–early 13th century and Jayavarman VII. It should not be confused with the crowned, bejewelled Nāga-protected Buddha in royal attire at Wat Tham Pakpiang (Figure 8).
+**Nāga-protected Buddha ([Figure 7](#figure-7)).** The seated stone Buddha in the inner chamber is a Bayon-style Khmer Buddhist image sheltered by a Nāga, associated with the late 12th–early 13th century and Jayavarman VII. It should not be confused with the crowned, bejewelled Nāga-protected Buddha in royal attire at Wat Tham Pakpiang ([Figure 8](#figure-8)).
 
 **Other motifs.** Nāgas are multi-headed serpents associated with water, fertility and protection, appearing in the entrance balustrades and as protectors of the Buddha. Garuda is the divine bird and vehicle of Vishnu, representing divine authority and protection, and appears in the temple's Hindu iconography. Shiva Nataraja, Shiva as Lord of the Cosmic Dance, represents cosmic creation and destruction. Makara is a mythical aquatic composite creature associated with water and protective thresholds; specific examples in the photograph remain unidentified. Kala is the protective time-face found on lintels and entrance decoration. Apsaras and devatas are celestial female and divine figures identifiable by elaborate headdresses, jewellery and garments; on the weathered mandapa they should not be identified individually without closer photographs.
 
@@ -3654,7 +3654,7 @@ In older **poi lo** (ปอยล้อ) processions, the structure rested on co
 
 ### Dvaravati sculptures from Phimai
 
-Two Dvaravati objects in the Phimai museum are shown in Figure 90. The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
+Two Dvaravati objects in the Phimai museum are shown in [Figure 90](#figure-90). The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
 
 The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati art, 8th–10th centuries (1,100–1,300 years old), found at Phimai Temple, Phimai district, Nakhon Ratchasima. The label calls the Buddha-above-Vanaspati a distinctive Dvaravati feature and evidence for the transmission of Dvaravati influence from the central region to the Khorat Plateau. The stele shows a central standing Buddha in a long robe, flanked by two standing figures and standing on a crouching Vanaspati face or mask. Vanaspati is a tree or vegetation deity (“lord of plants”), so the image is generally read as the Buddha's teaching surpassing nature spirits and is linked to tree veneration.
 
@@ -3664,17 +3664,17 @@ The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati 
 
 ### Prasat Hin Phimai lintels: plaques, iconography and sources
 
-The lintels in Figures 92–96 are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
+The lintels in Figures [92](#figure-92)–[96](#figure-96) are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
 
-**Five Buddhas (Figure 92).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
+**Five Buddhas ([Figure 92](#figure-92)).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
 
-**Standing Buddha and Buddha above Kala's face (Figure 93).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
+**Standing Buddha and Buddha above Kala's face ([Figure 93](#figure-93)).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
 
-**Krishna lintels (Figure 94).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
+**Krishna lintels ([Figure 94](#figure-94)).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
 
 Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and provenance. It describes a person standing on a lion's back and ripping off its hind leg, while two other lions spit floral garlands from their mouths. The garland ends are carved with the kan to dok pattern; above the garlands are standing leaves, and below them are downward-curled leaves. The plaque says it is speculated that this relief depicts Krishna, the eighth avatar of Narayana, but notes that he never fights a lion in Indian Krishna legends, so the depiction of his fight against a lion is unique to ancient Khmer culture.
 
-**Shiva Nataraja (Figures 95–96).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
+**Shiva Nataraja (Figures [95](#figure-95)–[96](#figure-96)).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
 
 **Sources.** Site plaques at Phimai; [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180); [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message); [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1); [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg); [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747); [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/); [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja).
 
@@ -3696,9 +3696,9 @@ Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and
 
 ### Erawan, Viṣṇu and Garuḍa: Hindu figures in Thai Buddhist settings
 
-**Erawan.** Erawan is the Thai form of Airavata, the celestial elephant associated with Indra in Indian Hindu mythology. In Thai Buddhist cosmology Indra (Phra In) remains a major deity and Erawan appears in temple art as his mount. The three-headed elephant is a standard Thai type; Indian texts and art describe Airavata with different numbers of heads and trunks. The panel in Figure 9 shows a white crowned Buddha above a three-headed white elephant, on the wall of a building at Wat Phra That Doi Wisutthaya. The exact construction date and any specific ritual use of the panel remain unidentified.
+**Erawan.** Erawan is the Thai form of Airavata, the celestial elephant associated with Indra in Indian Hindu mythology. In Thai Buddhist cosmology Indra (Phra In) remains a major deity and Erawan appears in temple art as his mount. The three-headed elephant is a standard Thai type; Indian texts and art describe Airavata with different numbers of heads and trunks. The panel in [Figure 9](#figure-9) shows a white crowned Buddha above a three-headed white elephant, on the wall of a building at Wat Phra That Doi Wisutthaya. The exact construction date and any specific ritual use of the panel remain unidentified.
 
-**Viṣṇu and Garuḍa.** Viṣṇu (Phra Narai) is the Hindu preserver deity; Garuḍa is his celestial vehicle and a divine bird-being, also an emblem of Thai kingship. The gable figure in Figure 40 is identified as Viṣṇu riding Garuḍa from the four arms, crown, elaborate jewellery and large birdlike mount. His four attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), but the individual objects in the photograph are not all clear enough to identify. The staircase Nāgas in Figure 39 are protective serpent beings shared by Hindu and Buddhist traditions.
+**Viṣṇu and Garuḍa.** Viṣṇu (Phra Narai) is the Hindu preserver deity; Garuḍa is his celestial vehicle and a divine bird-being, also an emblem of Thai kingship. The gable figure in [Figure 40](#figure-40) is identified as Viṣṇu riding Garuḍa from the four arms, crown, elaborate jewellery and large birdlike mount. His four attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), but the individual objects in the photograph are not all clear enough to identify. The staircase Nāgas in [Figure 39](#figure-39) are protective serpent beings shared by Hindu and Buddhist traditions.
 
 **Construction customs and religious association.** Viṣṇu’s role as preserver makes him an appropriate symbol of protection and continuity in sacred architecture. Thai construction traditions may also involve Brahmin auspicious-date calculations, land-spirit offerings, foundation ceremonies and Buddhist blessings. These are distinct practices; the presence of Viṣṇu does not establish that a specific Viṣṇu ceremony was performed. The building’s contemporary Lanna-influenced style is visible in its multi-tiered dark timber roof, ornate gables, gold-trimmed eaves and chofa finials.
 
@@ -3824,5 +3824,5 @@ The links attached to individual entries provide focused further reading. The so
 - [Wikipedia, Koṇāgamana](https://en.wikipedia.org/wiki/Ko%E1%B9%87%C4%81gamana)
 - [Wikipedia, Kassapa Buddha](https://en.wikipedia.org/wiki/Kassapa_Buddha)
 
-**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. Figure 1 is a supplied annotated illustration, not a documentary photograph of a named temple. Photographs with `-960px.jpg` names are display versions; the image link opens the `-orig.jpg` original where available. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures 45 and 47 are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”. Figure 11 is a contributor-supplied photograph with no recorded collection source.
+**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. [Figure 1](#figure-1) is a supplied annotated illustration, not a documentary photograph of a named temple. Photographs with `-960px.jpg` names are display versions; the image link opens the `-orig.jpg` original where available. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures [45](#figure-45) and [47](#figure-47) are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”. [Figure 11](#figure-11) is a contributor-supplied photograph with no recorded collection source.
 
