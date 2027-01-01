@@ -43,344 +43,360 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">8. Nāga-protected Buddha in royal attire, seated beneath a seven-headed Nāga canopy on a coiled serpent throne, Wat Tham Pakpiang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-9">
-      <img alt="Gilded crowned bodhisattva seated on a double lotus pedestal, holding a long ringed staff in the right hand with the left hand open." loading="lazy" src="images/ksitigarbha-at-wat-umong-suan-putthatham-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">9. Kṣitigarbha Bodhisattva seated on a double lotus pedestal, holding a ringed staff, Wat Umong Suan Putthatham, Chiang Mai.</span>
+      <img alt="White crowned seated Buddha above a white three-headed elephant with curved tusks on a lotus pedestal with blue glass petals." loading="lazy" src="images/buddha-above-erawan-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">9. White stucco panel of a crowned Buddha seated above the three-headed elephant Erawan, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-10">
-      <img alt="Gilt-bronze standing shaven-headed monk holding a tall ringed staff, on a lotus pedestal." loading="lazy" src="images/ksitigarbha-monk-form-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">10. Standing Kṣitigarbha in monk’s form, holding a tall ringed staff, on a lotus pedestal.</span>
+      <img alt="Gilded crowned bodhisattva seated on a double lotus pedestal, holding a long ringed staff in the right hand with the left hand open." loading="lazy" src="images/ksitigarbha-at-wat-umong-suan-putthatham-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">10. Kṣitigarbha Bodhisattva seated on a double lotus pedestal, holding a ringed staff, Wat Umong Suan Putthatham, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-11">
-      <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting a small seated figure on her left hand, with an inscription plaque at the base." loading="lazy" src="images/guanyin-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="166" height="320">
-      <span class="gallery-desc">11. Standing crowned Guanyin on a cloud pedestal, supporting a small seated figure on her left hand, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
+      <img alt="Gilt-bronze standing shaven-headed monk holding a tall ringed staff, on a lotus pedestal." loading="lazy" src="images/ksitigarbha-monk-form-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">11. Standing Kṣitigarbha in monk’s form, holding a tall ringed staff, on a lotus pedestal.</span>
     </a>
     <a class="gallery-item" href="#figure-12">
-      <img alt="Standing gilt-bronze Thai monk with a shaven head and a long patterned robe." loading="lazy" src="images/phra-malai-figure-at-honolulu-museum-of-art-thumb.jpg" decoding="async" width="93" height="320">
-      <span class="gallery-desc">12. Gilt-bronze figure identified in its museum record as Phra Malai, Bangkok style, 18th century, Honolulu Museum of Art.</span>
+      <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting a small seated figure on her left hand, with an inscription plaque at the base." loading="lazy" src="images/guanyin-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="166" height="320">
+      <span class="gallery-desc">12. Standing crowned Guanyin on a cloud pedestal, supporting a small seated figure on her left hand, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-13">
-      <img alt="Gilded bronze monk Phra Malai holding a fan, with four figures paying respect on the base." loading="lazy" src="images/phra-malai-figure-at-asian-art-museum-thumb.jpg" decoding="async" width="217" height="320">
-      <span class="gallery-desc">13. Phra Malai visiting Hell, Central Thailand, approx. 1850–1900, Asian Art Museum, San Francisco.</span>
+      <img alt="Standing gilt-bronze Thai monk with a shaven head and a long patterned robe." loading="lazy" src="images/phra-malai-figure-at-honolulu-museum-of-art-thumb.jpg" decoding="async" width="93" height="320">
+      <span class="gallery-desc">13. Gilt-bronze figure identified in its museum record as Phra Malai, Bangkok style, 18th century, Honolulu Museum of Art.</span>
     </a>
     <a class="gallery-item" href="#figure-14">
-      <img alt="Back view of the same gilded bronze Phra Malai sculpture, showing an alms bowl hanging from a sling over his shoulder." loading="lazy" src="images/phra-malai-alms-bowl-at-asian-art-museum-thumb.jpg" decoding="async" width="213" height="320">
-      <span class="gallery-desc">14. Back view of the Asian Art Museum Phra Malai sculpture, showing the alms bowl in its shoulder sling.</span>
+      <img alt="Gilded bronze monk Phra Malai holding a fan, with four figures paying respect on the base." loading="lazy" src="images/phra-malai-figure-at-asian-art-museum-thumb.jpg" decoding="async" width="217" height="320">
+      <span class="gallery-desc">14. Phra Malai visiting Hell, Central Thailand, approx. 1850–1900, Asian Art Museum, San Francisco.</span>
     </a>
     <a class="gallery-item" href="#figure-15">
-      <img alt="Two illustrated manuscript leaves with Khom Thai text in the centre and painted scenes of Phra Malai with a fan." loading="lazy" src="images/phra-malai-manuscript-leaves-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">15. Two illustrated Phra Malai manuscript leaves, Thailand, ca. 1820–1840, ink, gilt and watercolours on paper; Galerie Zacke, lot 383.</span>
+      <img alt="Back view of the same gilded bronze Phra Malai sculpture, showing an alms bowl hanging from a sling over his shoulder." loading="lazy" src="images/phra-malai-alms-bowl-at-asian-art-museum-thumb.jpg" decoding="async" width="213" height="320">
+      <span class="gallery-desc">15. Back view of the Asian Art Museum Phra Malai sculpture, showing the alms bowl in its shoulder sling.</span>
     </a>
     <a class="gallery-item" href="#figure-16">
-      <img alt="Standing bearded hermit with a third eye, golden headdress and prayer beads, holding a long staff in each hand and raising one index finger." loading="lazy" src="images/ruesi-ta-fai-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="171" height="320">
-      <span class="gallery-desc">16. Standing hermit with a third eye, golden headdress, prayer beads and two staffs, identified as Phra Ruesi Ta Fai, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
+      <img alt="Two illustrated manuscript leaves with Khom Thai text in the centre and painted scenes of Phra Malai with a fan." loading="lazy" src="images/phra-malai-manuscript-leaves-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">16. Two illustrated Phra Malai manuscript leaves, Thailand, ca. 1820–1840, ink, gilt and watercolours on paper; Galerie Zacke, lot 383.</span>
     </a>
     <a class="gallery-item" href="#figure-17">
-      <img alt="Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Phra_Sangkachai_Wat_Yan_Nawa-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">17. Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: Wikimedia Commons.</span>
+      <img alt="Standing bearded hermit with a third eye, golden headdress and prayer beads, holding a long staff in each hand and raising one index finger." loading="lazy" src="images/ruesi-ta-fai-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="171" height="320">
+      <span class="gallery-desc">17. Standing hermit with a third eye, golden headdress, prayer beads and two staffs, identified as Phra Ruesi Ta Fai, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-18">
-      <img alt="Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind." loading="lazy" src="images/phra-sivali-at-wat-lok-moli-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">18. Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind.</span>
+      <img alt="Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Phra_Sangkachai_Wat_Yan_Nawa-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">18. Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-19">
-      <img alt="Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him." loading="lazy" src="images/phra-sivali-at-wat-phrathat-duang-diao-thumb.jpg" decoding="async" width="234" height="320">
-      <span class="gallery-desc">19. Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him. Photographed at Wat Phrathat Duang Diao.</span>
+      <img alt="Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind." loading="lazy" src="images/phra-sivali-at-wat-lok-moli-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">19. Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind.</span>
     </a>
     <a class="gallery-item" href="#figure-20">
-      <img alt="Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/phra-upakhut-at-wat-lok-moli-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">20. Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai.</span>
+      <img alt="Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him." loading="lazy" src="images/phra-sivali-at-wat-phrathat-duang-diao-thumb.jpg" decoding="async" width="234" height="320">
+      <span class="gallery-desc">20. Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him. Photographed at Wat Phrathat Duang Diao.</span>
     </a>
     <a class="gallery-item" href="#figure-21">
-      <img alt="White-faced, gold-robed Upagupta seated in royal ease beneath a tree, holding an alms bowl on a carved lotus pedestal." loading="lazy" src="images/upagupta-at-wat-pa-dara-phirom-thumb.jpg" decoding="async" width="229" height="320">
-      <span class="gallery-desc">21. Upagupta with alms bowl beneath a tree, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
+      <img alt="Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/phra-upakhut-at-wat-lok-moli-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">21. Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-22">
-      <img alt="Gilded image of Jīvaka beneath a ceremonial parasol." loading="lazy" src="images/jivaka-figure-at-wat-phra-phutthabat-huai-tom-thumb.jpg" decoding="async" width="189" height="320">
-      <span class="gallery-desc">22. Gilded image of Jīvaka beneath a ceremonial parasol. Photographed at Wat Phra Phutthabat Huai Tom.</span>
+      <img alt="White-faced, gold-robed Upagupta seated in royal ease beneath a tree, holding an alms bowl on a carved lotus pedestal." loading="lazy" src="images/upagupta-at-wat-pa-dara-phirom-thumb.jpg" decoding="async" width="229" height="320">
+      <span class="gallery-desc">22. Upagupta with alms bowl beneath a tree, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-23">
-      <img alt="The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts." loading="lazy" src="images/jivaka-shrine-at-wat-phra-phutthabat-huai-tom-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">23. The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts. Photographed at Wat Phra Phutthabat Huai Tom.</span>
+      <img alt="Gilded image of Jīvaka beneath a ceremonial parasol." loading="lazy" src="images/jivaka-figure-at-wat-phra-phutthabat-huai-tom-thumb.jpg" decoding="async" width="189" height="320">
+      <span class="gallery-desc">23. Gilded image of Jīvaka beneath a ceremonial parasol. Photographed at Wat Phra Phutthabat Huai Tom.</span>
     </a>
     <a class="gallery-item" href="#figure-24">
-      <img alt="Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai." loading="lazy" src="images/phra-mae-thorani-at-wat-umong-mahathera-chan-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">24. Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai.</span>
+      <img alt="The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts." loading="lazy" src="images/jivaka-shrine-at-wat-phra-phutthabat-huai-tom-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">24. The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts. Photographed at Wat Phra Phutthabat Huai Tom.</span>
     </a>
     <a class="gallery-item" href="#figure-25">
-      <img alt="Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script." loading="lazy" src="images/phra-mae-thorani-painting-at-wat-phrathat-duang-diao-thumb.jpg" decoding="async" width="284" height="320">
-      <span class="gallery-desc">25. Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script. Photographed at Wat Phrathat Duang Diao.</span>
+      <img alt="Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai." loading="lazy" src="images/phra-mae-thorani-at-wat-umong-mahathera-chan-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">25. Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-26">
-      <img alt="Standing crowned celestial figure with palms together; the white Hongsa sits behind it." loading="lazy" src="images/standing-thep-phanom-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">26. Standing crowned celestial figure with palms together; the white Hongsa sits behind it. Photographed at Wat Phra Phutthabat Pha Nam, Lamphun.</span>
+      <img alt="Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script." loading="lazy" src="images/phra-mae-thorani-painting-at-wat-phrathat-duang-diao-thumb.jpg" decoding="async" width="284" height="320">
+      <span class="gallery-desc">26. Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script. Photographed at Wat Phrathat Duang Diao.</span>
     </a>
     <a class="gallery-item" href="#figure-27">
-      <img alt="Kneeling stone Thep Phanom with palms together, Wat Pha Lad, Chiang Mai." loading="lazy" src="images/thep-phanom-at-wat-pha-lad-thumb.jpg" decoding="async" width="219" height="320">
-      <span class="gallery-desc">27. Kneeling stone Thep Phanom with palms together, Wat Pha Lad, Chiang Mai.</span>
+      <img alt="Standing crowned celestial figure with palms together; the white Hongsa sits behind it." loading="lazy" src="images/standing-thep-phanom-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">27. Standing crowned celestial figure with palms together; the white Hongsa sits behind it. Photographed at Wat Phra Phutthabat Pha Nam, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-28">
-      <img alt="Golden female human–bird figure, likely Kinnaree. Photo: Wikimedia Commons." loading="lazy" src="images/Kinnaree-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">28. Golden female human–bird figure, likely Kinnaree. Photo: Wikimedia Commons.</span>
+      <img alt="Kneeling stone Thep Phanom with palms together, Wat Pha Lad, Chiang Mai." loading="lazy" src="images/thep-phanom-at-wat-pha-lad-thumb.jpg" decoding="async" width="219" height="320">
+      <span class="gallery-desc">28. Kneeling stone Thep Phanom with palms together, Wat Pha Lad, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-29">
-      <img alt="Kinnaree holding a lotus bud on a stair post." loading="lazy" src="images/kinnaree-at-wat-phra-that-si-chom-thong-worawihan-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">29. Kinnaree holding a lotus bud on a stair post. Photographed at Wat Phra That Si Chom Thong Worawihan, Chiang Mai.</span>
+      <img alt="Golden female human–bird figure, likely Kinnaree. Photo: Wikimedia Commons." loading="lazy" src="images/Kinnaree-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">29. Golden female human–bird figure, likely Kinnaree. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-30">
-      <img alt="Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it." loading="lazy" src="images/kinnari-kinnara-arch-at-ramkhamhaeng-national-museum-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">30. Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it. Photographed at Ramkhamhaeng National Museum, Sukhothai.</span>
+      <img alt="Kinnaree holding a lotus bud on a stair post." loading="lazy" src="images/kinnaree-at-wat-phra-that-si-chom-thong-worawihan-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">30. Kinnaree holding a lotus bud on a stair post. Photographed at Wat Phra That Si Chom Thong Worawihan, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-31">
-      <img alt="Red crowned guardian beside a white lion figure." loading="lazy" src="images/thao-wessuwan-at-wat-phra-yuen-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">31. Red crowned guardian beside a white lion figure, Wat Phra Yuen, Lamphun.</span>
+      <img alt="Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it." loading="lazy" src="images/kinnari-kinnara-arch-at-ramkhamhaeng-national-museum-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">31. Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it. Photographed at Ramkhamhaeng National Museum, Sukhothai.</span>
     </a>
     <a class="gallery-item" href="#figure-32">
-      <img alt="Large gilded crowned guardian, Wat Phra That Doi Kham. Photo: Wikimedia Commons." loading="lazy" src="images/19-metre-tall_statue_of_Thao_Wessuwan-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">32. Large gilded crowned guardian, Wat Phra That Doi Kham, Chiang Mai. Photo: Wikimedia Commons.</span>
+      <img alt="Red crowned guardian beside a white lion figure." loading="lazy" src="images/thao-wessuwan-at-wat-phra-yuen-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">32. Red crowned guardian beside a white lion figure, Wat Phra Yuen, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-33">
-      <img alt="Dark figure holding an orb, consistent with Phra Rahu iconography. Photo: Wikimedia Commons." loading="lazy" src="images/Pharahu_in_Thailand-thumb.jpg" decoding="async" width="213" height="320">
-      <span class="gallery-desc">33. Dark figure holding an orb, consistent with Phra Rahu iconography. Photo: Wikimedia Commons.</span>
+      <img alt="Large gilded crowned guardian, Wat Phra That Doi Kham. Photo: Wikimedia Commons." loading="lazy" src="images/19-metre-tall_statue_of_Thao_Wessuwan-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">33. Large gilded crowned guardian, Wat Phra That Doi Kham, Chiang Mai. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-34">
-      <img alt="Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lad, Chiang Mai." loading="lazy" src="images/phaya-thammikarat-at-wat-pha-lad-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">34. Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lad, Chiang Mai.</span>
+      <img alt="Dark figure holding an orb, consistent with Phra Rahu iconography. Photo: Wikimedia Commons." loading="lazy" src="images/Pharahu_in_Thailand-thumb.jpg" decoding="async" width="213" height="320">
+      <span class="gallery-desc">34. Dark figure holding an orb, consistent with Phra Rahu iconography. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-35">
-      <img alt="Sihuhata with a marigold garland." loading="lazy" src="images/sihuhata-at-wat-chedi-luang-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">35. Sihuhata with a marigold garland, Wat Chedi Luang, Chiang Mai.</span>
+      <img alt="Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lad, Chiang Mai." loading="lazy" src="images/phaya-thammikarat-at-wat-pha-lad-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">35. Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lad, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-36">
-      <img alt="The pair of Sihuhata at the foot of the shrine stairs." loading="lazy" src="images/sihuhata-pair-at-wat-chedi-luang-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">36. The pair of Sihuhata at the foot of the shrine stairs, Wat Chedi Luang, Chiang Mai.</span>
+      <img alt="Sihuhata with a marigold garland." loading="lazy" src="images/sihuhata-at-wat-chedi-luang-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">36. Sihuhata with a marigold garland, Wat Chedi Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-37">
-      <img alt="Plump female figure in red and gold dress and ornate headdress, raising her right hand in a beckoning gesture and holding a golden vessel, seated in a pink basket beside a donation box." loading="lazy" src="images/nang-kwak-at-wat-tham-pakpiang-thumb.jpg" decoding="async" width="320" height="255">
-      <span class="gallery-desc">37. Nang Kwak in red and gold, raising her right hand in a beckoning gesture, beside a temple donation box, Wat Tham Pakpiang, Chiang Mai.</span>
+      <img alt="The pair of Sihuhata at the foot of the shrine stairs." loading="lazy" src="images/sihuhata-pair-at-wat-chedi-luang-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">37. The pair of Sihuhata at the foot of the shrine stairs, Wat Chedi Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-38">
-      <img alt="Seated white Yaksha guardian with golden eyes, holding a sword on a stepped pedestal." loading="lazy" src="images/yaksha-at-wat-pa-dara-phirom-phra-aram-luang-thumb.jpg" decoding="async" width="262" height="320">
-      <span class="gallery-desc">38. Seated Yaksha guardian holding a sword, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
+      <img alt="Plump female figure in red and gold dress and ornate headdress, raising her right hand in a beckoning gesture and holding a golden vessel, seated in a pink basket beside a donation box." loading="lazy" src="images/nang-kwak-at-wat-tham-pakpiang-thumb.jpg" decoding="async" width="320" height="255">
+      <span class="gallery-desc">38. Nang Kwak in red and gold, raising her right hand in a beckoning gesture, beside a temple donation box, Wat Tham Pakpiang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-39">
-      <img alt="Yaksha with tusks, holding a modern rifle." loading="lazy" src="images/yaksha-with-rifle-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">39. Yaksha with tusks, holding a modern rifle, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
+      <img alt="White viharn entrance with a green-tiled stair flanked by white Naga balustrades with blue mosaic scales, under a dark timber roof with gold-trimmed gable and chofa finials." loading="lazy" src="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">39. White viharn with a green-tiled stair flanked by white Nāga balustrades with blue mosaic scales, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-40">
-      <img alt="Yaksha aiming a rocket launcher." loading="lazy" src="images/yaksha-with-launcher-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">40. Yaksha aiming a rocket launcher, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
+      <img alt="Gilded and painted four-armed crowned deity seated on a red-faced Garuda with outspread gold wings and a jewelled headdress, set in a dark timber gable with gold ornament." loading="lazy" src="images/vishnu-on-garuda-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">40. Detail of the upper gable figure: four-armed crowned Viṣṇu (Phra Narai) seated on Garuḍa, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-41">
-      <img alt="White guardian lion at a temple entrance. Photo: Wikimedia Commons." loading="lazy" src="images/Temple_Wat_Saen_Muang_Ma_Luang_1-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">41. White guardian lion at a temple entrance, Wat Saen Mueang Ma Luang (Wat Hua Khuang), Chiang Mai. Photo: Wikimedia Commons.</span>
+      <img alt="Seated white Yaksha guardian with golden eyes, holding a sword on a stepped pedestal." loading="lazy" src="images/yaksha-at-wat-pa-dara-phirom-phra-aram-luang-thumb.jpg" decoding="async" width="262" height="320">
+      <span class="gallery-desc">41. Seated Yaksha guardian holding a sword, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-42">
-      <img alt="Seated Singha guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." loading="lazy" src="images/Wat_Phra_Yuen_Singha_Guardian-thumb.jpg" decoding="async" width="254" height="320">
-      <span class="gallery-desc">42. Seated Singha guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.</span>
+      <img alt="Yaksha with tusks, holding a modern rifle." loading="lazy" src="images/yaksha-with-rifle-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">42. Yaksha with tusks, holding a modern rifle, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-43">
-      <img alt="White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lad, Chiang Mai." loading="lazy" src="images/singha-at-wat-pha-lad-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">43. White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lad, Chiang Mai.</span>
+      <img alt="Yaksha aiming a rocket launcher." loading="lazy" src="images/yaksha-with-launcher-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">43. Yaksha aiming a rocket launcher, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-44">
-      <img alt="Pair of human-headed lion guardians at Wat Pha Lad, Chiang Mai." loading="lazy" src="images/manussiha-at-wat-pha-lad-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">44. Pair of human-headed lion guardians at Wat Pha Lad, Chiang Mai.</span>
+      <img alt="White guardian lion at a temple entrance. Photo: Wikimedia Commons." loading="lazy" src="images/Temple_Wat_Saen_Muang_Ma_Luang_1-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">44. White guardian lion at a temple entrance, Wat Saen Mueang Ma Luang (Wat Hua Khuang), Chiang Mai. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-45">
-      <img alt="Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Ministry_of_Defense_Thailand_5__2019_-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">45. Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons.</span>
+      <img alt="Seated Singha guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." loading="lazy" src="images/Wat_Phra_Yuen_Singha_Guardian-thumb.jpg" decoding="async" width="254" height="320">
+      <span class="gallery-desc">45. Seated Singha guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.</span>
     </a>
     <a class="gallery-item" href="#figure-46">
-      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." loading="lazy" src="images/kochasi-at-wat-umong-mahathera-chan-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">46. White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan, Chiang Mai.</span>
+      <img alt="White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lad, Chiang Mai." loading="lazy" src="images/singha-at-wat-pha-lad-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">46. White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lad, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-47">
-      <img alt="Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." loading="lazy" src="images/Wat_Phra_Yuen_Composite_Guardian-thumb.jpg" decoding="async" width="216" height="320">
-      <span class="gallery-desc">47. Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.</span>
+      <img alt="Pair of human-headed lion guardians at Wat Pha Lad, Chiang Mai." loading="lazy" src="images/manussiha-at-wat-pha-lad-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">47. Pair of human-headed lion guardians at Wat Pha Lad, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-48">
-      <img alt="Kochasi guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword, Wat Phra Phutthabat Tak Pha, Lamphun." loading="lazy" src="images/kochasi-at-wat-phra-phutthabat-tak-pha-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">48. Kochasi guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword, Wat Phra Phutthabat Tak Pha, Lamphun.</span>
+      <img alt="Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Ministry_of_Defense_Thailand_5__2019_-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">48. Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-49">
-      <img alt="White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons." loading="lazy" src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">49. White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons.</span>
+      <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." loading="lazy" src="images/kochasi-at-wat-umong-mahathera-chan-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">49. White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-50">
-      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/mom-pair-at-wat-lok-moli-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">50. Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai.</span>
+      <img alt="Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." loading="lazy" src="images/Wat_Phra_Yuen_Composite_Guardian-thumb.jpg" decoding="async" width="216" height="320">
+      <span class="gallery-desc">50. Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024.</span>
     </a>
     <a class="gallery-item" href="#figure-51">
-      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai." loading="lazy" src="images/mom-at-mahamakut-buddhist-university-lanna-campus-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">51. White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai.</span>
+      <img alt="Kochasi guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword, Wat Phra Phutthabat Tak Pha, Lamphun." loading="lazy" src="images/kochasi-at-wat-phra-phutthabat-tak-pha-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">51. Kochasi guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword, Wat Phra Phutthabat Tak Pha, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-52">
-      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai." loading="lazy" src="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">52. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai.</span>
+      <img alt="White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons." loading="lazy" src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">52. White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-53">
-      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." loading="lazy" src="images/mom-pair-at-wat-umong-mahathera-chan-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">53. Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials.</span>
+      <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/mom-pair-at-wat-lok-moli-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">53. Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-54">
-      <img alt="Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras-thumb.jpg" decoding="async" width="212" height="320">
-      <span class="gallery-desc">54. Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons.</span>
+      <img alt="White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai." loading="lazy" src="images/mom-at-mahamakut-buddhist-university-lanna-campus-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">54. White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-55">
-      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun." loading="lazy" src="images/naga-makara-at-khruba-si-wichai-museum-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">55. Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun.</span>
+      <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai." loading="lazy" src="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">55. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-56">
-      <img alt="Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai." loading="lazy" src="images/naga-makara-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">56. Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
+      <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." loading="lazy" src="images/mom-pair-at-wat-umong-mahathera-chan-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">56. Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials.</span>
     </a>
     <a class="gallery-item" href="#figure-57">
-      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum." loading="lazy" src="images/kala-at-ramkhamhaeng-national-museum-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">57. Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum, Sukhothai.</span>
+      <img alt="Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras-thumb.jpg" decoding="async" width="212" height="320">
+      <span class="gallery-desc">57. Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-58">
-      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/kala-arch-at-wat-lok-moli-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">58. Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai.</span>
+      <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun." loading="lazy" src="images/naga-makara-at-khruba-si-wichai-museum-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">58. Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-59">
-      <img alt="Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai." loading="lazy" src="images/kala-window-frame-at-wat-phantao-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">59. Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai.</span>
+      <img alt="Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai." loading="lazy" src="images/naga-makara-at-wat-phra-that-doi-wisutthaya-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">59. Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-60">
-      <img alt="Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai." loading="lazy" src="images/kala-window-frame-detail-at-wat-phantao-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">60. Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai.</span>
+      <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum." loading="lazy" src="images/kala-at-ramkhamhaeng-national-museum-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">60. Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum, Sukhothai.</span>
     </a>
     <a class="gallery-item" href="#figure-61">
-      <img alt="Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai." loading="lazy" src="images/lion-face-door-knocker-at-wat-chedi-luang-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">61. Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai.</span>
+      <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/kala-arch-at-wat-lok-moli-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">61. Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-62">
-      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun." loading="lazy" src="images/stucco-bearers-at-si-thep-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">62. Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun.</span>
+      <img alt="Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai." loading="lazy" src="images/kala-window-frame-at-wat-phantao-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">62. Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-63">
-      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun." loading="lazy" src="images/stucco-bearers-detail-at-si-thep-historical-park-thumb.jpg" decoding="async" width="320" height="64">
-      <span class="gallery-desc">63. Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun.</span>
+      <img alt="Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai." loading="lazy" src="images/kala-window-frame-detail-at-wat-phantao-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">63. Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-64">
-      <img alt="Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Wsuthatmakara0409-thumb.jpg" decoding="async" width="320" height="201">
-      <span class="gallery-desc">64. Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons.</span>
+      <img alt="Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai." loading="lazy" src="images/lion-face-door-knocker-at-wat-chedi-luang-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">64. Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-65">
-      <img alt="Weathered Naga balustrades beside the stair up the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai." loading="lazy" src="images/naga-balustrades-at-wat-chedi-luang-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">65. Weathered Naga balustrades beside the stair of the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai.</span>
+      <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun." loading="lazy" src="images/stucco-bearers-at-si-thep-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">65. Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun.</span>
     </a>
     <a class="gallery-item" href="#figure-66">
-      <img alt="White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113940-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">66. White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai.</span>
+      <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun." loading="lazy" src="images/stucco-bearers-detail-at-si-thep-historical-park-thumb.jpg" decoding="async" width="320" height="64">
+      <span class="gallery-desc">66. Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun.</span>
     </a>
     <a class="gallery-item" href="#figure-67">
-      <img alt="Gilded and mirrored Naga emerging from a Makara head on a stair." loading="lazy" src="images/naga-makara-at-wat-phrathat-duang-diao-thumb.jpg" decoding="async" width="290" height="320">
-      <span class="gallery-desc">67. Gilded and mirrored Naga emerging from a Makara head on a stair. Photographed at Wat Phrathat Duang Diao.</span>
+      <img alt="Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons." loading="lazy" src="images/Wsuthatmakara0409-thumb.jpg" decoding="async" width="320" height="201">
+      <span class="gallery-desc">67. Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-68">
-      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top and a golden Singha guardian on a brick pedestal beside it, Wat Phra Yuen, Lamphun." loading="lazy" src="images/naga-column-at-wat-phra-yuen-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">68. Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top, beside a golden Singha guardian, Wat Phra Yuen, Lamphun.</span>
+      <img alt="Weathered Naga balustrades beside the stair up the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai." loading="lazy" src="images/naga-balustrades-at-wat-chedi-luang-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">68. Weathered Naga balustrades beside the stair of the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-69">
-      <img alt="Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113322-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">69. Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai.</span>
+      <img alt="White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113940-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">69. White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-70">
-      <img alt="Standing golden winged figure, consistent with Garuda imagery, at Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons." loading="lazy" src="images/Garudachmwchangkham0506-thumb.jpg" decoding="async" width="207" height="320">
-      <span class="gallery-desc">70. Standing golden winged figure, consistent with Garuda imagery, Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons.</span>
+      <img alt="Gilded and mirrored Naga emerging from a Makara head on a stair." loading="lazy" src="images/naga-makara-at-wat-phrathat-duang-diao-thumb.jpg" decoding="async" width="290" height="320">
+      <span class="gallery-desc">70. Gilded and mirrored Naga emerging from a Makara head on a stair. Photographed at Wat Phrathat Duang Diao.</span>
     </a>
     <a class="gallery-item" href="#figure-71">
-      <img alt="Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun." loading="lazy" src="images/garuda-at-wat-ban-pang-khruba-si-wichai-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">71. Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun.</span>
+      <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top and a golden Singha guardian on a brick pedestal beside it, Wat Phra Yuen, Lamphun." loading="lazy" src="images/naga-column-at-wat-phra-yuen-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">71. Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top, beside a golden Singha guardian, Wat Phra Yuen, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-72">
-      <img alt="Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display." loading="lazy" src="images/ceramic-garuda-at-ramkhamhaeng-national-museum-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">72. Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display. Ramkhamhaeng National Museum.</span>
+      <img alt="Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai." loading="lazy" src="images/User_20261224_113322-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">72. Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-73">
-      <img alt="Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak." loading="lazy" src="images/chofa-at-wat-pa-phawanaram-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">73. Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak.</span>
+      <img alt="Standing golden winged figure, consistent with Garuda imagery, at Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons." loading="lazy" src="images/Garudachmwchangkham0506-thumb.jpg" decoding="async" width="207" height="320">
+      <span class="gallery-desc">73. Standing golden winged figure, consistent with Garuda imagery, Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-74">
-      <img alt="White Hongsa with a crested head and a fan tail set with coloured mirror inlay." loading="lazy" src="images/hongsa-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">74. White Hongsa with a crested head and a fan tail set with coloured mirror inlay, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
+      <img alt="Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun." loading="lazy" src="images/garuda-at-wat-ban-pang-khruba-si-wichai-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">74. Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-75">
-      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">75. Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons.</span>
+      <img alt="Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display." loading="lazy" src="images/ceramic-garuda-at-ramkhamhaeng-national-museum-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">75. Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display. Ramkhamhaeng National Museum.</span>
     </a>
     <a class="gallery-item" href="#figure-76">
-      <img alt="Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025." loading="lazy" src="images/Li_Lamphun_Hatsadiling_Lamp-thumb.jpg" decoding="async" width="165" height="320">
-      <span class="gallery-desc">76. Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025.</span>
+      <img alt="Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak." loading="lazy" src="images/chofa-at-wat-pa-phawanaram-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">76. Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak.</span>
     </a>
     <a class="gallery-item" href="#figure-77">
-      <img alt="Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0." loading="lazy" src="images/Chan_Kusalo_cremation_11-thumb.jpg" decoding="async" width="320" height="224">
-      <span class="gallery-desc">77. Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0.</span>
+      <img alt="White Hongsa with a crested head and a fan tail set with coloured mirror inlay." loading="lazy" src="images/hongsa-at-wat-phra-phutthabat-pha-nam-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">77. White Hongsa with a crested head and a fan tail set with coloured mirror inlay, Wat Phra Phutthabat Pha Nam, Lamphun.</span>
     </a>
     <a class="gallery-item" href="#figure-78">
-      <img alt="Gilded and purple peacock ornament with a fanned tail on a decorated pedestal before Buddha images, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai." loading="lazy" src="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-thumb.jpg" decoding="async" width="233" height="320">
-      <span class="gallery-desc">78. Gilded peacock ornament with a fanned tail on a decorated pedestal, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
+      <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons." loading="lazy" src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">78. Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons.</span>
     </a>
     <a class="gallery-item" href="#figure-79">
-      <img alt="Gilded peacock in the gable of a red wooden roof, with chofa finials, at Wat Pha Lad, Chiang Mai." loading="lazy" src="images/peacock-gable-at-wat-pha-lad-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">79. Gilded peacock in the gable of a roof at Wat Pha Lad, Chiang Mai, with chofa finials.</span>
+      <img alt="Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025." loading="lazy" src="images/Li_Lamphun_Hatsadiling_Lamp-thumb.jpg" decoding="async" width="165" height="320">
+      <span class="gallery-desc">79. Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025.</span>
     </a>
     <a class="gallery-item" href="#figure-80">
-      <img alt="Carved elephant with ceremonial dress beside Buddha images." loading="lazy" src="images/carved-elephant-at-wat-pa-dhammasanti-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">80. Carved elephant with ceremonial dress beside Buddha images. Photographed at Wat Pa Dhammasanti.</span>
+      <img alt="Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0." loading="lazy" src="images/Chan_Kusalo_cremation_11-thumb.jpg" decoding="async" width="320" height="224">
+      <span class="gallery-desc">80. Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0.</span>
     </a>
     <a class="gallery-item" href="#figure-81">
-      <img alt="A red tiered miniature chedi with a portrait and a white square-based stupa with a tapering spire and inscription plaque, with brightly painted standing rooster sculptures arranged in front, under a limestone cave overhang." loading="lazy" src="images/memorial-chedis-and-roosters-at-wat-tham-pakpiang-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">81. A red tiered miniature chedi with a portrait and a white square-based stupa with an inscription plaque, with painted standing roosters arranged in front, Wat Tham Pakpiang, Chiang Mai.</span>
+      <img alt="Gilded and purple peacock ornament with a fanned tail on a decorated pedestal before Buddha images, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai." loading="lazy" src="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-thumb.jpg" decoding="async" width="233" height="320">
+      <span class="gallery-desc">81. Gilded peacock ornament with a fanned tail on a decorated pedestal, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-82">
-      <img alt="A massive old tree trunk wrapped in green and saffron cloth and hung with colourful garlands, surrounded by offerings at its base." loading="lazy" src="images/sacred-hopea-ferrea-tree-at-wat-loet-sawat-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">82. A sign identifies this as a 1,100-year-old Hopea ferrea tree, wrapped in cloth and garlands and surrounded by offerings, at Wat Loet Sawat (Khao Chan Ngam), Nakhon Ratchasima.</span>
+      <img alt="Gilded peacock in the gable of a red wooden roof, with chofa finials, at Wat Pha Lad, Chiang Mai." loading="lazy" src="images/peacock-gable-at-wat-pha-lad-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">82. Gilded peacock in the gable of a roof at Wat Pha Lad, Chiang Mai, with chofa finials.</span>
     </a>
     <a class="gallery-item" href="#figure-83">
-      <img alt="Massive red sandstone reclining Buddha assembled from several blocks beneath an open-sided roof, with worshippers kneeling in front." loading="lazy" src="images/reclining-buddha-at-wat-thammachak-semaram-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">83. Massive red sandstone reclining Buddha, assembled from several blocks, enshrined under a protective roof at Wat Thammachak Semaram (Wat Phra Non Khlong Khwang), Nakhon Ratchasima. Worshippers kneel before it.</span>
+      <img alt="Carved elephant with ceremonial dress beside Buddha images." loading="lazy" src="images/carved-elephant-at-wat-pa-dhammasanti-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">83. Carved elephant with ceremonial dress beside Buddha images. Photographed at Wat Pa Dhammasanti.</span>
     </a>
     <a class="gallery-item" href="#figure-84">
-      <img alt="Large weathered sandstone Dhammacakka wheel on a museum stand, with a central square mortise, concentric carved bands and a carved creature at the bottom." loading="lazy" src="images/dhammacakka-at-wat-thammachak-semaram-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">84. Free-standing sandstone Dhammacakka from Wat Thammachak Semaram, with a central square mortise and carved bands; the rim has alternating circular and rhombus-shaped floral motifs, and a mythical creature resembling a Garuda or Kala is carved at the bottom.</span>
+      <img alt="A red tiered miniature chedi with a portrait and a white square-based stupa with a tapering spire and inscription plaque, with brightly painted standing rooster sculptures arranged in front, under a limestone cave overhang." loading="lazy" src="images/memorial-chedis-and-roosters-at-wat-tham-pakpiang-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">84. A red tiered miniature chedi with a portrait and a white square-based stupa with an inscription plaque, with painted standing roosters arranged in front, Wat Tham Pakpiang, Chiang Mai.</span>
     </a>
     <a class="gallery-item" href="#figure-85">
-      <img alt="Carved stone pillar, large circular stone base and Dhammacakka wheel in a museum display, beside a diagram showing how the wheel was mounted." loading="lazy" src="images/dhammacakka-and-pillar-at-wat-thammachak-semaram-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">85. Carved stone pillar, a large circular stone base and the Dhammacakka wheel in the museum at Wat Thammachak Semaram, beside an interpretive diagram showing how the wheel was mounted on a pillar.</span>
+      <img alt="A massive old tree trunk wrapped in green and saffron cloth and hung with colourful garlands, surrounded by offerings at its base." loading="lazy" src="images/sacred-hopea-ferrea-tree-at-wat-loet-sawat-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">85. A sign identifies this as a 1,100-year-old Hopea ferrea tree, wrapped in cloth and garlands and surrounded by offerings, at Wat Loet Sawat (Khao Chan Ngam), Nakhon Ratchasima.</span>
     </a>
     <a class="gallery-item" href="#figure-86">
-      <img alt="Museum display with a carved stone Dhammacakka above and a small arched relief of a standing Buddha above a Vanaspati below." loading="lazy" src="images/dvaravati-dhammacakka-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">86. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at Phimai Historical Park. The Dhammacakka has a square mortise and concentric carved bands.</span>
+      <img alt="Large rectangular stone slab at ground level carved with four nested, overlapping Buddha footprints, their soles filled with geometric and wheel patterns, surrounded by lines of Thai inscription, in a forest clearing." loading="lazy" src="images/four-buddha-footprints-at-wat-loet-sawat-khao-chan-ngam-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">86. Four overlapping Buddha footprints carved in a ground-level stone slab with Thai inscriptions around them, Wat Loet Sawat (Khao Chan Ngam), Nakhon Ratchasima.</span>
     </a>
     <a class="gallery-item" href="#figure-87">
-      <img alt="Tall white-sandstone Khmer sanctuary tower with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and a lower mandapa in front, under a blue sky." loading="lazy" src="images/prang-prathan-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">87. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, Phimai Historical Park, Nakhon Ratchasima.</span>
+      <img alt="Massive red sandstone reclining Buddha assembled from several blocks beneath an open-sided roof, with worshippers kneeling in front." loading="lazy" src="images/reclining-buddha-at-wat-thammachak-semaram-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">87. Massive red sandstone reclining Buddha, assembled from several blocks, enshrined under a protective roof at Wat Thammachak Semaram (Wat Phra Non Khlong Khwang), Nakhon Ratchasima. Worshippers kneel before it.</span>
     </a>
     <a class="gallery-item" href="#figure-88">
-      <img alt="Weathered sandstone lintel relief with five standing Buddhas in pointed niches, flanked by kneeling figures, displayed outdoors at Phimai." loading="lazy" src="images/five-buddhas-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">88. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, Phimai Historical Park.</span>
+      <img alt="Large weathered sandstone Dhammacakka wheel on a museum stand, with a central square mortise, concentric carved bands and a carved creature at the bottom." loading="lazy" src="images/dhammacakka-at-wat-thammachak-semaram-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">88. Free-standing sandstone Dhammacakka from Wat Thammachak Semaram, with a central square mortise and carved bands; the rim has alternating circular and rhombus-shaped floral motifs, and a mythical creature resembling a Garuda or Kala is carved at the bottom.</span>
     </a>
     <a class="gallery-item" href="#figure-89">
-      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows a standing Buddha in a niche with seated Buddhas and dancing figures; the lower one shows a seated Buddha above a Kala face." loading="lazy" src="images/standing-buddha-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">89. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, Phimai Historical Park.</span>
+      <img alt="Carved stone pillar, large circular stone base and Dhammacakka wheel in a museum display, beside a diagram showing how the wheel was mounted." loading="lazy" src="images/dhammacakka-and-pillar-at-wat-thammachak-semaram-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">89. Carved stone pillar, a large circular stone base and the Dhammacakka wheel in the museum at Wat Thammachak Semaram, beside an interpretive diagram showing how the wheel was mounted on a pillar.</span>
     </a>
     <a class="gallery-item" href="#figure-90">
-      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows Krishna standing on the naga Galiya amid foliage; the lower one shows a figure standing on a lion's back with other lions and foliage." loading="lazy" src="images/krishna-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">90. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), Phimai Historical Park.</span>
+      <img alt="Museum display with a carved stone Dhammacakka above and a small arched relief of a standing Buddha above a Vanaspati below." loading="lazy" src="images/dvaravati-dhammacakka-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">90. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at Phimai Historical Park. The Dhammacakka has a square mortise and concentric carved bands.</span>
     </a>
     <a class="gallery-item" href="#figure-91">
-      <img alt="A monk in an orange robe walks through a stone doorway beneath a carved lintel at Phimai, with the lintel and its central figure visible above." loading="lazy" src="images/shiva-nataraja-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">91. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, Phimai Historical Park.</span>
+      <img alt="Tall white-sandstone Khmer sanctuary tower with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and a lower mandapa in front, under a blue sky." loading="lazy" src="images/prang-prathan-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">91. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, Phimai Historical Park, Nakhon Ratchasima.</span>
     </a>
     <a class="gallery-item" href="#figure-92">
-      <img alt="Detail of a weathered sandstone lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures." loading="lazy" src="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="144">
-      <span class="gallery-desc">92. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, Phimai Historical Park.</span>
+      <img alt="Weathered sandstone lintel relief with five standing Buddhas in pointed niches, flanked by kneeling figures, displayed outdoors at Phimai." loading="lazy" src="images/five-buddhas-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">92. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, Phimai Historical Park.</span>
     </a>
     <a class="gallery-item" href="#figure-93">
+      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows a standing Buddha in a niche with seated Buddhas and dancing figures; the lower one shows a seated Buddha above a Kala face." loading="lazy" src="images/standing-buddha-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">93. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, Phimai Historical Park.</span>
+    </a>
+    <a class="gallery-item" href="#figure-94">
+      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows Krishna standing on the naga Galiya amid foliage; the lower one shows a figure standing on a lion's back with other lions and foliage." loading="lazy" src="images/krishna-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">94. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), Phimai Historical Park.</span>
+    </a>
+    <a class="gallery-item" href="#figure-95">
+      <img alt="A monk in an orange robe walks through a stone doorway beneath a carved lintel at Phimai, with the lintel and its central figure visible above." loading="lazy" src="images/shiva-nataraja-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">95. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, Phimai Historical Park.</span>
+    </a>
+    <a class="gallery-item" href="#figure-96">
+      <img alt="Detail of a weathered sandstone lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures." loading="lazy" src="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="144">
+      <span class="gallery-desc">96. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, Phimai Historical Park.</span>
+    </a>
+    <a class="gallery-item" href="#figure-97">
       <img alt="Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong is the pilgrimage temple." loading="lazy" src="images/User_20261223_120737-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">93. Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong Worawihan is the pilgrimage temple.</span>
+      <span class="gallery-desc">97. Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong Worawihan is the pilgrimage temple.</span>
     </a>
     </div>
   </div>
@@ -663,7 +679,7 @@ phra phuttharūp pāng nāk prok song khrueang • Buddha image • Sheltered by
 </div>
 
 <div class="note" markdown="1">
-**Meaning and symbolism.** Protection, spiritual composure and steadfastness in the face of adversity. In Thai weekday imagery the Nāga-protected Buddha is associated with Saturday. The golden faces on the base are those of [Phra Rahu](#figure-33), and the black finish is probably a reference to the eclipse associated with Rahu.
+**Meaning and symbolism.** Protection, spiritual composure and steadfastness in the face of adversity. In Thai weekday imagery the Nāga-protected Buddha is associated with Saturday. The golden faces on the base are those of [Phra Rahu](#figure-34), and the black finish is probably a reference to the eclipse associated with Rahu.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -677,7 +693,53 @@ phra phuttharūp pāng nāk prok song khrueang • Buddha image • Sheltered by
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A black Buddha with gold crown, earrings, necklace, armlets and patterned royal garments, seated in an asymmetrical royal-ease posture with one knee raised rather than full cross-legged meditation. A seven-headed Nāga forms the canopy and its coiled body the throne. The pedestal carries golden Rahu faces (compare [Figure 33](#figure-33)) and an animal frieze representing the zodiac above curling ornament, with golden lotus petals at the bottom of the base.
+**Visual identification.** A black Buddha with gold crown, earrings, necklace, armlets and patterned royal garments, seated in an asymmetrical royal-ease posture with one knee raised rather than full cross-legged meditation. A seven-headed Nāga forms the canopy and its coiled body the throne. The pedestal carries golden Rahu faces (compare [Figure 34](#figure-34)) and an animal frieze representing the zodiac above curling ornament, with golden lotus petals at the bottom of the base.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+
+### Buddha seated above Erawan
+
+**พระพุทธรูปทรงเครื่องประทับช้างเอราวัณ**
+
+phra phuttharūp song khrueang prathap chang erawan • Buddha image • Seated above the three-headed elephant
+
+<div class="figure" id="figure-9" data-place="wat-phra-that-doi-wisutthaya" data-name="Buddha above Erawan">
+  <div class="figure-body">
+    <a href="images/buddha-above-erawan-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
+      <img alt="White crowned and ornamented seated Buddha with one hand in the lap and the other on the knee, above a white three-headed elephant with curved tusks and ornamented heads, on a lotus pedestal with blue glass petals." src="images/buddha-above-erawan-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 9. White stucco panel of a crowned Buddha seated above the three-headed elephant Erawan, with a lotus pedestal in blue and gold mosaic, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** [Erawan](https://en.wikipedia.org/wiki/Airavata) is the Thai form of Airavata, the celestial elephant associated with [Indra](https://en.wikipedia.org/wiki/Indra) in Indian Hindu mythology. Thai Buddhist cosmology keeps Indra (Phra In) as a major deity, and images of his elephant appear in temple decoration; the three-headed form is a common Thai convention, while Indian descriptions vary. The panel is part of the contemporary Lanna-influenced decoration at Wat Phra That Doi Wisutthaya, Chiang Mai; the date and artist of this panel are not recorded. See [Appendix: Erawan, Viṣṇu and Garuḍa](#app-hindu-figures).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Erawan represents celestial power, sovereignty, rain and abundance. In a Buddhist setting the elephant is also an auspicious emblem of the Buddha: Queen Maya dreamed of a white elephant before his birth, and white elephants are associated with royal and sacred status. Placing the Buddha above Erawan presents the Buddha as supreme over celestial beings while Erawan supports and honours him. Compare the elephant as a symbol of the Buddha (Figure 83).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** The panel decorates the wall of a temple building and frames the Buddha as the object of devotion. The photograph shows no offerings or separate shrine in front of it, so Erawan here is best understood as a supporting and protective figure beneath the Buddha rather than an independent object of worship.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A white, crowned and ornamented Buddha sits in meditation posture above a white three-headed elephant. The Buddha wears a tall crown, earrings, necklaces, armlets and a sash, and holds one hand in the lap and the other on the knee. Each elephant head has a raised trunk and curved tusk, with gold and coloured ornament, and the group rests on a lotus pedestal picked out in blue glass and gold. Blue-and-white floral scrolls, lotus sprays and small blue glass butterflies surround the panel; dark timber eaves frame it above.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -690,25 +752,25 @@ phra phuttharūp pāng nāk prok song khrueang • Buddha image • Sheltered by
 
 phra kasitikhanlapho thisat • Bodhisattva • Earth Treasury
 
-<div class="figure" id="figure-9" data-place="wat-umong-suan-putthatham" data-name="Ksitigarbha">
+<div class="figure" id="figure-10" data-place="wat-umong-suan-putthatham" data-name="Ksitigarbha">
   <div class="figure-body">
     <a href="images/ksitigarbha-at-wat-umong-suan-putthatham-orig.jpg" target="_blank">
       <img alt="Gilded crowned bodhisattva seated on a double lotus pedestal, holding a long ringed staff in the right hand with the left hand open." src="images/ksitigarbha-at-wat-umong-suan-putthatham-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 9. <a href="https://en.wikipedia.org/wiki/K%E1%B9%A3itigarbha">Kṣitigarbha</a> Bodhisattva seated on a double lotus pedestal, holding a ringed staff, <a class="place-link" href="#place-wat-umong-suan-putthatham">Wat Umong Suan Putthatham</a>, Chiang Mai.
+    Figure 10. <a href="https://en.wikipedia.org/wiki/K%E1%B9%A3itigarbha">Kṣitigarbha</a> Bodhisattva seated on a double lotus pedestal, holding a ringed staff, <a class="place-link" href="#place-wat-umong-suan-putthatham">Wat Umong Suan Putthatham</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-10">
+<div class="figure" id="figure-11">
   <div class="figure-body">
     <a href="images/ksitigarbha-monk-form-orig.jpg" target="_blank">
       <img alt="Gilt-bronze standing shaven-headed monk holding a tall ringed staff, on a lotus pedestal." src="images/ksitigarbha-monk-form-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 10. Standing Kṣitigarbha Bodhisattva in monk’s form, holding a tall ringed staff and standing on a lotus pedestal. The shaven head, monastic robe and staff distinguish this form from the crowned, princely bodhisattva in Figure 9. Photo: contributor-supplied image.
+    Figure 11. Standing Kṣitigarbha Bodhisattva in monk’s form, holding a tall ringed staff and standing on a lotus pedestal. The shaven head, monastic robe and staff distinguish this form from the crowned, princely bodhisattva in Figure 11. Photo: contributor-supplied image.
   </div>
 </div>
 
@@ -734,7 +796,7 @@ phra kasitikhanlapho thisat • Bodhisattva • Earth Treasury
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A crowned bodhisattva seated cross-legged in meditation on a double lotus pedestal, wearing layered robes with a diagonal sash. A long ringed monastic staff (khakkhara) rests in the right hand, and the open left hand is positioned to hold the wish-fulfilling cintāmaṇi jewel, although no jewel is clearly visible here. In East Asian imagery Kṣitigarbha often appears as a shaven-headed monk; the [National Museum of Korea](https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=1818780&schM=view) and [Tsz Shan Monastery](https://www.tszshanmuseum.org/en/collection/item/standing%20k%E1%B9%A3itigarbha%20bodhisattva/23) discuss the six-ring staff as a symbol of the six realms and the jewel as an emblem of compassionate wishes, though the number of rings varies between images. Figure 10 shows the monk form, with a shaven head, monastic robe and tall ringed staff; the elaborate crown here distinguishes this royal form from that monk form. The staff finial is ornate and a six-ring arrangement cannot be confirmed from the photograph. A ringed khakkhara is not the same as an ordinary walking stick, and monastic dress alone does not identify [Phra Malai](#figure-12).
+**Visual identification.** A crowned bodhisattva seated cross-legged in meditation on a double lotus pedestal, wearing layered robes with a diagonal sash. A long ringed monastic staff (khakkhara) rests in the right hand, and the open left hand is positioned to hold the wish-fulfilling cintāmaṇi jewel, although no jewel is clearly visible here. In East Asian imagery Kṣitigarbha often appears as a shaven-headed monk; the [National Museum of Korea](https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=1818780&schM=view) and [Tsz Shan Monastery](https://www.tszshanmuseum.org/en/collection/item/standing%20k%E1%B9%A3itigarbha%20bodhisattva/23) discuss the six-ring staff as a symbol of the six realms and the jewel as an emblem of compassionate wishes, though the number of rings varies between images. Figure 11 shows the monk form, with a shaven head, monastic robe and tall ringed staff; the elaborate crown here distinguishes this royal form from that monk form. The staff finial is ornate and a six-ring arrangement cannot be confirmed from the photograph. A ringed khakkhara is not the same as an ordinary walking stick, and monastic dress alone does not identify [Phra Malai](#figure-13).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -747,19 +809,19 @@ phra kasitikhanlapho thisat • Bodhisattva • Earth Treasury
 
 phra phōthisat kūan'im • Bodhisattva • Compassion
 
-<div class="figure" id="figure-11" data-place="wat-phra-that-doi-wisutthaya" data-name="Guanyin">
+<div class="figure" id="figure-12" data-place="wat-phra-that-doi-wisutthaya" data-name="Guanyin">
   <div class="figure-body">
     <a href="images/guanyin-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
       <img alt="Standing crowned Guanyin in flowing robes on a cloud pedestal, supporting a small seated figure on her left hand, with an inscription plaque at the base." src="images/guanyin-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="499" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 11. Standing crowned <a href="https://en.wikipedia.org/wiki/Guanyin">Guanyin</a> on a cloud pedestal, supporting a small seated figure on her left hand, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai. The inscription plaque names her.
+    Figure 12. Standing crowned <a href="https://en.wikipedia.org/wiki/Guanyin">Guanyin</a> on a cloud pedestal, supporting a small seated figure on her left hand, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai. The inscription plaque names her.
   </div>
 </div>
 
 <div class="note" markdown="1">
-**Cultural origin.** Avalokiteśvara arose in Indian Mahāyāna Buddhism and developed in China into the widely venerated Guanyin (觀音菩薩). Thai devotees know her as Phra Phothisat Kuan Im. Chinese artistic convention often depicts Guanyin in feminine form, although the bodhisattva is not historically defined by gender. Guanyin and [Kṣitigarbha](#figure-9) belong to the same Mahāyāna bodhisattva tradition, distinct from the Theravāda monk figure [Phra Malai](#figure-12), though all three are associated with compassion for suffering beings. See the [Smithsonian National Museum of Asian Art](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/) and [Tsz Shan Monastery](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78) for East Asian forms.
+**Cultural origin.** Avalokiteśvara arose in Indian Mahāyāna Buddhism and developed in China into the widely venerated Guanyin (觀音菩薩). Thai devotees know her as Phra Phothisat Kuan Im. Chinese artistic convention often depicts Guanyin in feminine form, although the bodhisattva is not historically defined by gender. Guanyin and [Kṣitigarbha](#figure-10) belong to the same Mahāyāna bodhisattva tradition, distinct from the Theravāda monk figure [Phra Malai](#figure-13), though all three are associated with compassion for suffering beings. See the [Smithsonian National Museum of Asian Art](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_S2012.9.4397/) and [Tsz Shan Monastery](https://tszshanmuseum.org/en/collection/item/seated%20child-giving%20guanyin%20bodhisattva/78) for East Asian forms.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -793,73 +855,73 @@ phra phōthisat kūan'im • Bodhisattva • Compassion
 
 phra malai • Legendary arahant monk • Journeys to hell and heaven
 
-<div class="figure" id="figure-12">
+<div class="figure" id="figure-13">
   <div class="figure-body">
     <a href="images/phra-malai-figure-at-honolulu-museum-of-art-orig.jpg" target="_blank">
       <img alt="Standing gilt-bronze Thai monk with a shaven head and a long patterned robe." src="images/phra-malai-figure-at-honolulu-museum-of-art-960px.jpg" loading="lazy" decoding="async" width="278" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 12. Gilt-bronze figure identified in the Honolulu Museum of Art record as <a href="https://en.wikipedia.org/wiki/Phra_Malai">Phra Malai</a>, Bangkok style, 18th century. Any fan held in the hand appears not to have survived; the identification rests on the museum record rather than a visible attribute. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gilt_bronze_statue_of_Phra_Malai_from_Thailand,_Bangkok_style,_18th_century,_HAA.JPG">Hiart, Wikimedia Commons</a> (CC0).
+    Figure 13. Gilt-bronze figure identified in the Honolulu Museum of Art record as <a href="https://en.wikipedia.org/wiki/Phra_Malai">Phra Malai</a>, Bangkok style, 18th century. Any fan held in the hand appears not to have survived; the identification rests on the museum record rather than a visible attribute. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gilt_bronze_statue_of_Phra_Malai_from_Thailand,_Bangkok_style,_18th_century,_HAA.JPG">Hiart, Wikimedia Commons</a> (CC0).
   </div>
 </div>
 
-<div class="figure" id="figure-13">
+<div class="figure" id="figure-14">
   <div class="figure-body">
     <a href="images/phra-malai-figure-at-asian-art-museum-orig.jpg" target="_blank">
       <img alt="Gilded bronze monk Phra Malai holding a fan, with four figures paying respect on the base." src="images/phra-malai-figure-at-asian-art-museum-960px.jpg" loading="lazy" decoding="async" width="500" height="737">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 13. The holy monk Phra Malai visiting Hell, Central Thailand, approx. 1850–1900. Gilded bronze with mirrored glass inlay and pigment; Phra Malai holds the monastic fan in his right hand, and four figures on the base pay respect from hell. <a href="https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell">Asian Art Museum</a>, San Francisco, object 2006.27.37, Gift from Doris Duke Charitable Foundation’s Southeast Asian Art Collection.
+    Figure 14. The holy monk Phra Malai visiting Hell, Central Thailand, approx. 1850–1900. Gilded bronze with mirrored glass inlay and pigment; Phra Malai holds the monastic fan in his right hand, and four figures on the base pay respect from hell. <a href="https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell">Asian Art Museum</a>, San Francisco, object 2006.27.37, Gift from Doris Duke Charitable Foundation’s Southeast Asian Art Collection.
   </div>
 </div>
 
-<div class="figure" id="figure-14">
+<div class="figure" id="figure-15">
   <div class="figure-body">
     <a href="images/phra-malai-alms-bowl-at-asian-art-museum-orig.jpg" target="_blank">
       <img alt="Back view of the same gilded bronze Phra Malai sculpture, showing an alms bowl hanging from a sling over his shoulder." src="images/phra-malai-alms-bowl-at-asian-art-museum-960px.jpg" loading="lazy" decoding="async" width="533" height="801">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 14. Back of the same sculpture, showing the alms bowl carried in a sling over the shoulder, the other of Phra Malai’s identifying monastic belongings. <a href="https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell">Asian Art Museum</a>, San Francisco, object 2006.27.37.
+    Figure 15. Back of the same sculpture, showing the alms bowl carried in a sling over the shoulder, the other of Phra Malai’s identifying monastic belongings. <a href="https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell">Asian Art Museum</a>, San Francisco, object 2006.27.37.
   </div>
 </div>
 
-<div class="figure" id="figure-15">
+<div class="figure" id="figure-16">
   <div class="figure-body">
     <a href="images/phra-malai-manuscript-leaves-orig.jpg" target="_blank">
       <img alt="Two illustrated manuscript leaves with Khom Thai text in the centre and painted scenes of Phra Malai with a fan." src="images/phra-malai-manuscript-leaves-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 15. Two illustrated leaves from a Phra Malai manuscript, Thailand, ca. 1820–1840, ink, gilt and watercolours on paper. Khom Thai text fills the centre of each leaf, with painted scenes of Phra Malai descending to hell and in heaven; he is identified by his monastic robes and palm-leaf fan. <a href="https://www.invaluable.com/auction-lot/two-illustrated-'phra-malai'-manuscript-leaves-19t-383-c-2b641639ac">Galerie Zacke</a>, Vienna, 28 June 2024, lot 383.
+    Figure 16. Two illustrated leaves from a Phra Malai manuscript, Thailand, ca. 1820–1840, ink, gilt and watercolours on paper. Khom Thai text fills the centre of each leaf, with painted scenes of Phra Malai descending to hell and in heaven; he is identified by his monastic robes and palm-leaf fan. <a href="https://www.invaluable.com/auction-lot/two-illustrated-'phra-malai'-manuscript-leaves-19t-383-c-2b641639ac">Galerie Zacke</a>, Vienna, 28 June 2024, lot 383.
   </div>
 </div>
 
 <div class="note" markdown="1">
-**Cultural origin.** Phra Malai (พระมาลัย) is a figure of Thai Theravāda Buddhist literary, ritual and visual culture: a legendary monk, conventionally presented as an arahant with extraordinary merit and supernatural powers. He is not a bodhisattva, although his story shares themes with the Mahāyāna [Kṣitigarbha](#figure-9) tradition. The narrative exists in several versions and textual forms, including Phra Malai Klon Suat. [Jana Igunma](https://so06.tci-thaijo.org/index.php/Jiabu/article/view/217855) describes the story as older than its surviving Thai illustrated manuscripts and as based on a Pali textual tradition from Sri Lanka; the earliest surviving Thai illustrated examples date from the late eighteenth century, and a [Walters Art Museum manuscript](https://art.thewalters.org/object/W.933/) is dated 1791. A thirteenth-century Burmese inscription mentions Phra Malai, and Northern Thai versions may go back to the sixteenth century. See [Appendix: Phra Malai and Kṣitigarbha](#app-malai).
+**Cultural origin.** Phra Malai (พระมาลัย) is a figure of Thai Theravāda Buddhist literary, ritual and visual culture: a legendary monk, conventionally presented as an arahant with extraordinary merit and supernatural powers. He is not a bodhisattva, although his story shares themes with the Mahāyāna [Kṣitigarbha](#figure-10) tradition. The narrative exists in several versions and textual forms, including Phra Malai Klon Suat. [Jana Igunma](https://so06.tci-thaijo.org/index.php/Jiabu/article/view/217855) describes the story as older than its surviving Thai illustrated manuscripts and as based on a Pali textual tradition from Sri Lanka; the earliest surviving Thai illustrated examples date from the late eighteenth century, and a [Walters Art Museum manuscript](https://art.thewalters.org/object/W.933/) is dated 1791. A thirteenth-century Burmese inscription mentions Phra Malai, and Northern Thai versions may go back to the sixteenth century. See [Appendix: Phra Malai and Kṣitigarbha](#app-malai).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Meaning and symbolism.** The story concerns journeys to hell and heaven, the fate of the dead and the power of merit. Suffering beings ask Phra Malai to carry messages to their living relatives, urging them to keep precepts, make merit and perform religious acts on their behalf. A poor man gives him lotus flowers to improve his future rebirth; Phra Malai carries them to the Chulamani Cetiya in Tāvatiṃsa heaven—the [Princeton account](https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/) describes eight flowers offered in the eight directions—and encounters Indra (Sakka) and the future Buddha Metteyya. The [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label describes the story as focused on the rewards of pious donations and the punishments in hell, noting that sculptures tend to emphasise the hell visit: on Figure 13 four human beings on the base pay respect to Phra Malai from hell. The manuscript leaves in Figure 15 show Phra Malai with his fan in scenes of hell and heaven. The narrative parallels the [Kṣitigarbha Sūtra](https://www.fgsitc.org/the-original-vows-of-ksitigarbha-bodhisattva-sutra/) in its concern with hell, compassion and merit for the deceased, but the figures and texts remain distinct; the [Library of Congress](https://www.loc.gov/item/2021668041/) notes the parallels without establishing direct derivation.
+**Meaning and symbolism.** The story concerns journeys to hell and heaven, the fate of the dead and the power of merit. Suffering beings ask Phra Malai to carry messages to their living relatives, urging them to keep precepts, make merit and perform religious acts on their behalf. A poor man gives him lotus flowers to improve his future rebirth; Phra Malai carries them to the Chulamani Cetiya in Tāvatiṃsa heaven—the [Princeton account](https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/) describes eight flowers offered in the eight directions—and encounters Indra (Sakka) and the future Buddha Metteyya. The [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label describes the story as focused on the rewards of pious donations and the punishments in hell, noting that sculptures tend to emphasise the hell visit: on Figure 14 four human beings on the base pay respect to Phra Malai from hell. The manuscript leaves in Figure 16 show Phra Malai with his fan in scenes of hell and heaven. The narrative parallels the [Kṣitigarbha Sūtra](https://www.fgsitc.org/the-original-vows-of-ksitigarbha-bodhisattva-sutra/) in its concern with hell, compassion and merit for the deceased, but the figures and texts remain distinct; the [Library of Congress](https://www.loc.gov/item/2021668041/) notes the parallels without establishing direct derivation.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Role.** Phra Malai is central to Thai death and afterlife ritual culture. His story was popular in nineteenth-century illustrated folding books (samut khoi) and became a widely used chanting text for weddings and funerals; [manuscripts](https://blogs.rollins.edu/libraryarchives/2023/10/20/the-illustrated-phra-malai-manuscript-in-khom-script-held-at-the-rollins-college-library/) were often commissioned for funerals or commemorations, sometimes by elderly or seriously ill people. The narrative teaches kamma, merit-making and the duty of the living toward the dead. Figure 15 is a pair of illustrated leaves in this tradition. For further manuscript images see the [Library of Congress](https://www.loc.gov/resource/gdcwdl.wdl_14289/?st=gallery), [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra) and [IRFA](https://irfa.paris/en/phra-malais-legend/).
+**Role.** Phra Malai is central to Thai death and afterlife ritual culture. His story was popular in nineteenth-century illustrated folding books (samut khoi) and became a widely used chanting text for weddings and funerals; [manuscripts](https://blogs.rollins.edu/libraryarchives/2023/10/20/the-illustrated-phra-malai-manuscript-in-khom-script-held-at-the-rollins-college-library/) were often commissioned for funerals or commemorations, sometimes by elderly or seriously ill people. The narrative teaches kamma, merit-making and the duty of the living toward the dead. Figure 16 is a pair of illustrated leaves in this tradition. For further manuscript images see the [Library of Congress](https://www.loc.gov/resource/gdcwdl.wdl_14289/?st=gallery), [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra) and [IRFA](https://irfa.paris/en/phra-malais-legend/).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Phra Malai is depicted as a Thai monk with a shaven head and monastic robes. In Thai manuscript painting his most useful attribute is a palm-leaf fan (talapat), called his “telltale fan” by the [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra); an [alms bowl](https://umma.umich.edu/objects/phra-malai-the-monk-2005-1-453/) is also documented, and manuscript monks may carry walking sticks, umbrellas, fans and bowls. The Figure 12 statue is identified as Phra Malai by its museum record; a fan may once have been held in the hand but appears not to have survived, so no attribute now confirms the name. Figures 13 and 14 show both diagnostic belongings on a single sculpture: the fan in his right hand and the alms bowl in a sling over his shoulder, matching the [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label’s description of a monastic fan and an alms bowl as Phra Malai’s identifying monk’s belongings. Figure 15 shows the fan clearly in manuscript painting. Compare [Kṣitigarbha](#figure-9): shaven heads and robes are shared conventions and are not by themselves decisive, while Kṣitigarbha may take a crowned princely form (Figure 9) or a monk form (Figure 10) with a ringed khakkhara and cintāmaṇi jewel. A walking stick alone identifies neither figure.
+**Visual identification.** Phra Malai is depicted as a Thai monk with a shaven head and monastic robes. In Thai manuscript painting his most useful attribute is a palm-leaf fan (talapat), called his “telltale fan” by the [Asian Art Museum](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra); an [alms bowl](https://umma.umich.edu/objects/phra-malai-the-monk-2005-1-453/) is also documented, and manuscript monks may carry walking sticks, umbrellas, fans and bowls. The Figure 13 statue is identified as Phra Malai by its museum record; a fan may once have been held in the hand but appears not to have survived, so no attribute now confirms the name. Figures 14 and 15 show both diagnostic belongings on a single sculpture: the fan in his right hand and the alms bowl in a sling over his shoulder, matching the [Asian Art Museum](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell) label’s description of a monastic fan and an alms bowl as Phra Malai’s identifying monk’s belongings. Figure 16 shows the fan clearly in manuscript painting. Compare [Kṣitigarbha](#figure-10): shaven heads and robes are shared conventions and are not by themselves decisive, while Kṣitigarbha may take a crowned princely form (Figure 10) or a monk form (Figure 11) with a ringed khakkhara and cintāmaṇi jewel. A walking stick alone identifies neither figure.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -872,14 +934,14 @@ phra malai • Legendary arahant monk • Journeys to hell and heaven
 
 phra ruesī tā fai • Hermit-sage • Fire-eyed ascetic
 
-<div class="figure" id="figure-16" data-place="wat-phra-that-doi-wisutthaya" data-name="Phra Ruesi Ta Fai">
+<div class="figure" id="figure-17" data-place="wat-phra-that-doi-wisutthaya" data-name="Phra Ruesi Ta Fai">
   <div class="figure-body">
     <a href="images/ruesi-ta-fai-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
       <img alt="Standing bearded hermit with a third eye, golden headdress and prayer beads, holding a long staff in each hand and raising one index finger." src="images/ruesi-ta-fai-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="513" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 16. Standing <a href="https://en.wikipedia.org/wiki/Rishi">hermit</a> with a third eye, golden headdress, prayer beads and two staffs, identified as Phra Ruesi Ta Fai, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
+    Figure 17. Standing <a href="https://en.wikipedia.org/wiki/Rishi">hermit</a> with a third eye, golden headdress, prayer beads and two staffs, identified as Phra Ruesi Ta Fai, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
   </div>
 </div>
 
@@ -922,14 +984,14 @@ The Sangha is presented here with the respect due to it. They are revered discip
 
 phra sangkatčāi • Arahant disciple of the Buddha
 
-<div class="figure" id="figure-17" data-place="wat-yan-nawa" data-name="Phra Sangkachai">
+<div class="figure" id="figure-18" data-place="wat-yan-nawa" data-name="Phra Sangkachai">
   <div class="figure-body">
     <a href="images/Phra_Sangkachai_Wat_Yan_Nawa.jpg" target="_blank">
       <img alt="Phra Sangkachai, Wat Yan Nawa, Bangkok. Photo: Wikimedia Commons." src="images/Phra_Sangkachai_Wat_Yan_Nawa.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 17. Phra Sangkachai, <a class="place-link" href="#place-wat-yan-nawa">Wat Yan Nawa</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/Category:Mah%C4%81k%C4%81ty%C4%81yana">Wikimedia Commons</a>.
+    Figure 18. Phra Sangkachai, <a class="place-link" href="#place-wat-yan-nawa">Wat Yan Nawa</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/Category:Mah%C4%81k%C4%81ty%C4%81yana">Wikimedia Commons</a>.
   </div>
 </div>
 
@@ -967,25 +1029,25 @@ phra sangkatčāi • Arahant disciple of the Buddha
 
 phra sīwalī • Arahant disciple of the Buddha
 
-<div class="figure" id="figure-18" data-place="wat-lok-moli" data-name="Phra Sivali">
+<div class="figure" id="figure-19" data-place="wat-lok-moli" data-name="Phra Sivali">
   <div class="figure-body">
     <a href="images/phra-sivali-at-wat-lok-moli-orig.jpg" target="_blank">
       <img alt="Phra Sivali beneath a ceremonial parasol, Wat Lok Moli, Chiang Mai; a carved wooden Naga post stands behind." src="images/phra-sivali-at-wat-lok-moli-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 18. Phra Sivali beneath a ceremonial parasol, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai; a carved wooden Naga post stands behind.
+    Figure 19. Phra Sivali beneath a ceremonial parasol, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai; a carved wooden Naga post stands behind.
   </div>
 </div>
 
-<div class="figure" id="figure-19" data-place="wat-phrathat-duang-diao" data-name="Phra Sivali">
+<div class="figure" id="figure-20" data-place="wat-phrathat-duang-diao" data-name="Phra Sivali">
   <div class="figure-body">
     <a href="images/phra-sivali-at-wat-phrathat-duang-diao-orig.jpg" target="_blank">
       <img alt="Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him." src="images/phra-sivali-at-wat-phrathat-duang-diao-960px.jpg" loading="lazy" decoding="async" width="703" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 19. Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him. Photographed at <a class="place-link" href="#place-wat-phrathat-duang-diao">Wat Phrathat Duang Diao</a>.
+    Figure 20. Standing Phra Sivali with staff and umbrella; the plaque gives the homage to him. Photographed at <a class="place-link" href="#place-wat-phrathat-duang-diao">Wat Phrathat Duang Diao</a>.
   </div>
 </div>
 
@@ -1023,25 +1085,25 @@ phra sīwalī • Arahant disciple of the Buddha
 
 phra ʻuppakhut • Venerable arahant • Protector
 
-<div class="figure" id="figure-20" data-place="wat-lok-moli" data-name="Phra Upakhut">
+<div class="figure" id="figure-21" data-place="wat-lok-moli" data-name="Phra Upakhut">
   <div class="figure-body">
     <a href="images/phra-upakhut-at-wat-lok-moli-orig.jpg" target="_blank">
       <img alt="Phra Upakhut with alms bowl, Wat Lok Moli, Chiang Mai." src="images/phra-upakhut-at-wat-lok-moli-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 20. Phra Upakhut with alms bowl, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
+    Figure 21. Phra Upakhut with alms bowl, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-21" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Upagupta">
+<div class="figure" id="figure-22" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Upagupta">
   <div class="figure-body">
     <a href="images/upagupta-at-wat-pa-dara-phirom-orig.jpg" target="_blank">
       <img alt="White-faced, gold-robed Upagupta seated in royal ease beneath a tree, holding an alms bowl on a carved lotus pedestal." src="images/upagupta-at-wat-pa-dara-phirom-960px.jpg" loading="lazy" decoding="async" width="686" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 21. <a href="https://en.wikipedia.org/wiki/Upagupta">Upagupta</a> with alms bowl beneath a tree, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
+    Figure 22. <a href="https://en.wikipedia.org/wiki/Upagupta">Upagupta</a> with alms bowl beneath a tree, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1067,7 +1129,7 @@ phra ʻuppakhut • Venerable arahant • Protector
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A seated figure with an alms bowl in the lap, one hand reaching into it; the figure at Wat Lok Moli is identified by its plaque (Figure 20). The figure at Wat Pa Dara Phirom wears a golden crown and robe and sits in royal ease beneath a tree (Figure 21).
+**Visual identification.** A seated figure with an alms bowl in the lap, one hand reaching into it; the figure at Wat Lok Moli is identified by its plaque (Figure 21). The figure at Wat Pa Dara Phirom wears a golden crown and robe and sits in royal ease beneath a tree (Figure 22).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1079,25 +1141,25 @@ phra ʻuppakhut • Venerable arahant • Protector
 
 chīwok kōmāraphat • Lay disciple • Physician to the Buddha
 
-<div class="figure" id="figure-22" data-place="wat-phra-phutthabat-huai-tom" data-name="Jīvaka figure">
+<div class="figure" id="figure-23" data-place="wat-phra-phutthabat-huai-tom" data-name="Jīvaka figure">
   <div class="figure-body">
     <a href="images/jivaka-shrine-at-wat-phra-phutthabat-huai-tom-orig.jpg" target="_blank">
       <img alt="Gilded image of Jīvaka beneath a ceremonial parasol." src="images/jivaka-figure-at-wat-phra-phutthabat-huai-tom-960px.jpg" loading="lazy" decoding="async" width="509" height="863">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 22. Gilded image of Jīvaka beneath a ceremonial parasol. Photographed at <a class="place-link" href="#place-wat-phra-phutthabat-huai-tom">Wat Phra Phutthabat Huai Tom</a>.
+    Figure 23. Gilded image of Jīvaka beneath a ceremonial parasol. Photographed at <a class="place-link" href="#place-wat-phra-phutthabat-huai-tom">Wat Phra Phutthabat Huai Tom</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-23" data-place="wat-phra-phutthabat-huai-tom" data-name="Jīvaka shrine">
+<div class="figure" id="figure-24" data-place="wat-phra-phutthabat-huai-tom" data-name="Jīvaka shrine">
   <div class="figure-body">
     <a href="images/jivaka-shrine-at-wat-phra-phutthabat-huai-tom-orig.jpg" target="_blank">
       <img alt="The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts." src="images/jivaka-shrine-at-wat-phra-phutthabat-huai-tom-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 23. The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts. Photographed at <a class="place-link" href="#place-wat-phra-phutthabat-huai-tom">Wat Phra Phutthabat Huai Tom</a>.
+    Figure 24. The whole shrine, with the chant plaques, a Ganesha relief on the basin below, and gilded turtle and toad figures on the entrance posts. Photographed at <a class="place-link" href="#place-wat-phra-phutthabat-huai-tom">Wat Phra Phutthabat Huai Tom</a>.
   </div>
 </div>
 
@@ -1137,25 +1199,25 @@ chīwok kōmāraphat • Lay disciple • Physician to the Buddha
 
 phra mǣ thǭranī • Earth goddess • Witness to the Awakening
 
-<div class="figure" id="figure-24" data-place="wat-umong-mahathera-chan" data-name="Phra Mae Thorani">
+<div class="figure" id="figure-25" data-place="wat-umong-mahathera-chan" data-name="Phra Mae Thorani">
   <div class="figure-body">
     <a href="images/phra-mae-thorani-at-wat-umong-mahathera-chan-orig.jpg" target="_blank">
       <img alt="Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of Wat Umong Mahathera Chan, Chiang Mai." src="images/phra-mae-thorani-at-wat-umong-mahathera-chan-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 24. Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of <a class="place-link" href="#place-wat-umong-mahathera-chan">Wat Umong Mahathera Chan</a>, Chiang Mai.
+    Figure 25. Phra Mae Thorani wringing her hair, between Naga figures, at the waterfall of <a class="place-link" href="#place-wat-umong-mahathera-chan">Wat Umong Mahathera Chan</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-25" data-place="wat-phrathat-duang-diao" data-name="Phra Mae Thorani painting">
+<div class="figure" id="figure-26" data-place="wat-phrathat-duang-diao" data-name="Phra Mae Thorani painting">
   <div class="figure-body">
     <a href="images/phra-mae-thorani-painting-at-wat-phrathat-duang-diao-orig.jpg" target="_blank">
       <img alt="Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script." src="images/phra-mae-thorani-painting-at-wat-phrathat-duang-diao-960px.jpg" loading="lazy" decoding="async" width="853" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 25. Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script. Photographed at <a class="place-link" href="#place-wat-phrathat-duang-diao">Wat Phrathat Duang Diao</a>.
+    Figure 26. Painted image of Phra Mae Thorani wringing her hair, before an inscription in Lanna Tham script. Photographed at <a class="place-link" href="#place-wat-phrathat-duang-diao">Wat Phrathat Duang Diao</a>.
   </div>
 </div>
 
@@ -1193,25 +1255,25 @@ phra mǣ thǭranī • Earth goddess • Witness to the Awakening
 
 thēp phanom • Celestial being • Adorant
 
-<div class="figure" id="figure-26" data-place="wat-phra-phutthabat-pha-nam" data-name="Standing Thep Phanom">
+<div class="figure" id="figure-27" data-place="wat-phra-phutthabat-pha-nam" data-name="Standing Thep Phanom">
   <div class="figure-body">
     <a href="images/hongsa-at-wat-phra-phutthabat-pha-nam-orig.jpg" target="_blank">
       <img alt="Standing crowned celestial figure with palms together; the white Hongsa sits behind it." src="images/standing-thep-phanom-at-wat-phra-phutthabat-pha-nam-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 26. Standing crowned <a href="https://en.wikipedia.org/wiki/Deva_(Buddhism)">celestial figure</a> with palms together; the white Hongsa sits behind it. Photographed at <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
+    Figure 27. Standing crowned <a href="https://en.wikipedia.org/wiki/Deva_(Buddhism)">celestial figure</a> with palms together; the white Hongsa sits behind it. Photographed at <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-27" data-place="wat-pha-lad" data-name="Thep Phanom">
+<div class="figure" id="figure-28" data-place="wat-pha-lad" data-name="Thep Phanom">
   <div class="figure-body">
     <a href="images/thep-phanom-at-wat-pha-lad-orig.jpg" target="_blank">
       <img alt="Kneeling stone Thep Phanom with palms together, Wat Pha Lad, Chiang Mai." src="images/thep-phanom-at-wat-pha-lad-960px.jpg" loading="lazy" decoding="async" width="657" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 27. Kneeling stone Thep Phanom with palms together, <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
+    Figure 28. Kneeling stone Thep Phanom with palms together, <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1237,7 +1299,7 @@ thēp phanom • Celestial being • Adorant
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A crowned figure, kneeling or standing, with palms together. Another sits above the Kala on the museum arch (Figure 30).
+**Visual identification.** A crowned figure, kneeling or standing, with palms together. Another sits above the Kala on the museum arch (Figure 31).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1249,36 +1311,36 @@ thēp phanom • Celestial being • Adorant
 
 kinnārī / kinnǭn • Celestial being • Music and dance
 
-<div class="figure" id="figure-28">
+<div class="figure" id="figure-29">
   <div class="figure-body">
     <a href="images/Kinnaree.jpg" target="_blank">
       <img alt="Golden female human–bird figure, likely Kinnaree. Photo: Wikimedia Commons." src="images/Kinnaree.jpg" loading="lazy" decoding="async" width="960" height="1280">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 28. Golden female human–bird figure, likely <a href="https://en.wikipedia.org/wiki/Kinnara">Kinnaree</a>. Photo: <a href="https://commons.wikimedia.org/wiki/File:Kinnaree.jpg">Wikimedia Commons</a>.
+    Figure 29. Golden female human–bird figure, likely <a href="https://en.wikipedia.org/wiki/Kinnara">Kinnaree</a>. Photo: <a href="https://commons.wikimedia.org/wiki/File:Kinnaree.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-29" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Kinnaree">
+<div class="figure" id="figure-30" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Kinnaree">
   <div class="figure-body">
     <a href="images/kinnaree-at-wat-phra-that-si-chom-thong-worawihan-orig.jpg" target="_blank">
       <img alt="Kinnaree holding a lotus bud on a stair post." src="images/kinnaree-at-wat-phra-that-si-chom-thong-worawihan-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 29. Kinnaree holding a lotus bud on a stair post. Photographed at <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a>, Chiang Mai.
+    Figure 30. Kinnaree holding a lotus bud on a stair post. Photographed at <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-30" data-place="ramkhamhaeng-national-museum" data-name="Kinnari and Kinnara arch">
+<div class="figure" id="figure-31" data-place="ramkhamhaeng-national-museum" data-name="Kinnari and Kinnara arch">
   <div class="figure-body">
     <a href="images/kinnari-kinnara-arch-at-ramkhamhaeng-national-museum-orig.jpg" target="_blank">
       <img alt="Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it." src="images/kinnari-kinnara-arch-at-ramkhamhaeng-national-museum-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 30. Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it. Photographed at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>, Sukhothai.
+    Figure 31. Museum arch with paired Kinnari and Kinnara in a gesture of respect at each foot; a Kala and a Thep Phanom figure crown it. Photographed at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>, Sukhothai.
   </div>
 </div>
 
@@ -1316,25 +1378,25 @@ kinnārī / kinnǭn • Celestial being • Music and dance
 
 thāo wētsuwan • Yaksha king • Directional protector
 
-<div class="figure" id="figure-31" data-place="wat-phra-yuen" data-name="Thao Wessuwan">
+<div class="figure" id="figure-32" data-place="wat-phra-yuen" data-name="Thao Wessuwan">
   <div class="figure-body">
     <a href="images/thao-wessuwan-at-wat-phra-yuen-orig.jpg" target="_blank">
       <img alt="Red crowned guardian beside a white lion figure." src="images/thao-wessuwan-at-wat-phra-yuen-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 31. Red crowned <a href="https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a">guardian</a> beside a white lion figure, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun.
+    Figure 32. Red crowned <a href="https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a">guardian</a> beside a white lion figure, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-32" data-place="wat-phra-that-doi-kham" data-name="Thao Wessuwan">
+<div class="figure" id="figure-33" data-place="wat-phra-that-doi-kham" data-name="Thao Wessuwan">
   <div class="figure-body">
     <a href="images/19-metre-tall_statue_of_Thao_Wessuwan.jpg" target="_blank">
       <img alt="Large gilded crowned guardian, Wat Phra That Doi Kham. Photo: Wikimedia Commons." src="images/19-metre-tall_statue_of_Thao_Wessuwan.jpg" loading="lazy" decoding="async" width="960" height="1280">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 32. Large gilded crowned <a href="https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a">guardian</a>, <a class="place-link" href="#place-wat-phra-that-doi-kham">Wat Phra That Doi Kham</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:19-metre-tall_statue_of_Thao_Wessuwan.jpg">Wikimedia Commons</a>.
+    Figure 33. Large gilded crowned <a href="https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a">guardian</a>, <a class="place-link" href="#place-wat-phra-that-doi-kham">Wat Phra That Doi Kham</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:19-metre-tall_statue_of_Thao_Wessuwan.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
@@ -1372,14 +1434,14 @@ thāo wētsuwan • Yaksha king • Directional protector
 
 phra rāhū • Celestial power • Eclipse and astrology
 
-<div class="figure" id="figure-33">
+<div class="figure" id="figure-34">
   <div class="figure-body">
     <a href="images/Pharahu_in_Thailand.jpg" target="_blank">
       <img alt="Dark figure holding an orb, consistent with Phra Rahu iconography. Photo: Wikimedia Commons." src="images/Pharahu_in_Thailand.jpg" loading="lazy" decoding="async" width="960" height="1440">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 33. Dark figure holding an orb, consistent with <a href="https://en.wikipedia.org/wiki/Rahu">Phra Rahu</a> iconography. Photo: <a href="https://en.wikipedia.org/wiki/Rahu#/media/File:Pharahu_in_Thailand.JPG">Wikimedia Commons</a>.
+    Figure 34. Dark figure holding an orb, consistent with <a href="https://en.wikipedia.org/wiki/Rahu">Phra Rahu</a> iconography. Photo: <a href="https://en.wikipedia.org/wiki/Rahu#/media/File:Pharahu_in_Thailand.JPG">Wikimedia Commons</a>.
   </div>
 </div>
 
@@ -1417,14 +1479,14 @@ phra rāhū • Celestial power • Eclipse and astrology
 
 phayā thammikarāt • Righteous king • Stair guardian
 
-<div class="figure" id="figure-34" data-place="wat-pha-lad" data-name="Phaya Thammikarat">
+<div class="figure" id="figure-35" data-place="wat-pha-lad" data-name="Phaya Thammikarat">
   <div class="figure-body">
     <a href="images/phaya-thammikarat-at-wat-pha-lad-orig.jpg" target="_blank">
       <img alt="Phaya Thammikarat (left, named on its plaque) and its companion, Wat Pha Lad, Chiang Mai." src="images/phaya-thammikarat-at-wat-pha-lad-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 34. Phaya Thammikarat (left, named on its plaque) and its companion, <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
+    Figure 35. Phaya Thammikarat (left, named on its plaque) and its companion, <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1462,25 +1524,25 @@ phayā thammikarāt • Righteous king • Stair guardian
 
 maeng sī hū hā tā • Lanna folklore • Four ears, five eyes
 
-<div class="figure" id="figure-35" data-place="wat-chedi-luang" data-name="Sihuhata">
+<div class="figure" id="figure-36" data-place="wat-chedi-luang" data-name="Sihuhata">
   <div class="figure-body">
     <a href="images/sihuhata-at-wat-chedi-luang-orig.jpg" target="_blank">
       <img alt="Sihuhata with a marigold garland." src="images/sihuhata-at-wat-chedi-luang-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 35. <a href="https://en.wikipedia.org/wiki/Sihuhata">Sihuhata</a> with a marigold garland, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
+    Figure 36. <a href="https://en.wikipedia.org/wiki/Sihuhata">Sihuhata</a> with a marigold garland, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-36" data-place="wat-chedi-luang" data-name="Sihuhata pair">
+<div class="figure" id="figure-37" data-place="wat-chedi-luang" data-name="Sihuhata pair">
   <div class="figure-body">
     <a href="images/sihuhata-pair-at-wat-chedi-luang-orig.jpg" target="_blank">
       <img alt="The pair of Sihuhata at the foot of the shrine stairs." src="images/sihuhata-pair-at-wat-chedi-luang-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 36. The pair of Sihuhata at the foot of the shrine stairs, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
+    Figure 37. The pair of Sihuhata at the foot of the shrine stairs, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1518,14 +1580,14 @@ maeng sī hū hā tā • Lanna folklore • Four ears, five eyes
 
 nāng kwak • Popular deity • Beckoning lady
 
-<div class="figure" id="figure-37" data-place="wat-tham-pakpiang" data-name="Nang Kwak">
+<div class="figure" id="figure-38" data-place="wat-tham-pakpiang" data-name="Nang Kwak">
   <div class="figure-body">
     <a href="images/nang-kwak-at-wat-tham-pakpiang-orig.jpg" target="_blank">
       <img alt="Plump female figure in red and gold dress and ornate headdress, raising her right hand in a beckoning gesture and holding a golden vessel, seated in a pink basket beside a donation box." src="images/nang-kwak-at-wat-tham-pakpiang-960px.jpg" loading="lazy" decoding="async" width="960" height="764">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 37. <a href="https://en.wikipedia.org/wiki/Nang_Kwak">Nang Kwak</a> in red and gold, raising her right hand in a beckoning gesture, beside a temple donation box, <a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>, Chiang Mai.
+    Figure 38. <a href="https://en.wikipedia.org/wiki/Nang_Kwak">Nang Kwak</a> in red and gold, raising her right hand in a beckoning gesture, beside a temple donation box, <a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1558,6 +1620,63 @@ nāng kwak • Popular deity • Beckoning lady
 </div>
 
 
+### Viṣṇu riding Garuḍa above Nāga staircase guardians
+
+**พระนารายณ์ทรงสุบรรณกับบันไดนาค**
+
+phra nārāi song suban kap bandai nākh • Hindu deity and guardians • Viṣṇu on Garuḍa above a Nāga staircase
+
+<div class="figure" id="figure-39" data-place="wat-phra-that-doi-wisutthaya" data-name="Naga staircase">
+  <div class="figure-body">
+    <a href="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
+      <img alt="White viharn entrance with a green-tiled stair flanked by large white Naga balustrades with blue mosaic scales and open mouths, under a dark timber roof with gold-trimmed gable and chofa finials." src="images/naga-staircase-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 39. White viharn with a green-tiled stair flanked by white <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Nāga</a> balustrades with blue mosaic scales, and gold-trimmed gables with chofa finials, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
+  </div>
+</div>
+
+<div class="figure" id="figure-40" data-place="wat-phra-that-doi-wisutthaya" data-name="Vishnu on Garuda">
+  <div class="figure-body">
+    <a href="images/vishnu-on-garuda-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
+      <img alt="Gilded and painted four-armed crowned deity seated on a red-faced Garuda with outspread gold wings and a jewelled headdress, set in a dark timber gable with gold ornament." src="images/vishnu-on-garuda-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 40. Detail of the upper gable figure: four-armed crowned <a href="https://en.wikipedia.org/wiki/Vishnu">Viṣṇu</a> (Phra Narai) seated on <a href="https://en.wikipedia.org/wiki/Garuda">Garuḍa</a>, gilded and painted, above the entrance at <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** Indian Hindu mythology was incorporated into Thai Buddhist architecture over many centuries. Viṣṇu (Phra Narai) and Garuḍa are Hindu figures, while Nāgas belong to both Hindu and Buddhist traditions. The building shown uses contemporary Northern Thai (Lanna-influenced) features: a multi-tiered dark timber roof, ornate gables, gold-trimmed eaves and traditional chofa finials. Its construction date and the particular ritual history of this building have not been documented here. See [Appendix: Erawan, Viṣṇu and Garuḍa](#app-hindu-figures).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** Nāgas are sacred serpent beings associated with water, fertility, protection and Buddhist sacred places. Viṣṇu (Phra Narai) is the Hindu preserver deity, representing cosmic order, protection and continuity. Garuḍa is Viṣṇu’s celestial vehicle, symbolising divine authority, strength and protection, and is also an important emblem of Thai kingship. Their coexistence at one entrance combines Buddhist protective traditions with Hindu-derived cosmological symbolism.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** Nāgas guard the staircase and entrance to the temple; paired balustrades mark the transition into sacred space. Viṣṇu riding Garuḍa occupies the upper gable as a protective and auspicious image above the doorway. The figures decorate and protect the building rather than forming a separate shrine; the photographs do not show offerings made to them.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** In Figure 39 the Nāgas are symmetrical white serpent-dragon sculptures with raised heads, elaborate crests, open mouths and blue-turquoise mosaic scales, forming the staircase balustrades. In Figure 40 Viṣṇu is a four-armed, crowned deity wearing elaborate gold jewellery, seated above Garuḍa. His attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), representing divine power, protection, authority and purity, but not all are clear enough in the photograph to identify with confidence. Garuḍa is a large birdlike divine mount with outspread wings supporting Viṣṇu. The building has a raised entrance, multi-tiered dark timber roof, gold-trimmed eaves, chofa finials and elaborate white stucco gable decoration.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+
 ## Temple guardians
 
 ### Yaksha guardian
@@ -1566,36 +1685,36 @@ nāng kwak • Popular deity • Beckoning lady
 
 yak • Giant • Gate guardian
 
-<div class="figure" id="figure-38" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Yaksha">
+<div class="figure" id="figure-41" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Yaksha">
   <div class="figure-body">
     <a href="images/yaksha-at-wat-pa-dara-phirom-phra-aram-luang-orig.jpg" target="_blank">
       <img alt="Seated white Yaksha guardian with golden eyes, holding a sword on a stepped pedestal." src="images/yaksha-at-wat-pa-dara-phirom-phra-aram-luang-960px.jpg" loading="lazy" decoding="async" width="776" height="948">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 38. Seated <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> guardian holding a sword, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
+    Figure 41. Seated <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> guardian holding a sword, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-39" data-place="wat-phra-phutthabat-pha-nam" data-name="Yaksha with rifle">
+<div class="figure" id="figure-42" data-place="wat-phra-phutthabat-pha-nam" data-name="Yaksha with rifle">
   <div class="figure-body">
     <a href="images/yaksha-with-rifle-at-wat-phra-phutthabat-pha-nam-orig.jpg" target="_blank">
       <img alt="Yaksha with tusks, holding a modern rifle." src="images/yaksha-with-rifle-at-wat-phra-phutthabat-pha-nam-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 39. <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> with tusks, holding a modern rifle, <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
+    Figure 42. <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> with tusks, holding a modern rifle, <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-40" data-place="wat-phra-phutthabat-pha-nam" data-name="Yaksha with launcher">
+<div class="figure" id="figure-43" data-place="wat-phra-phutthabat-pha-nam" data-name="Yaksha with launcher">
   <div class="figure-body">
     <a href="images/yaksha-with-launcher-at-wat-phra-phutthabat-pha-nam-orig.jpg" target="_blank">
       <img alt="Yaksha aiming a rocket launcher." src="images/yaksha-with-launcher-at-wat-phra-phutthabat-pha-nam-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 40. <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> aiming a rocket launcher, <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
+    Figure 43. <a href="https://en.wikipedia.org/wiki/Yaksha">Yaksha</a> aiming a rocket launcher, <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
   </div>
 </div>
 
@@ -1621,7 +1740,7 @@ yak • Giant • Gate guardian
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Fierce face, bulging eyes, tusks and a weapon. Figure 38 is a seated white-bodied guardian holding a sword; Figures 39 and 37 carry modern weapons in place of the traditional club.
+**Visual identification.** Fierce face, bulging eyes, tusks and a weapon. Figure 41 is a seated white-bodied guardian holding a sword; Figures 42 and 38 carry modern weapons in place of the traditional club.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1633,36 +1752,36 @@ yak • Giant • Gate guardian
 
 sing • Guardian • Lion form
 
-<div class="figure" id="figure-41" data-place="wat-saen-mueang-ma-luang" data-name="Singha guardian">
+<div class="figure" id="figure-44" data-place="wat-saen-mueang-ma-luang" data-name="Singha guardian">
   <div class="figure-body">
     <a href="images/Temple_Wat_Saen_Muang_Ma_Luang_1.jpg" target="_blank">
       <img alt="White guardian lion at a temple entrance. Photo: Wikimedia Commons." src="images/Temple_Wat_Saen_Muang_Ma_Luang_1.jpg" loading="lazy" decoding="async" width="960" height="1280">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 41. White <a href="https://en.wikipedia.org/wiki/Chinthe">guardian lion</a> at a temple entrance, <a class="place-link" href="#place-wat-saen-mueang-ma-luang">Wat Saen Mueang Ma Luang (Wat Hua Khuang)</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Temple_Wat_Saen_Muang_Ma_Luang_1.jpg">Wikimedia Commons</a>.
+    Figure 44. White <a href="https://en.wikipedia.org/wiki/Chinthe">guardian lion</a> at a temple entrance, <a class="place-link" href="#place-wat-saen-mueang-ma-luang">Wat Saen Mueang Ma Luang (Wat Hua Khuang)</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Temple_Wat_Saen_Muang_Ma_Luang_1.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-42" data-place="wat-phra-yuen" data-name="Singha guardian">
+<div class="figure" id="figure-45" data-place="wat-phra-yuen" data-name="Singha guardian">
   <div class="figure-body">
     <a href="images/Wat_Phra_Yuen_Singha_Guardian.jpg" target="_blank">
       <img alt="Seated Singha guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." src="images/Wat_Phra_Yuen_Singha_Guardian.jpg" loading="lazy" decoding="async" width="762" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 42. Seated <a href="https://en.wikipedia.org/wiki/Chinthe">Singha</a> guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun. Google Maps, March 2024.
+    Figure 45. Seated <a href="https://en.wikipedia.org/wiki/Chinthe">Singha</a> guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun. Google Maps, March 2024.
   </div>
 </div>
 
-<div class="figure" id="figure-43" data-place="wat-pha-lad" data-name="Singha guardian">
+<div class="figure" id="figure-46" data-place="wat-pha-lad" data-name="Singha guardian">
   <div class="figure-body">
     <a href="images/singha-at-wat-pha-lad-orig.jpg" target="_blank">
       <img alt="White guardian lion with a kneeling crowned figure beneath its raised paw, Wat Pha Lad, Chiang Mai." src="images/singha-at-wat-pha-lad-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 43. White guardian lion with a kneeling crowned figure beneath its raised paw, <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
+    Figure 46. White guardian lion with a kneeling crowned figure beneath its raised paw, <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1688,7 +1807,7 @@ sing • Guardian • Lion form
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Lion-like body, prominent paws, open mouth and stylised mane. Figures 41 and 39 show different local treatments. Himmapan art also names distinct lions, such as the white Kraisorn Rajasri (ไกรสรราชสีห์) with red lips, tail tip and claws; a statue should not be given one of these names on colour alone. The sentinel at Wat Phra Yuen (Figure 42), raised on a pedestal beside the temple fence, sits upright with large paws, open toothed jaws, a crested head and rows of scale-like curls down the neck and chest. It has no trunk, unlike the Kochasi. Its identification rests on form; no temple label was available.
+**Visual identification.** Lion-like body, prominent paws, open mouth and stylised mane. Figures 44 and 42 show different local treatments. Himmapan art also names distinct lions, such as the white Kraisorn Rajasri (ไกรสรราชสีห์) with red lips, tail tip and claws; a statue should not be given one of these names on colour alone. The sentinel at Wat Phra Yuen (Figure 45), raised on a pedestal beside the temple fence, sits upright with large paws, open toothed jaws, a crested head and rows of scale-like curls down the neck and chest. It has no trunk, unlike the Kochasi. Its identification rests on form; no temple label was available.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1700,14 +1819,14 @@ sing • Guardian • Lion form
 
 manutsī • Guardian • Human-headed lion
 
-<div class="figure" id="figure-44" data-place="wat-pha-lad" data-name="Manussiha">
+<div class="figure" id="figure-47" data-place="wat-pha-lad" data-name="Manussiha">
   <div class="figure-body">
     <a href="images/manussiha-at-wat-pha-lad-orig.jpg" target="_blank">
       <img alt="Pair of human-headed lion guardians at Wat Pha Lad, Chiang Mai." src="images/manussiha-at-wat-pha-lad-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 44. Pair of human-headed lion guardians at <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
+    Figure 47. Pair of human-headed lion guardians at <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1745,47 +1864,47 @@ manutsī • Guardian • Human-headed lion
 
 khotchasī • Composite guardian • Himmapan bestiary
 
-<div class="figure" id="figure-45" data-place="ministry-of-defence" data-name="Kochasi">
+<div class="figure" id="figure-48" data-place="ministry-of-defence" data-name="Kochasi">
   <div class="figure-body">
     <a href="images/Ministry_of_Defense_Thailand_5__2019_.jpg" target="_blank">
       <img alt="Dark elephant-headed composite guardian; the Kochasi/Gajasimha emblem at the Ministry of Defence, Bangkok. Photo: Wikimedia Commons." src="images/Ministry_of_Defense_Thailand_5__2019_.jpg" loading="lazy" decoding="async" width="1280" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 45. Dark elephant-headed composite guardian; the <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi/Gajasimha</a> emblem at the <a class="place-link" href="#place-ministry-of-defence">Ministry of Defence</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Thailand_5_(2019).jpg">Wikimedia Commons</a>.
+    Figure 48. Dark elephant-headed composite guardian; the <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi/Gajasimha</a> emblem at the <a class="place-link" href="#place-ministry-of-defence">Ministry of Defence</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Thailand_5_(2019).jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-46" data-place="wat-umong-mahathera-chan" data-name="Kochasi">
+<div class="figure" id="figure-49" data-place="wat-umong-mahathera-chan" data-name="Kochasi">
   <div class="figure-body">
     <a href="images/kochasi-at-wat-umong-mahathera-chan-orig.jpg" target="_blank">
       <img alt="White and gilded Kochasi beside the waterfall of Wat Umong Mahathera Chan." src="images/kochasi-at-wat-umong-mahathera-chan-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 46. White and gilded Kochasi beside the waterfall of <a class="place-link" href="#place-wat-umong-mahathera-chan">Wat Umong Mahathera Chan</a>, Chiang Mai.
+    Figure 49. White and gilded Kochasi beside the waterfall of <a class="place-link" href="#place-wat-umong-mahathera-chan">Wat Umong Mahathera Chan</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-47" data-place="wat-phra-yuen" data-name="Kochasi">
+<div class="figure" id="figure-50" data-place="wat-phra-yuen" data-name="Kochasi">
   <div class="figure-body">
     <a href="images/Wat_Phra_Yuen_Composite_Guardian.jpg" target="_blank">
       <img alt="Kochasi (Gajasimha) guardian, Wat Phra Yuen, Lamphun. Google Maps, March 2024." src="images/Wat_Phra_Yuen_Composite_Guardian.jpg" loading="lazy" decoding="async" width="535" height="793">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 47. <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi (Gajasimha)</a> guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun. Google Maps, March 2024.
+    Figure 50. <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi (Gajasimha)</a> guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun. Google Maps, March 2024.
   </div>
 </div>
 
-<div class="figure" id="figure-48" data-place="wat-phra-phutthabat-tak-pha" data-name="Kochasi">
+<div class="figure" id="figure-51" data-place="wat-phra-phutthabat-tak-pha" data-name="Kochasi">
   <div class="figure-body">
     <a href="images/kochasi-at-wat-phra-phutthabat-tak-pha-orig.jpg" target="_blank">
       <img alt="Kochasi guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword." src="images/kochasi-at-wat-phra-phutthabat-tak-pha-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 48. <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi (Gajasimha)</a> guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword, <a class="place-link" href="#place-wat-phra-phutthabat-tak-pha">Wat Phra Phutthabat Tak Pha</a>, Lamphun.
+    Figure 51. <a href="https://en.wikipedia.org/wiki/Gajasimha">Kochasi (Gajasimha)</a> guardian with an elephant head, raised trunk and tusks, wearing red and gold ornamental trappings, beside a white crowned guardian holding a sword, <a class="place-link" href="#place-wat-phra-phutthabat-tak-pha">Wat Phra Phutthabat Tak Pha</a>, Lamphun.
   </div>
 </div>
 
@@ -1811,7 +1930,7 @@ khotchasī • Composite guardian • Himmapan bestiary
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for an elephant head with trunk, tusks and large ears joined to a lion-like body, legs and curled tail; figures are often decorated with elaborate red and gold ornament. The dark guardian in Figure 45 has a long trunk and a powerful quadruped body; the identification as Kochasi is plausible from those features. The guardian at Wat Phra Yuen (Figure 47) stands free on a pedestal, with elephant head, curled trunk and tusks on a seated lion body, a layered ornamental neck, flame-like shoulder ornament and upswept tail. No temple label was available. The grey guardian at Wat Phra Phutthabat Tak Pha (Figure 48) has an elephant head with raised trunk, tusks and large ears and elaborate red and gold trappings, beside a white crowned guardian holding a sword. Thakthor (ทักทอ) is a closely related trunked lion.
+**Visual identification.** Look for an elephant head with trunk, tusks and large ears joined to a lion-like body, legs and curled tail; figures are often decorated with elaborate red and gold ornament. The dark guardian in Figure 48 has a long trunk and a powerful quadruped body; the identification as Kochasi is plausible from those features. The guardian at Wat Phra Yuen (Figure 50) stands free on a pedestal, with elephant head, curled trunk and tusks on a seated lion body, a layered ornamental neck, flame-like shoulder ornament and upswept tail. No temple label was available. The grey guardian at Wat Phra Phutthabat Tak Pha (Figure 51) has an elephant head with raised trunk, tusks and large ears and elaborate red and gold trappings, beside a white crowned guardian holding a sword. Thakthor (ทักทอ) is a closely related trunked lion.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1823,58 +1942,58 @@ khotchasī • Composite guardian • Himmapan bestiary
 
 mǭm • Lanna guardian • Composite beast
 
-<div class="figure" id="figure-49" data-place="wat-phra-kaew-chiang-rai" data-name="Mom">
+<div class="figure" id="figure-52" data-place="wat-phra-kaew-chiang-rai" data-name="Mom">
   <div class="figure-body">
     <a href="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg" target="_blank">
       <img alt="White Mom guardian crouching head-downward on a stair balustrade at Wat Phra Kaew, Chiang Rai. Photo: Wikimedia Commons." src="images/Mom_in_Wat_Phra_Kaeo_Chiang_Rai_2026_IMG_01.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 49. White Mom guardian crouching head-downward on a stair balustrade at <a class="place-link" href="#place-wat-phra-kaew-chiang-rai">Wat Phra Kaew</a>, Chiang Rai. Photo: <a href="https://commons.wikimedia.org/wiki/Category:Mom_%28mythical_creature%29#/media/File:Mom_(%E0%B8%A1%E0%B8%AD%E0%B8%A1)_in_Wat_Phra_Kaeo,_Chiang_Rai_(2026)_-_IMG_01.jpg">Wikimedia Commons</a>.
+    Figure 52. White Mom guardian crouching head-downward on a stair balustrade at <a class="place-link" href="#place-wat-phra-kaew-chiang-rai">Wat Phra Kaew</a>, Chiang Rai. Photo: <a href="https://commons.wikimedia.org/wiki/Category:Mom_%28mythical_creature%29#/media/File:Mom_(%E0%B8%A1%E0%B8%AD%E0%B8%A1)_in_Wat_Phra_Kaeo,_Chiang_Rai_(2026)_-_IMG_01.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-50" data-place="wat-lok-moli" data-name="Mom pair">
+<div class="figure" id="figure-53" data-place="wat-lok-moli" data-name="Mom pair">
   <div class="figure-body">
     <a href="images/mom-pair-at-wat-lok-moli-orig.jpg" target="_blank">
       <img alt="Stucco pair of stair guardians, probably Mom, Wat Lok Moli, Chiang Mai." src="images/mom-pair-at-wat-lok-moli-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 50. Stucco pair of stair guardians, probably Mom, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
+    Figure 53. Stucco pair of stair guardians, probably Mom, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-51" data-place="mahamakut-buddhist-university-lanna-campus" data-name="Mom">
+<div class="figure" id="figure-54" data-place="mahamakut-buddhist-university-lanna-campus" data-name="Mom">
   <div class="figure-body">
     <a href="images/mom-at-mahamakut-buddhist-university-lanna-campus-orig.jpg" target="_blank">
       <img alt="White scaled stair guardian, probably Mom, at a viharn entrance, Mahamakut Buddhist University, Lanna Campus, Chiang Mai." src="images/mom-at-mahamakut-buddhist-university-lanna-campus-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 51. White scaled stair guardian, probably Mom, at a viharn entrance, <a class="place-link" href="#place-mahamakut-buddhist-university-lanna-campus">Mahamakut Buddhist University, Lanna Campus</a>, Chiang Mai.
+    Figure 54. White scaled stair guardian, probably Mom, at a viharn entrance, <a class="place-link" href="#place-mahamakut-buddhist-university-lanna-campus">Mahamakut Buddhist University, Lanna Campus</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-52" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Mom pair">
+<div class="figure" id="figure-55" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Mom pair">
   <div class="figure-body">
     <a href="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-orig.jpg" target="_blank">
       <img alt="Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at Wat Phra That Si Chom Thong Worawihan, Chiang Mai." src="images/mom-pair-at-wat-phra-that-si-chom-thong-worawihan-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 52. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a>, Chiang Mai.
+    Figure 55. Gilded Mom pair on a white chedi stair, with a white guardian lion beyond, at <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-53" data-place="wat-umong-mahathera-chan" data-name="Mom pair">
+<div class="figure" id="figure-56" data-place="wat-umong-mahathera-chan" data-name="Mom pair">
   <div class="figure-body">
     <a href="images/mom-pair-at-wat-umong-mahathera-chan-orig.jpg" target="_blank">
       <img alt="Gilded Mom pair at Wat Umong Mahathera Chan, Chiang Mai, beneath Naga roof finials." src="images/mom-pair-at-wat-umong-mahathera-chan-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 53. Gilded Mom pair at <a class="place-link" href="#place-wat-umong-mahathera-chan">Wat Umong Mahathera Chan</a>, Chiang Mai, beneath Naga roof finials.
+    Figure 56. Gilded Mom pair at <a class="place-link" href="#place-wat-umong-mahathera-chan">Wat Umong Mahathera Chan</a>, Chiang Mai, beneath Naga roof finials.
   </div>
 </div>
 
@@ -1900,7 +2019,7 @@ mǭm • Lanna guardian • Composite beast
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A compact, fantastical quadruped with mixed animal features, often crouching or climbing down a stair rail. Figure 49 shows a white Mom stretched head-downward along a stair balustrade, with a broad toothed mouth and a body covered in small scales. Compare also Hera (เหรา), described with a Naga-like body, legs, horns, a flame-like crest, a long face and rows of sharp teeth.
+**Visual identification.** A compact, fantastical quadruped with mixed animal features, often crouching or climbing down a stair rail. Figure 52 shows a white Mom stretched head-downward along a stair balustrade, with a broad toothed mouth and a body covered in small scales. Compare also Hera (เหรา), described with a Naga-like body, legs, horns, a flame-like crest, a long face and rows of sharp teeth.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1912,36 +2031,36 @@ mǭm • Lanna guardian • Composite beast
 
 makǭn • Aquatic composite • Architectural threshold
 
-<div class="figure" id="figure-54" data-place="wat-chet-yod" data-name="Naga and Makara">
+<div class="figure" id="figure-57" data-place="wat-chet-yod" data-name="Naga and Makara">
   <div class="figure-body">
     <a href="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg" target="_blank">
       <img alt="Naga emerging from Makara at a Lanna stair, Wat Chet Yod, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, Wikimedia Commons." src="images/Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.jpg" loading="lazy" decoding="async" width="960" height="1451">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 54. Naga emerging from <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> at a Lanna stair, <a class="place-link" href="#place-wat-chet-yod">Wat Chet Yod</a>, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.JPG">Wikimedia Commons</a>.
+    Figure 57. Naga emerging from <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> at a Lanna stair, <a class="place-link" href="#place-wat-chet-yod">Wat Chet Yod</a>, Chiang Mai. Photo: Takeaway, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_14_vihan_B_Nagas_and_Makaras.JPG">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-55" data-place="khruba-si-wichai-museum" data-name="Naga and Makara">
+<div class="figure" id="figure-58" data-place="khruba-si-wichai-museum" data-name="Naga and Makara">
   <div class="figure-body">
     <a href="images/naga-makara-at-khruba-si-wichai-museum-orig.jpg" target="_blank">
       <img alt="Multi-headed Naga emerging from a Makara on a gilded stair balustrade, Khruba Si Wichai Museum, Lamphun." src="images/naga-makara-at-khruba-si-wichai-museum-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 55. Multi-headed <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> on a gilded stair balustrade, <a class="place-link" href="#place-khruba-si-wichai-museum">Khruba Si Wichai Museum</a>, Lamphun.
+    Figure 58. Multi-headed <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> on a gilded stair balustrade, <a class="place-link" href="#place-khruba-si-wichai-museum">Khruba Si Wichai Museum</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-56" data-place="wat-phra-that-doi-wisutthaya" data-name="Naga and Makara">
+<div class="figure" id="figure-59" data-place="wat-phra-that-doi-wisutthaya" data-name="Naga and Makara">
   <div class="figure-body">
     <a href="images/naga-makara-at-wat-phra-that-doi-wisutthaya-orig.jpg" target="_blank">
       <img alt="Colourful Naga emerging from a Makara head on a brick stair balustrade, Wat Phra That Doi Wisutthaya, Chiang Mai." src="images/naga-makara-at-wat-phra-that-doi-wisutthaya-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 56. Colourful <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> head on a brick stair balustrade, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
+    Figure 59. Colourful <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> emerging from a <a href="https://en.wikipedia.org/wiki/Makara">Makara</a> head on a brick stair balustrade, <a class="place-link" href="#place-wat-phra-that-doi-wisutthaya">Wat Phra That Doi Wisutthaya</a>, Chiang Mai.
   </div>
 </div>
 
@@ -1967,7 +2086,7 @@ makǭn • Aquatic composite • Architectural threshold
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for crocodile-like jaws, tusks, a short trunk-like snout and curling vegetal forms. A Naga issuing from the mouth is the clearest clue, and helps separate it from Mom. In Figure 54, the lower head with clawed legs is the Makara; the tall-crested neck rising from its mouth is the Naga.
+**Visual identification.** Look for crocodile-like jaws, tusks, a short trunk-like snout and curling vegetal forms. A Naga issuing from the mouth is the clearest clue, and helps separate it from Mom. In Figure 57, the lower head with clawed legs is the Makara; the tall-crested neck rising from its mouth is the Naga.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -1979,47 +2098,47 @@ makǭn • Aquatic composite • Architectural threshold
 
 nā kān • Guardian face • Arches and lintels
 
-<div class="figure" id="figure-57" data-place="ramkhamhaeng-national-museum" data-name="Kala">
+<div class="figure" id="figure-60" data-place="ramkhamhaeng-national-museum" data-name="Kala">
   <div class="figure-body">
     <a href="images/kala-at-ramkhamhaeng-national-museum-orig.jpg" target="_blank">
       <img alt="Kala (Kirtimukha) with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai; photographed at Ramkhamhaeng National Museum, Sukhothai." src="images/kala-at-ramkhamhaeng-national-museum-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 57. <a href="https://en.wikipedia.org/wiki/Kirtimukha">Kala (Kirtimukha)</a> with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai. Photographed at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>, Sukhothai.
+    Figure 60. <a href="https://en.wikipedia.org/wiki/Kirtimukha">Kala (Kirtimukha)</a> with arms and hands, identified by its museum label, which records a gift from Wat Ratchathani, Sukhothai. Photographed at <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>, Sukhothai.
   </div>
 </div>
 
-<div class="figure" id="figure-58" data-place="wat-lok-moli" data-name="Kala arch">
+<div class="figure" id="figure-61" data-place="wat-lok-moli" data-name="Kala arch">
   <div class="figure-body">
     <a href="images/kala-arch-at-wat-lok-moli-orig.jpg" target="_blank">
       <img alt="Entrance arch with a Kala face at its crest, Wat Lok Moli, Chiang Mai." src="images/kala-arch-at-wat-lok-moli-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 58. Entrance arch with a Kala face at its crest, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
+    Figure 61. Entrance arch with a Kala face at its crest, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-59" data-place="wat-phantao" data-name="Kala window">
+<div class="figure" id="figure-62" data-place="wat-phantao" data-name="Kala window">
   <div class="figure-body">
     <a href="images/kala-window-frame-at-wat-phantao-orig.jpg" target="_blank">
       <img alt="Carved wooden window frame with a Kala in its pediment, Wat Phantao, Chiang Mai." src="images/kala-window-frame-at-wat-phantao-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 59. Carved wooden window frame with a Kala in its pediment, <a class="place-link" href="#place-wat-phantao">Wat Phantao</a>, Chiang Mai.
+    Figure 62. Carved wooden window frame with a Kala in its pediment, <a class="place-link" href="#place-wat-phantao">Wat Phantao</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-60" data-place="wat-phantao" data-name="Kala window detail">
+<div class="figure" id="figure-63" data-place="wat-phantao" data-name="Kala window detail">
   <div class="figure-body">
     <a href="images/kala-window-frame-detail-at-wat-phantao-orig.jpg" target="_blank">
       <img alt="Detail of the pediment: Kala under arching Naga bodies, Wat Phantao, Chiang Mai." src="images/kala-window-frame-detail-at-wat-phantao-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 60. Detail of the pediment: Kala under arching Naga bodies, <a class="place-link" href="#place-wat-phantao">Wat Phantao</a>, Chiang Mai.
+    Figure 63. Detail of the pediment: Kala under arching Naga bodies, <a class="place-link" href="#place-wat-phantao">Wat Phantao</a>, Chiang Mai.
   </div>
 </div>
 
@@ -2045,7 +2164,7 @@ nā kān • Guardian face • Arches and lintels
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A fierce face with bulging eyes and a broad row of teeth, usually with no lower jaw or body, though sometimes with arms and hands. Look at the crest of an arch or pediment. It tops the gate at Wat Lok Moli, sits in the carved pediment above a window with Naga bodies arching over it, and crowns the museum arch in Figure 30.
+**Visual identification.** A fierce face with bulging eyes and a broad row of teeth, usually with no lower jaw or body, though sometimes with arms and hands. Look at the crest of an arch or pediment. It tops the gate at Wat Lok Moli, sits in the carved pediment above a window with Naga bodies arching over it, and crowns the museum arch in Figure 31.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2057,14 +2176,14 @@ nā kān • Guardian face • Arches and lintels
 
 nā sing khāp hūang • Protective mask • Chinese-style fitting
 
-<div class="figure" id="figure-61" data-place="wat-chedi-luang" data-name="Lion-face knocker">
+<div class="figure" id="figure-64" data-place="wat-chedi-luang" data-name="Lion-face knocker">
   <div class="figure-body">
     <a href="images/lion-face-door-knocker-at-wat-chedi-luang-orig.jpg" target="_blank">
       <img alt="Brass beast-mask ring handle on a carved and gilded door, Wat Chedi Luang, Chiang Mai." src="images/lion-face-door-knocker-at-wat-chedi-luang-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 61. Brass beast-mask ring handle on a carved and gilded door, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
+    Figure 64. Brass beast-mask ring handle on a carved and gilded door, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -2102,25 +2221,25 @@ nā sing khāp hūang • Protective mask • Chinese-style fitting
 
 khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
 
-<div class="figure" id="figure-62" data-place="si-thep-historical-park" data-name="Stucco bearers">
+<div class="figure" id="figure-65" data-place="si-thep-historical-park" data-name="Stucco bearers">
   <div class="figure-body">
     <a href="images/stucco-bearers-at-si-thep-historical-park-orig.jpg" target="_blank">
       <img alt="Stucco bearers on the base of Khao Khlang Nai, Si Thep Historical Park, Phetchabun." src="images/stucco-bearers-at-si-thep-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 62. Stucco bearers on the base of <a href="https://en.wikipedia.org/wiki/Si_Thep_Historical_Park">Khao Khlang Nai</a>, <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
+    Figure 65. Stucco bearers on the base of <a href="https://en.wikipedia.org/wiki/Si_Thep_Historical_Park">Khao Khlang Nai</a>, <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
   </div>
 </div>
 
-<div class="figure" id="figure-63" data-place="si-thep-historical-park" data-name="Stucco bearers detail">
+<div class="figure" id="figure-66" data-place="si-thep-historical-park" data-name="Stucco bearers detail">
   <div class="figure-body">
     <a href="images/stucco-bearers-at-si-thep-historical-park-orig.jpg" target="_blank">
       <img alt="Detail: elephant, animal-headed dwarf and human-headed dwarf, Si Thep Historical Park, Phetchabun." src="images/stucco-bearers-detail-at-si-thep-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="192">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 63. Detail: elephant, animal-headed dwarf and human-headed dwarf, <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
+    Figure 66. Detail: elephant, animal-headed dwarf and human-headed dwarf, <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
   </div>
 </div>
 
@@ -2146,7 +2265,7 @@ khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Squat, pot-bellied figures with bent knees and raised arms under the cornice. In Figure 63 an elephant is at left, an animal-faced (probably lion) dwarf in the centre and a human-headed dwarf with large round earrings at right.
+**Visual identification.** Squat, pot-bellied figures with bent knees and raised arms under the cornice. In Figure 66 an elephant is at left, an animal-faced (probably lion) dwarf in the centre and a human-headed dwarf with large round earrings at right.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2160,47 +2279,47 @@ khon khrae bǣk • Dvaravati stucco • Khao Khlang Nai, Si Thep
 
 nākh / phayā nākh • Serpent • Water and threshold guardian
 
-<div class="figure" id="figure-64" data-place="wat-suthat-thepwararam" data-name="Stone relief">
+<div class="figure" id="figure-67" data-place="wat-suthat-thepwararam" data-name="Stone relief">
   <div class="figure-body">
     <a href="images/Wsuthatmakara0409.jpg" target="_blank">
       <img alt="Stone relief of intertwined aquatic and serpent-like forms, Wat Suthat Thepwararam, Bangkok. Photo: Wikimedia Commons." src="images/Wsuthatmakara0409.jpg" loading="lazy" decoding="async" width="960" height="602">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 64. Stone relief of intertwined aquatic and <a href="https://en.wikipedia.org/wiki/N%C4%81ga">serpent-like</a> forms, <a class="place-link" href="#place-wat-suthat-thepwararam">Wat Suthat Thepwararam</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wsuthatmakara0409.jpg">Wikimedia Commons</a>.
+    Figure 67. Stone relief of intertwined aquatic and <a href="https://en.wikipedia.org/wiki/N%C4%81ga">serpent-like</a> forms, <a class="place-link" href="#place-wat-suthat-thepwararam">Wat Suthat Thepwararam</a>, Bangkok. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wsuthatmakara0409.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-65" data-place="wat-chedi-luang" data-name="Naga balustrades">
+<div class="figure" id="figure-68" data-place="wat-chedi-luang" data-name="Naga balustrades">
   <div class="figure-body">
     <a href="images/naga-balustrades-at-wat-chedi-luang-orig.jpg" target="_blank">
       <img alt="Weathered Naga balustrades beside the stair up the great chedi, with elephant figures above, Wat Chedi Luang, Chiang Mai." src="images/naga-balustrades-at-wat-chedi-luang-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 65. Weathered <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> balustrades beside the stair of the great chedi, with elephant figures above, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
+    Figure 68. Weathered <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> balustrades beside the stair of the great chedi, with elephant figures above, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-66" data-place="wat-lok-moli" data-name="Naga balustrades">
+<div class="figure" id="figure-69" data-place="wat-lok-moli" data-name="Naga balustrades">
   <div class="figure-body">
     <a href="images/User_20261224_113940.jpg" target="_blank">
       <img alt="White Naga balustrades at the viharn of Wat Lok Moli, Chiang Mai." src="images/User_20261224_113940.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 66. White Naga balustrades at the viharn of <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
+    Figure 69. White Naga balustrades at the viharn of <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-67" data-place="wat-phrathat-duang-diao" data-name="Naga and Makara">
+<div class="figure" id="figure-70" data-place="wat-phrathat-duang-diao" data-name="Naga and Makara">
   <div class="figure-body">
     <a href="images/naga-makara-at-wat-phrathat-duang-diao-orig.jpg" target="_blank">
       <img alt="Gilded and mirrored Naga emerging from a Makara head on a stair." src="images/naga-makara-at-wat-phrathat-duang-diao-960px.jpg" loading="lazy" decoding="async" width="870" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 67. Gilded and mirrored Naga emerging from a Makara head on a stair. Photographed at <a class="place-link" href="#place-wat-phrathat-duang-diao">Wat Phrathat Duang Diao</a>.
+    Figure 70. Gilded and mirrored Naga emerging from a Makara head on a stair. Photographed at <a class="place-link" href="#place-wat-phrathat-duang-diao">Wat Phrathat Duang Diao</a>.
   </div>
 </div>
 
@@ -2226,7 +2345,7 @@ nākh / phayā nākh • Serpent • Water and threshold guardian
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Serpentine body, scales, crest and often multiple heads. In the stone relief the serpent-like forms are intertwined with other aquatic beings; the precise identities of individual heads require site-specific confirmation. Figure 54, under Makara, shows Naga heads emerging from Makara mouths on a stair balustrade. Thai tradition names four Naga families: Virupaksa (golden), Erapatha (green), Chabbayaputta (rainbow) and Kanha-Gotama (black). A statue’s paint alone does not establish its family. For a Naga-protected Buddha image, see the entry on the Nāga-protected Buddha in royal attire (Figure 8).
+**Visual identification.** Serpentine body, scales, crest and often multiple heads. In the stone relief the serpent-like forms are intertwined with other aquatic beings; the precise identities of individual heads require site-specific confirmation. Figure 57, under Makara, shows Naga heads emerging from Makara mouths on a stair balustrade. Thai tradition names four Naga families: Virupaksa (golden), Erapatha (green), Chabbayaputta (rainbow) and Kanha-Gotama (black). A statue’s paint alone does not establish its family. For a Naga-protected Buddha image, see the entry on the Nāga-protected Buddha in royal attire (Figure 8).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2238,25 +2357,25 @@ nākh / phayā nākh • Serpent • Water and threshold guardian
 
 sao nākh • Architectural serpent • Vertical sacred marker
 
-<div class="figure" id="figure-68" data-place="wat-phra-yuen" data-name="Naga column">
+<div class="figure" id="figure-71" data-place="wat-phra-yuen" data-name="Naga column">
   <div class="figure-body">
     <a href="images/naga-column-at-wat-phra-yuen-orig.jpg" target="_blank">
       <img alt="Blue-and-gold twin Naga forms intertwined up a column, framing zodiac animal medallions, with a peacock on top and a golden Singha guardian on a brick pedestal beside it, Wat Phra Yuen, Lamphun." src="images/naga-column-at-wat-phra-yuen-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 68. Blue-and-gold twin <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> forms intertwined up a column, framing zodiac animal medallions, with a peacock on top, beside a golden Singha guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun.
+    Figure 71. Blue-and-gold twin <a href="https://en.wikipedia.org/wiki/N%C4%81ga">Naga</a> forms intertwined up a column, framing zodiac animal medallions, with a peacock on top, beside a golden Singha guardian, <a class="place-link" href="#place-wat-phra-yuen">Wat Phra Yuen</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-69" data-place="wat-lok-moli" data-name="Naga column">
+<div class="figure" id="figure-72" data-place="wat-lok-moli" data-name="Naga column">
   <div class="figure-body">
     <a href="images/User_20261224_113322.jpg" target="_blank">
       <img alt="Red Naga column behind the image of Phra Upakhut, Wat Lok Moli, Chiang Mai." src="images/User_20261224_113322.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 69. Red Naga column behind the image of Phra Upakhut, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
+    Figure 72. Red Naga column behind the image of Phra Upakhut, <a class="place-link" href="#place-wat-lok-moli">Wat Lok Moli</a>, Chiang Mai.
   </div>
 </div>
 
@@ -2296,36 +2415,36 @@ sao nākh • Architectural serpent • Vertical sacred marker
 
 khrut • Celestial bird-being • Divine vehicle
 
-<div class="figure" id="figure-70" data-place="wat-kan-thom-kumkam-phirom" data-name="Garuda">
+<div class="figure" id="figure-73" data-place="wat-kan-thom-kumkam-phirom" data-name="Garuda">
   <div class="figure-body">
     <a href="images/Garudachmwchangkham0506.jpg" target="_blank">
       <img alt="Standing golden winged figure, consistent with Garuda imagery, at Wat Kan Thom Kumkam Phirom (Wat Chang Kham), Chiang Mai. Photo: Wikimedia Commons." src="images/Garudachmwchangkham0506.jpg" loading="lazy" decoding="async" width="673" height="1038">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 70. Standing golden winged figure, consistent with <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> imagery, <a class="place-link" href="#place-wat-kan-thom-kumkam-phirom">Wat Kan Thom Kumkam Phirom (Wat Chang Kham)</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Garudachmwchangkham0506.jpg">Wikimedia Commons</a>.
+    Figure 73. Standing golden winged figure, consistent with <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> imagery, <a class="place-link" href="#place-wat-kan-thom-kumkam-phirom">Wat Kan Thom Kumkam Phirom (Wat Chang Kham)</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Garudachmwchangkham0506.jpg">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-71" data-place="wat-ban-pang-khruba-si-wichai" data-name="Garuda">
+<div class="figure" id="figure-74" data-place="wat-ban-pang-khruba-si-wichai" data-name="Garuda">
   <div class="figure-body">
     <a href="images/garuda-at-wat-ban-pang-khruba-si-wichai-orig.jpg" target="_blank">
       <img alt="Weathered crouching Garuda with raised arms and mirror-inlaid wings, Wat Ban Pang - Khruba Si Wichai, Lamphun." src="images/garuda-at-wat-ban-pang-khruba-si-wichai-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 71. Crouching <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> with raised arms and mirror-inlaid wings, <a class="place-link" href="#place-wat-ban-pang-khruba-si-wichai">Wat Ban Pang - Khruba Si Wichai</a>, Lamphun.
+    Figure 74. Crouching <a href="https://en.wikipedia.org/wiki/Garuda">Garuda</a> with raised arms and mirror-inlaid wings, <a class="place-link" href="#place-wat-ban-pang-khruba-si-wichai">Wat Ban Pang - Khruba Si Wichai</a>, Lamphun.
   </div>
 </div>
 
-<div class="figure" id="figure-72" data-place="ramkhamhaeng-national-museum" data-name="Ceramic Garuda">
+<div class="figure" id="figure-75" data-place="ramkhamhaeng-national-museum" data-name="Ceramic Garuda">
   <div class="figure-body">
     <a href="images/ceramic-garuda-at-ramkhamhaeng-national-museum-orig.jpg" target="_blank">
       <img alt="Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display." src="images/ceramic-garuda-at-ramkhamhaeng-national-museum-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 72. Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display. <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>.
+    Figure 75. Glazed ceramic architectural piece: a crowned, beaked bird-man, probably Garuda, museum display. <a class="place-link" href="#place-ramkhamhaeng-national-museum">Ramkhamhaeng National Museum</a>.
   </div>
 </div>
 
@@ -2363,14 +2482,14 @@ khrut • Celestial bird-being • Divine vehicle
 
 čhǭ fā • Roof finial • Bird-like form
 
-<div class="figure" id="figure-73" data-place="wat-pa-phawanaram" data-name="Chofa">
+<div class="figure" id="figure-76" data-place="wat-pa-phawanaram" data-name="Chofa">
   <div class="figure-body">
     <a href="images/chofa-at-wat-pa-phawanaram-orig.jpg" target="_blank">
       <img alt="Three gilded chofa with bells above white roof ornaments, Wat Pa Phawanaram, Tak." src="images/chofa-at-wat-pa-phawanaram-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 73. Three gilded <a href="https://en.wikipedia.org/wiki/Chofa">chofa</a> with bells above white roof ornaments, <a class="place-link" href="#place-wat-pa-phawanaram">Wat Pa Phawanaram</a>, Tak.
+    Figure 76. Three gilded <a href="https://en.wikipedia.org/wiki/Chofa">chofa</a> with bells above white roof ornaments, <a class="place-link" href="#place-wat-pa-phawanaram">Wat Pa Phawanaram</a>, Tak.
   </div>
 </div>
 
@@ -2408,14 +2527,14 @@ khrut • Celestial bird-being • Divine vehicle
 
 hong • Sacred bird • Auspicious finial
 
-<div class="figure" id="figure-74" data-place="wat-phra-phutthabat-pha-nam" data-name="Hongsa">
+<div class="figure" id="figure-77" data-place="wat-phra-phutthabat-pha-nam" data-name="Hongsa">
   <div class="figure-body">
     <a href="images/hongsa-at-wat-phra-phutthabat-pha-nam-orig.jpg" target="_blank">
       <img alt="White Hongsa with a crested head and a fan tail set with coloured mirror inlay." src="images/hongsa-at-wat-phra-phutthabat-pha-nam-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 74. White <a href="https://en.wikipedia.org/wiki/Hamsa_(bird)">Hongsa</a> with a crested head and a fan tail set with coloured mirror inlay, <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
+    Figure 77. White <a href="https://en.wikipedia.org/wiki/Hamsa_(bird)">Hongsa</a> with a crested head and a fan tail set with coloured mirror inlay, <a class="place-link" href="#place-wat-phra-phutthabat-pha-nam">Wat Phra Phutthabat Pha Nam</a>, Lamphun.
   </div>
 </div>
 
@@ -2441,7 +2560,7 @@ hong • Sacred bird • Auspicious finial
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Usually a swan- or goose-like bird with a long neck and ornamental tail. The elephant-headed finial in Figure 75 is a different bird, the Nok Hatsadiling (next entry).
+**Visual identification.** Usually a swan- or goose-like bird with a long neck and ornamental tail. The elephant-headed finial in Figure 78 is a different bird, the Nok Hatsadiling (next entry).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2453,36 +2572,36 @@ hong • Sacred bird • Auspicious finial
 
 nok hatsadīling • Elephant-headed bird • Himmapan creature
 
-<div class="figure" id="figure-75" data-place="wat-chet-yod" data-name="Nok Hatsadiling finial">
+<div class="figure" id="figure-78" data-place="wat-chet-yod" data-name="Nok Hatsadiling finial">
   <div class="figure-body">
     <a href="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg" target="_blank">
       <img alt="Gilded Nok Hatsadiling roof finial, Wat Chet Yod. Photo: Wikimedia Commons." src="images/Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.jpg" loading="lazy" decoding="async" width="960" height="1278">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 75. Gilded <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a> roof finial, <a class="place-link" href="#place-wat-chet-yod">Wat Chet Yod</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.JPG">Wikimedia Commons</a>.
+    Figure 78. Gilded <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a> roof finial, <a class="place-link" href="#place-wat-chet-yod">Wat Chet Yod</a>, Chiang Mai. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wat_Chet_Yot_13_vihan_B_Nok_Hatsidiling_chofa.JPG">Wikimedia Commons</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-76">
+<div class="figure" id="figure-79">
   <div class="figure-body">
     <a href="images/Li_Lamphun_Hatsadiling_Lamp.jpg" target="_blank">
       <img alt="Nok Hatsadiling, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025." src="images/Li_Lamphun_Hatsadiling_Lamp.jpg" loading="lazy" decoding="async" width="494" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 76. <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a>, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025.
+    Figure 79. <a href="https://en.wikipedia.org/wiki/Hatsadiling">Nok Hatsadiling</a>, with trunk and tusks, holding a lamp; Li, Lamphun. Google Maps Street View, March 2025.
   </div>
 </div>
 
-<div class="figure" id="figure-77" data-place="wat-chedi-luang" data-name="Nok Hatsadiling funeral pavilion">
+<div class="figure" id="figure-80" data-place="wat-chedi-luang" data-name="Nok Hatsadiling funeral pavilion">
   <div class="figure-body">
     <a href="images/Chan_Kusalo_cremation_11.jpg" target="_blank">
       <img alt="Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, Wat Chedi Luang, Chiang Mai. Photo: Takeaway, Wikimedia Commons, CC BY-SA 3.0." src="images/Chan_Kusalo_cremation_11.jpg" loading="lazy" decoding="async" width="960" height="673">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 77. Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai. Photo: Takeaway, <a href="https://commons.wikimedia.org/wiki/File:Chan_Kusalo_cremation_11.jpg">Wikimedia Commons</a>, CC BY-SA 3.0.
+    Figure 80. Nok Hatsadiling bearing the funeral pavilion of the monk Chan Kusalo, <a class="place-link" href="#place-wat-chedi-luang">Wat Chedi Luang</a>, Chiang Mai. Photo: Takeaway, <a href="https://commons.wikimedia.org/wiki/File:Chan_Kusalo_cremation_11.jpg">Wikimedia Commons</a>, CC BY-SA 3.0.
   </div>
 </div>
 
@@ -2508,7 +2627,7 @@ nok hatsadīling • Elephant-headed bird • Himmapan creature
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A bird body with an elephant's head, trunk and tusks, as in Figures 75–76. Do not confuse the small roof finial with the much larger funerary vehicle and pavilion. See the [appendix](#app-funerary) for the funerary practice.
+**Visual identification.** A bird body with an elephant's head, trunk and tusks, as in Figures 78–79. Do not confuse the small roof finial with the much larger funerary vehicle and pavilion. See the [appendix](#app-funerary) for the funerary practice.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2520,25 +2639,25 @@ nok hatsadīling • Elephant-headed bird • Himmapan creature
 
 nok yung • Auspicious bird • Ornament
 
-<div class="figure" id="figure-78" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Peacock ornament">
+<div class="figure" id="figure-81" data-place="wat-pa-dara-phirom-phra-aram-luang" data-name="Peacock ornament">
   <div class="figure-body">
     <a href="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-orig.jpg" target="_blank">
       <img alt="Gilded and purple peacock ornament with a fanned tail on a decorated pedestal before Buddha images, Wat Pa Dara Phirom Phra Aram Luang, Chiang Mai." src="images/peacock-ornament-at-wat-pa-dara-phirom-phra-aram-luang-960px.jpg" loading="lazy" decoding="async" width="700" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 78. Gilded <a href="https://en.wikipedia.org/wiki/Peafowl">peacock</a> ornament with a fanned tail on a decorated pedestal, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
+    Figure 81. Gilded <a href="https://en.wikipedia.org/wiki/Peafowl">peacock</a> ornament with a fanned tail on a decorated pedestal, <a class="place-link" href="#place-wat-pa-dara-phirom-phra-aram-luang">Wat Pa Dara Phirom Phra Aram Luang</a>, Chiang Mai.
   </div>
 </div>
 
-<div class="figure" id="figure-79" data-place="wat-pha-lad" data-name="Peacock gable">
+<div class="figure" id="figure-82" data-place="wat-pha-lad" data-name="Peacock gable">
   <div class="figure-body">
     <a href="images/peacock-gable-at-wat-pha-lad-orig.jpg" target="_blank">
       <img alt="Gilded peacock in the gable of a red wooden roof, with chofa finials, at Wat Pha Lad, Chiang Mai." src="images/peacock-gable-at-wat-pha-lad-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 79. Gilded <a href="https://en.wikipedia.org/wiki/Peafowl">peacock</a> in the gable of a roof at <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai, with chofa finials.
+    Figure 82. Gilded <a href="https://en.wikipedia.org/wiki/Peafowl">peacock</a> in the gable of a roof at <a class="place-link" href="#place-wat-pha-lad">Wat Pha Lad</a>, Chiang Mai, with chofa finials.
   </div>
 </div>
 
@@ -2564,7 +2683,7 @@ nok yung • Auspicious bird • Ornament
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible in the gilded ornament in Figure 78 and in the roof gable in Figure 79; the photographs do not establish a more specific ritual function.
+**Visual identification.** Look for the fan-shaped tail and crest. The peacock is visible in the gilded ornament in Figure 81 and in the roof gable in Figure 82; the photographs do not establish a more specific ritual function.
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2578,14 +2697,14 @@ nok yung • Auspicious bird • Ornament
 
 chāng • Sacred animal • Emblem of the Buddha
 
-<div class="figure" id="figure-80" data-place="wat-pa-dhammasanti" data-name="Carved elephant">
+<div class="figure" id="figure-83" data-place="wat-pa-dhammasanti" data-name="Carved elephant">
   <div class="figure-body">
     <a href="images/carved-elephant-at-wat-pa-dhammasanti-orig.jpg" target="_blank">
       <img alt="Carved elephant with ceremonial dress beside Buddha images." src="images/carved-elephant-at-wat-pa-dhammasanti-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 80. Carved elephant with ceremonial dress beside Buddha images. Photographed at <a class="place-link" href="#place-wat-pa-dhammasanti">Wat Pa Dhammasanti</a>.
+    Figure 83. Carved elephant with ceremonial dress beside Buddha images. Photographed at <a class="place-link" href="#place-wat-pa-dhammasanti">Wat Pa Dhammasanti</a>.
   </div>
 </div>
 
@@ -2611,7 +2730,7 @@ chāng • Sacred animal • Emblem of the Buddha
 </div>
 
 <div class="note" markdown="1">
-**Visual identification.** A carved elephant with a decorated headcloth and back cloth, standing before images of the Buddha (Figure 80).
+**Visual identification.** A carved elephant with a decorated headcloth and back cloth, standing before images of the Buddha (Figure 83).
 {: .note-text }
 
 <button class="note-toggle" type="button" aria-expanded="false">more...</button>
@@ -2623,14 +2742,14 @@ chāng • Sacred animal • Emblem of the Buddha
 
 kai • Commemorative animal • Emblem of King Naresuan
 
-<div class="figure" id="figure-81" data-place="wat-tham-pakpiang" data-name="Memorial chedis and roosters">
+<div class="figure" id="figure-84" data-place="wat-tham-pakpiang" data-name="Memorial chedis and roosters">
   <div class="figure-body">
     <a href="images/memorial-chedis-and-roosters-at-wat-tham-pakpiang-orig.jpg" target="_blank">
       <img alt="A red tiered miniature chedi with a portrait and a white square-based stupa with a tapering spire and inscription plaque, with brightly painted standing rooster sculptures arranged in front, under a limestone cave overhang." src="images/memorial-chedis-and-roosters-at-wat-tham-pakpiang-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 81. A red tiered miniature chedi with a portrait and a white square-based stupa with an inscription plaque, with painted standing roosters arranged in front, <a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>, Chiang Mai.
+    Figure 84. A red tiered miniature chedi with a portrait and a white square-based stupa with an inscription plaque, with painted standing roosters arranged in front, <a class="place-link" href="#place-wat-tham-pakpiang">Wat Tham Pakpiang</a>, Chiang Mai.
   </div>
 </div>
 
@@ -2671,14 +2790,14 @@ kai • Commemorative animal • Emblem of King Naresuan
 
 ton chan ngām • Sacred tree • Living witness
 
-<div class="figure" id="figure-82" data-place="wat-loet-sawat-khao-chan-ngam" data-name="Sacred Hopea ferrea tree">
+<div class="figure" id="figure-85" data-place="wat-loet-sawat-khao-chan-ngam" data-name="Sacred Hopea ferrea tree">
   <div class="figure-body">
     <a href="images/sacred-hopea-ferrea-tree-at-wat-loet-sawat-orig.jpg" target="_blank">
       <img alt="A massive old tree trunk wrapped in green and saffron cloth and hung with colourful garlands, surrounded by offerings at its base." src="images/sacred-hopea-ferrea-tree-at-wat-loet-sawat-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 82. A sign identifies this as a 1,100-year-old Hopea ferrea tree, wrapped in cloth and garlands and surrounded by offerings, at <a class="place-link" href="#place-wat-loet-sawat-khao-chan-ngam">Wat Loet Sawat (Khao Chan Ngam)</a>, Nakhon Ratchasima.
+    Figure 85. A sign identifies this as a 1,100-year-old Hopea ferrea tree, wrapped in cloth and garlands and surrounded by offerings, at <a class="place-link" href="#place-wat-loet-sawat-khao-chan-ngam">Wat Loet Sawat (Khao Chan Ngam)</a>, Nakhon Ratchasima.
   </div>
 </div>
 
@@ -2712,7 +2831,53 @@ ton chan ngām • Sacred tree • Living witness
 
 ## Dhammacakka, pillars and sacred markers
 
-Early Buddhist sites in Thailand preserve the Dhammacakka (wheel of the law), freestanding stone pillars, boundary stones and tree shrines as markers of sacred space. These are not merely decorative antiquities: they show how the Buddha's teaching was made present at a site before and alongside figural images. The entries below bring together the Dvaravati monuments at Wat Thammachak Semaram and Phimai with the later Khmer stone carving of Prasat Hin Phimai.
+Early Buddhist sites in Thailand preserve the Dhammacakka (wheel of the law), freestanding stone pillars, boundary stones, Buddha footprints and tree shrines as markers of sacred space. These are not merely decorative antiquities: they show how the Buddha's teaching was made present at a site before and alongside figural images. The entries below bring together a four-footprint monument at Wat Loet Sawat, the Dvaravati monuments at Wat Thammachak Semaram and Phimai, and the later Khmer stone carving of Prasat Hin Phimai.
+
+### Four overlapping Buddha footprints
+
+**รอยพระพุทธบาทสี่รอย**
+
+rǭi phra phutthabāt sī rǭi • Sacred footprint • Four Buddhas of the present aeon
+
+<div class="figure" id="figure-86" data-place="wat-loet-sawat-khao-chan-ngam" data-name="Four Buddha footprints">
+  <div class="figure-body">
+    <a href="images/four-buddha-footprints-at-wat-loet-sawat-khao-chan-ngam-orig.jpg" target="_blank">
+      <img alt="Large rectangular stone slab at ground level carved with four nested, overlapping Buddha footprints, their soles filled with geometric and wheel patterns, surrounded by lines of Thai inscription, in a forest clearing." src="images/four-buddha-footprints-at-wat-loet-sawat-khao-chan-ngam-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 86. Four overlapping Buddha footprints (รอยพระพุทธบาทสี่รอย) carved in a large ground-level stone slab, with Thai inscriptions around them, at <a class="place-link" href="#place-wat-loet-sawat-khao-chan-ngam">Wat Loet Sawat (Khao Chan Ngam)</a>, Nakhon Ratchasima.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** [Buddha footprints](https://en.wikipedia.org/wiki/Buddha_footprint) are an Indian Buddhist tradition that developed into an important form of Thai Theravāda devotional art. In Thai tradition the four overlapping footprints commemorate the four Buddhas of the present fortunate aeon (Bhaddakappa): Kakusandha, Koṇāgamana, Kassapa and Gautama. The carving and inscriptions at Wat Loet Sawat are not dated in the sources consulted here. See [Appendix: The four Buddha footprints at Wat Loet Sawat](#app-footprints).
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** The nested footprints recall Kakusandha, Koṇāgamana, Kassapa and Gautama Buddha and symbolise the succession of Buddhas and the continuity of the Dhamma across aeons. The wheel motif on the soles points to the Buddha’s teaching, and the surrounding inscriptions present the slab as a devotional monument rather than a natural rock marking.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** A devotional monument for paying homage to the four Buddhas, making offerings and reflecting on their teachings. It is set outdoors on the ground and can be approached directly. Compare the Dhammacakka wheel (Figures 88–89), another aniconic marker of the Buddha and his teaching.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** Four progressively smaller, overlapping footprint impressions are carved in a large rectangular stone relief set at ground level. The soles feature geometric patterns, auspicious symbols and a central wheel motif (dhammacakka), with Thai religious inscriptions surrounding the composition. The outermost footprint is the largest, and each smaller footprint is nested inside the next.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
 
 ### Reclining Buddha at Wat Thammachak Semaram
 
@@ -2720,14 +2885,14 @@ Early Buddhist sites in Thailand preserve the Dhammacakka (wheel of the law), fr
 
 phra phutthasaiyat • Buddha image • The Buddha's final repose
 
-<div class="figure" id="figure-83" data-place="wat-thammachak-semaram" data-name="Reclining Buddha">
+<div class="figure" id="figure-87" data-place="wat-thammachak-semaram" data-name="Reclining Buddha">
   <div class="figure-body">
     <a href="images/reclining-buddha-at-wat-thammachak-semaram-orig.jpg" target="_blank">
       <img alt="Massive red sandstone reclining Buddha assembled from several blocks beneath an open-sided roof, with worshippers kneeling in front." src="images/reclining-buddha-at-wat-thammachak-semaram-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 83. Massive red sandstone reclining Buddha, assembled from several blocks, enshrined under a protective roof at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a> (Wat Phra Non Khlong Khwang), Nakhon Ratchasima. Worshippers kneel before it.
+    Figure 87. Massive red sandstone reclining Buddha, assembled from several blocks, enshrined under a protective roof at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a> (Wat Phra Non Khlong Khwang), Nakhon Ratchasima. Worshippers kneel before it.
   </div>
 </div>
 
@@ -2766,25 +2931,25 @@ phra phutthasaiyat • Buddha image • The Buddha's final repose
 
 thammachak • Buddhist emblem • Wheel of the Law
 
-<div class="figure" id="figure-84" data-place="wat-thammachak-semaram" data-name="Dhammacakka">
+<div class="figure" id="figure-88" data-place="wat-thammachak-semaram" data-name="Dhammacakka">
   <div class="figure-body">
     <a href="images/dhammacakka-at-wat-thammachak-semaram-orig.jpg" target="_blank">
       <img alt="Large weathered sandstone Dhammacakka wheel on a museum stand, with a central square mortise, concentric carved bands and a carved creature at the bottom." src="images/dhammacakka-at-wat-thammachak-semaram-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 84. Free-standing sandstone <a href="https://en.wikipedia.org/wiki/Dharma_wheel">Dhammacakka</a> from <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a>, with a central square mortise and carved bands; the rim has alternating circular and rhombus-shaped floral motifs, and a mythical creature resembling a Garuda or Kala is carved at the bottom.
+    Figure 88. Free-standing sandstone <a href="https://en.wikipedia.org/wiki/Dharma_wheel">Dhammacakka</a> from <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a>, with a central square mortise and carved bands; the rim has alternating circular and rhombus-shaped floral motifs, and a mythical creature resembling a Garuda or Kala is carved at the bottom.
   </div>
 </div>
 
-<div class="figure" id="figure-85" data-place="wat-thammachak-semaram" data-name="Dhammacakka and pillar">
+<div class="figure" id="figure-89" data-place="wat-thammachak-semaram" data-name="Dhammacakka and pillar">
   <div class="figure-body">
     <a href="images/dhammacakka-and-pillar-at-wat-thammachak-semaram-orig.jpg" target="_blank">
       <img alt="Carved stone pillar, large circular stone base and Dhammacakka wheel in a museum display, beside a diagram showing how the wheel was mounted." src="images/dhammacakka-and-pillar-at-wat-thammachak-semaram-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 85. Carved stone pillar, a large circular stone base and the Dhammacakka wheel in the museum at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a>, beside an interpretive diagram showing how the wheel was mounted on a pillar.
+    Figure 89. Carved stone pillar, a large circular stone base and the Dhammacakka wheel in the museum at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a>, beside an interpretive diagram showing how the wheel was mounted on a pillar.
   </div>
 </div>
 
@@ -2823,14 +2988,14 @@ thammachak • Buddhist emblem • Wheel of the Law
 
 thammachak hin lae phra phuttharūp yuen nuea phanatsabadi • Dvaravati sculptures • Wheel of the Law and tree lord
 
-<div class="figure" id="figure-86" data-place="phimai-historical-park" data-name="Dvaravati stone Dhammacakka">
+<div class="figure" id="figure-90" data-place="phimai-historical-park" data-name="Dvaravati stone Dhammacakka">
   <div class="figure-body">
     <a href="images/dvaravati-dhammacakka-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Museum display with a carved stone Dhammacakka above and a small arched relief of a standing Buddha above a Vanaspati below." src="images/dvaravati-dhammacakka-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 86. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>. The Dhammacakka has a square mortise and concentric carved bands.
+    Figure 90. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>. The Dhammacakka has a square mortise and concentric carved bands.
   </div>
 </div>
 
@@ -2873,14 +3038,14 @@ Prasat Hin Phimai is the largest and most important Khmer temple complex in what
 
 prāng prathān • Khmer sanctuary tower • Mount Meru
 
-<div class="figure" id="figure-87" data-place="phimai-historical-park" data-name="Prang Prathan">
+<div class="figure" id="figure-91" data-place="phimai-historical-park" data-name="Prang Prathan">
   <div class="figure-body">
     <a href="images/prang-prathan-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Tall white-sandstone Khmer sanctuary tower with a stepped, diminishing roof and lotus-bud summit rising behind a lower carved mandapa, under a blue sky." src="images/prang-prathan-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 87. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>, Nakhon Ratchasima.
+    Figure 91. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>, Nakhon Ratchasima.
   </div>
 </div>
 
@@ -2919,14 +3084,14 @@ prāng prathān • Khmer sanctuary tower • Mount Meru
 
 thap lang phāp phra phuttharūp hā ong • Khmer sandstone lintel • Five Buddhas
 
-<div class="figure" id="figure-88" data-place="phimai-historical-park" data-name="Five Buddhas lintel">
+<div class="figure" id="figure-92" data-place="phimai-historical-park" data-name="Five Buddhas lintel">
   <div class="figure-body">
     <a href="images/five-buddhas-lintel-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Weathered sandstone lintel relief with five standing Buddhas in pointed niches, flanked by kneeling figures, displayed outdoors at Phimai." src="images/five-buddhas-lintel-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 88. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 92. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -2965,14 +3130,14 @@ thap lang phāp phra phuttharūp hā ong • Khmer sandstone lintel • Five Bud
 
 thap lang phāp phra phuttharūp yuen pāng sadet tham lae thap lang phāp phra phuttharūp prathap nuea kīattimuk • Khmer-style sandstone lintels • Teaching and protection
 
-<div class="figure" id="figure-89" data-place="phimai-historical-park" data-name="Standing Buddha lintels">
+<div class="figure" id="figure-93" data-place="phimai-historical-park" data-name="Standing Buddha lintels">
   <div class="figure-body">
     <a href="images/standing-buddha-lintels-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows a standing Buddha in a niche with seated Buddhas and dancing figures; the lower one shows a seated Buddha above a Kala face." src="images/standing-buddha-lintels-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 89. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 93. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3011,14 +3176,14 @@ thap lang phāp phra phuttharūp yuen pāng sadet tham lae thap lang phāp phra 
 
 thap lang phāp lao rueang kritsana ton prap nāk kālīya lae thap lang phāp phra kritsana pralong kamlang kap sing • Khmer-style sandstone lintels • Krishna narratives
 
-<div class="figure" id="figure-90" data-place="phimai-historical-park" data-name="Krishna lintels">
+<div class="figure" id="figure-94" data-place="phimai-historical-park" data-name="Krishna lintels">
   <div class="figure-body">
     <a href="images/krishna-lintels-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows Krishna standing on the naga Galiya amid foliage; the lower one shows a figure standing on a lion's back with other lions and foliage." src="images/krishna-lintels-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 90. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 94. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3057,25 +3222,25 @@ thap lang phāp lao rueang kritsana ton prap nāk kālīya lae thap lang phāp p
 
 thap lang phāp phra siwa nātrāt • Khmer sandstone lintel • Shiva as Lord of the Dance
 
-<div class="figure" id="figure-91" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel">
+<div class="figure" id="figure-95" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel">
   <div class="figure-body">
     <a href="images/shiva-nataraja-lintel-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="A monk in an orange robe walks through a stone doorway beneath a carved lintel at Phimai, with the lintel and its central figure visible above." src="images/shiva-nataraja-lintel-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 91. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 95. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-92" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel detail">
+<div class="figure" id="figure-96" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel detail">
   <div class="figure-body">
     <a href="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Detail of a weathered sandstone lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures." src="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="431">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 92. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 96. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3116,14 +3281,14 @@ thap lang phāp phra siwa nātrāt • Khmer sandstone lintel • Shiva as Lord 
 
 sip-sǭng naksat • Calendrical system • Pilgrimage and merit
 
-<div class="figure" id="figure-93" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Zodiac rats">
+<div class="figure" id="figure-97" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Zodiac rats">
   <div class="figure-body">
     <a href="images/User_20261223_120737.jpg" target="_blank">
       <img alt="Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong is the pilgrimage temple." src="images/User_20261223_120737.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 93. Gilded <a href="https://en.wikipedia.org/wiki/Rat_(zodiac)">rats</a> in a gesture of respect, the animal of the Rat year, for which <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a> is the pilgrimage temple.
+    Figure 97. Gilded <a href="https://en.wikipedia.org/wiki/Rat_(zodiac)">rats</a> in a gesture of respect, the animal of the Rat year, for which <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a> is the pilgrimage temple.
   </div>
 </div>
 
@@ -3441,7 +3606,7 @@ Additional detail on selected figures and practices.
 
 ### The Nok Hatsadiling in funerary practice
 
-Figure 77 shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
+Figure 80 shows such a structure in use. The Lanna funerary structure is a **prasat sop** (ปราสาทศพ) set on the bird's back. Unlike the Siamese **Phra Merumat** (พระเมรุมาศ), a fixed crematorium representing Mount Sumeru to which a separate chariot carries the royal urn, the Lanna bird and pavilion form the hearse and pyre together: they travel with the deceased and are burned at the cremation. Both traditions draw on **Traiphum** cosmology, but arrange vehicle, pyre and audience differently.
 
 In older **poi lo** (ปอยล้อ) processions, the structure rested on coconut-palm logs and was hauled by the community. A 1973 account near Mae Sariang records a tug-of-war in which participants said they gained merit; the researcher interpreted the pulling as a way of drawing out the deceased monk's merit. This is valuable evidence, but it is one documented account, not proof that every procession had the same meaning. Craftsmen could animate the bird from inside, turning its head, curling its trunk, flapping its ears, blinking its eyes and scattering puffed rice. Contemporary bird pyres are rarely hauled through streets; they are generally assembled at the cremation ground, and are chiefly commissioned for senior monks and revered **khruba**. The study's chronology traces the earliest recorded royal use to Queen Wisutthithewi's funeral in 1578, under Burmese suzerainty; this is the earliest recorded case, not proof that the custom originated then.
 
@@ -3477,7 +3642,7 @@ In older **poi lo** (ปอยล้อ) processions, the structure rested on co
 
 **The temple and its tower.** Prasat Hin Phimai (ปราสาทหินพิมาย), at Phimai in Nakhon Ratchasima, is the largest ancient Khmer temple in Thailand. The main sanctuary, Prang Prathan, was built of white sandstone and faces south, an unusual orientation. The Arts in Southeast Asia record dates the complex principally to the 11th–12th centuries and describes Baphuon and Angkor Wat elements; an older brick tower lies beneath the present sanctuary. It was a Mahayana Buddhist foundation, though its sculpture also includes Hindu mythology. The temple was restored in the 1960s using anastylosis, and the SAC record notes that its curving tower and high base moulding reflect local Khmer-Thai aesthetics shared with Prasat Phanom Rung.
 
-**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of Figure 87; the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga (Figure 7); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in Figure 87, and that specific makara or naga identifications on the foreground mandapa require closer evidence.
+**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of Figure 91; the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga (Figure 7); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in Figure 91, and that specific makara or naga identifications on the foreground mandapa require closer evidence.
 
 **Nāga-protected Buddha (Figure 7).** The seated stone Buddha in the inner chamber is a Bayon-style Khmer Buddhist image sheltered by a Nāga, associated with the late 12th–early 13th century and Jayavarman VII. It should not be confused with the crowned, bejewelled Nāga-protected Buddha in royal attire at Wat Tham Pakpiang (Figure 8).
 
@@ -3489,7 +3654,7 @@ In older **poi lo** (ปอยล้อ) processions, the structure rested on co
 
 ### Dvaravati sculptures from Phimai
 
-Two Dvaravati objects in the Phimai museum are shown in Figure 86. The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
+Two Dvaravati objects in the Phimai museum are shown in Figure 90. The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
 
 The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati art, 8th–10th centuries (1,100–1,300 years old), found at Phimai Temple, Phimai district, Nakhon Ratchasima. The label calls the Buddha-above-Vanaspati a distinctive Dvaravati feature and evidence for the transmission of Dvaravati influence from the central region to the Khorat Plateau. The stele shows a central standing Buddha in a long robe, flanked by two standing figures and standing on a crouching Vanaspati face or mask. Vanaspati is a tree or vegetation deity (“lord of plants”), so the image is generally read as the Buddha's teaching surpassing nature spirits and is linked to tree veneration.
 
@@ -3499,17 +3664,17 @@ The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati 
 
 ### Prasat Hin Phimai lintels: plaques, iconography and sources
 
-The lintels in Figures 88–92 are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
+The lintels in Figures 92–96 are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
 
-**Five Buddhas (Figure 88).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
+**Five Buddhas (Figure 92).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
 
-**Standing Buddha and Buddha above Kala's face (Figure 89).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
+**Standing Buddha and Buddha above Kala's face (Figure 93).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
 
-**Krishna lintels (Figure 90).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
+**Krishna lintels (Figure 94).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
 
 Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and provenance. It describes a person standing on a lion's back and ripping off its hind leg, while two other lions spit floral garlands from their mouths. The garland ends are carved with the kan to dok pattern; above the garlands are standing leaves, and below them are downward-curled leaves. The plaque says it is speculated that this relief depicts Krishna, the eighth avatar of Narayana, but notes that he never fights a lion in Indian Krishna legends, so the depiction of his fight against a lion is unique to ancient Khmer culture.
 
-**Shiva Nataraja (Figures 91–92).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
+**Shiva Nataraja (Figures 95–96).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
 
 **Sources.** Site plaques at Phimai; [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180); [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message); [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1); [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg); [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747); [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/); [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja).
 
@@ -3526,6 +3691,30 @@ Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and
 **Visual caution.** Both may be shown as shaven-headed monks in robes, but that resemblance is not diagnostic. Kṣitigarbha is particularly associated in East Asian art with a six-ring khakkhara staff (the rings read as the six realms) and a cintāmaṇi jewel. Phra Malai is documented in Thai art with a talapat palm-leaf fan and sometimes an alms bowl. A walking stick is not exclusive to Kṣitigarbha, and an alms bowl is a general monastic attribute. Identification should combine attributes with temple or museum records, inscriptions, associated figures and local naming; where evidence is insufficient, a monk-like figure should remain unidentified or be described provisionally.
 
 **Sources.** [Library of Congress, Buddhist Texts, Including the Legend of Phra Malai](https://www.loc.gov/item/2021668041/); [Jana Igunma, “A Buddhist Monk’s Journeys to Heaven and Hell” (2013)](https://so06.tci-thaijo.org/index.php/Jiabu/article/view/217855); [Martin Heijdra, “The Legend of Phra Malai” (Princeton, 2018)](https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/); [Walters Art Museum, Phra Malai and Other Buddhist Texts](https://art.thewalters.org/object/W.933/); [Asian Art Museum, The Holy Monk Phra Malai Visiting Hell (sculpture)](https://searchcollection.asianart.org/objects/15081/the-holy-monk-phra-malai-visiting-hell); [Asian Art Museum, Manuscript with Scenes from the Story of the Holy Monk Phra Malai](https://searchcollection.asianart.org/objects/15144/manuscript-with-scenes-from-the-story-of-the-holy-monk-phra); [University of Michigan Museum of Art, Phra Malai (The Monk)](https://umma.umich.edu/objects/phra-malai-the-monk-2005-1-453/); [Fo Guang Shan, The Original Vows of Kṣitigarbha Bodhisattva Sūtra](https://www.fgsitc.org/the-original-vows-of-ksitigarbha-bodhisattva-sutra/); [National Museum of Korea, Kṣitigarbha Bodhisattva](https://www.museum.go.kr/ENG/contents/E0401000000.do?relicRecommendId=1818780&schM=view); [Tsz Shan Monastery, Standing Kṣitigarbha Bodhisattva](https://www.tszshanmuseum.org/en/collection/item/standing%20k%E1%B9%A3itigarbha%20bodhisattva/23).
+
+<a id="app-hindu-figures"></a>
+
+### Erawan, Viṣṇu and Garuḍa: Hindu figures in Thai Buddhist settings
+
+**Erawan.** Erawan is the Thai form of Airavata, the celestial elephant associated with Indra in Indian Hindu mythology. In Thai Buddhist cosmology Indra (Phra In) remains a major deity and Erawan appears in temple art as his mount. The three-headed elephant is a standard Thai type; Indian texts and art describe Airavata with different numbers of heads and trunks. The panel in Figure 9 shows a white crowned Buddha above a three-headed white elephant, on the wall of a building at Wat Phra That Doi Wisutthaya. The exact construction date and any specific ritual use of the panel remain unidentified.
+
+**Viṣṇu and Garuḍa.** Viṣṇu (Phra Narai) is the Hindu preserver deity; Garuḍa is his celestial vehicle and a divine bird-being, also an emblem of Thai kingship. The gable figure in Figure 40 is identified as Viṣṇu riding Garuḍa from the four arms, crown, elaborate jewellery and large birdlike mount. His four attributes are traditionally the chakra (discus), shankha (conch), gada (mace) and padma (lotus), but the individual objects in the photograph are not all clear enough to identify. The staircase Nāgas in Figure 39 are protective serpent beings shared by Hindu and Buddhist traditions.
+
+**Construction customs and religious association.** Viṣṇu’s role as preserver makes him an appropriate symbol of protection and continuity in sacred architecture. Thai construction traditions may also involve Brahmin auspicious-date calculations, land-spirit offerings, foundation ceremonies and Buddhist blessings. These are distinct practices; the presence of Viṣṇu does not establish that a specific Viṣṇu ceremony was performed. The building’s contemporary Lanna-influenced style is visible in its multi-tiered dark timber roof, ornate gables, gold-trimmed eaves and chofa finials.
+
+**Sources.** [Asian Art Museum – Vishnu](https://education.asianart.org/resources/vishnu/); [Encyclopaedia Britannica – Vishnu](https://www.britannica.com/topic/Vishnu); [Encyclopaedia Britannica – Garuda](https://www.britannica.com/topic/Garuda); [Encyclopaedia Britannica – Naga](https://www.britannica.com/topic/naga-Hindu-mythology); [Erawan Museum](https://www.erawanmuseum.com/); [Wikipedia, Airavata](https://en.wikipedia.org/wiki/Airavata).
+
+<a id="app-footprints"></a>
+
+### The four Buddha footprints at Wat Loet Sawat
+
+**Site and form.** The four overlapping footprints are carved in a large stone slab set at ground level at Wat Loet Sawat (Khao Chan Ngam), Sikhio district, Nakhon Ratchasima. The slab carries Thai religious inscriptions around the footprints; these are not transcribed or translated here. The date of the carving is not established in the sources consulted for this guide. The temple is separately known for prehistoric rock paintings, which are a different feature from this Buddhist monument.
+
+**The four Buddhas.** The four footprints are associated with Kakusandha, Koṇāgamana, Kassapa and Gautama, the four Buddhas of the present fortunate aeon (Bhaddakappa). In Thai tradition, similar four-footprint shrines occur elsewhere, including at Wat Phra Phutthabat Si Roi in Chiang Mai, but local details such as dimensions, inscriptions and placement should not be assumed to match from site to site. The nested arrangement expresses the succession of Buddhas and the continuity of the Dhamma.
+
+**Devotion.** The footprints are a focus for paying homage to the four Buddhas, making offerings and reflecting on their teachings. The central wheel motif on the soles and the surrounding inscriptions link the monument to the wider Buddhist symbolism of the Buddha’s teaching.
+
+**Sources.** Contributor-supplied photograph; [Princess Maha Chakri Sirindhorn Anthropology Centre](https://www.sac.or.th/); [Wikipedia, Buddha footprint](https://en.wikipedia.org/wiki/Buddha_footprint); [Wikipedia, Kakusandha](https://en.wikipedia.org/wiki/Kakusandha); [Wikipedia, Koṇāgamana](https://en.wikipedia.org/wiki/Ko%E1%B9%87%C4%81gamana); [Wikipedia, Kassapa Buddha](https://en.wikipedia.org/wiki/Kassapa_Buddha).
 
 ## Sources and further reading
 
@@ -3623,5 +3812,17 @@ The links attached to individual entries provide focused further reading. The so
 - [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg)
 - [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747)
 
-**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. Figure 1 is a supplied annotated illustration, not a documentary photograph of a named temple. Photographs with `-960px.jpg` names are display versions; the image link opens the `-orig.jpg` original where available. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures 42 and 44 are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”. Figure 10 is a contributor-supplied photograph with no recorded collection source.
+- [Asian Art Museum – Vishnu](https://education.asianart.org/resources/vishnu/)
+- [Encyclopaedia Britannica – Vishnu](https://www.britannica.com/topic/Vishnu)
+- [Encyclopaedia Britannica – Garuda](https://www.britannica.com/topic/Garuda)
+- [Encyclopaedia Britannica – Naga](https://www.britannica.com/topic/naga-Hindu-mythology)
+- [Erawan Museum](https://www.erawanmuseum.com/)
+- [Wikipedia, Airavata](https://en.wikipedia.org/wiki/Airavata)
+- [Princess Maha Chakri Sirindhorn Anthropology Centre](https://www.sac.or.th/)
+- [Wikipedia, Buddha footprint](https://en.wikipedia.org/wiki/Buddha_footprint)
+- [Wikipedia, Kakusandha](https://en.wikipedia.org/wiki/Kakusandha)
+- [Wikipedia, Koṇāgamana](https://en.wikipedia.org/wiki/Ko%E1%B9%87%C4%81gamana)
+- [Wikipedia, Kassapa Buddha](https://en.wikipedia.org/wiki/Kassapa_Buddha)
+
+**Image note.** Files that keep their Wikimedia Commons names link to their Commons pages in the captions. Figure 1 is a supplied annotated illustration, not a documentary photograph of a named temple. Photographs with `-960px.jpg` names are display versions; the image link opens the `-orig.jpg` original where available. The Hatsadiling lamp is cropped from a Google Maps Street View screenshot (Li, Lamphun, March 2025). Figures 45 and 47 are cropped from Google Maps screenshots dated March 2024 and labelled “Wiang Yong, Lamphun”. Figure 11 is a contributor-supplied photograph with no recorded collection source.
 

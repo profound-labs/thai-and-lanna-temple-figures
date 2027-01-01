@@ -12,7 +12,7 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (257 JPEG files at the top level: 74 `-960px.jpg` display images, 71 `-orig.jpg` originals, 93 `-thumb.jpg` gallery thumbnails, plus other Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (269 JPEG files at the top level: 78 `-960px.jpg` display images, 75 `-orig.jpg` originals, 97 `-thumb.jpg` gallery thumbnails, plus other Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map and the Timeline map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, Timeline map, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, Timeline map toggle/carousel, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
@@ -38,10 +38,10 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 
 Always run `mkdocs build --strict` after changes and confirm:
 
-- 93 numbered figure frames (`.figure`) and captions remain.
-- 193 notes (`class="note"`) and 193 toggles remain.
-- 257 JPEG files at the top of `docs/images/`: 74 `-960px.jpg` display images, 71 `-orig.jpg` originals, and 93 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 36 `.place` blocks and 84 `.place-link` links; every `#place-…` target resolves.
+- 97 numbered figure frames (`.figure`) and captions remain.
+- 205 notes (`class="note"`) and 205 toggles remain.
+- 269 JPEG files at the top of `docs/images/`: 78 `-960px.jpg` display images, 75 `-orig.jpg` originals, and 97 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 36 `.place` blocks and 88 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
 - The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 36 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
@@ -72,7 +72,7 @@ PY
 - Use relative image paths: `images/file.jpg`.
 - Do **not** use `/images/file.jpg`. `site_url` includes the `/thai-and-lanna-temple-figures/` project subpath; root-absolute paths break on GitHub Pages.
 - New/processed photographs use paired names: `<thing>-at-<place>-960px.jpg` is displayed, and the figure link opens `<thing>-at-<place>-orig.jpg`. Add both files to `docs/images/`; originals copied from `incoming/` keep their original bytes. See “Adding and processing photographs” below for resizing and EXIF details.
-- The same file can be reused: `Ministry_of_Defense_Thailand_5__2019_.jpg` is both the cover image and Figure 34; `User_4584.jpg` is used for Figures 21 and 66.
+- The same file can be reused: `Ministry_of_Defense_Thailand_5__2019_.jpg` is both the cover image and Figure 48.
 
 ## Adding and processing photographs
 
@@ -105,8 +105,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 - Gallery images use dedicated `-thumb.jpg` files (long edge at most 320 px) derived from the figure display image; figure frames keep the full `-960px.jpg` (or original display) image. When replacing a figure photo, regenerate its gallery thumbnail as well and update the gallery `<img>` `src` and natural `width`/`height`.
 - Captions include the full `Figure N.` text; `alt` omits the figure number.
 - Links inside `.figure-caption` must be raw `<a href="...">` HTML. The `.figure` markup does **not** use `markdown="1"`, so Markdown link syntax there will not render.
-- Figure numbering is sequential 1–93 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
-- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–93 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
+- Figure numbering is sequential 1–97 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
+- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–97 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
 
 ## Entry structure
 
@@ -161,7 +161,7 @@ Markup for each note:
 - Use the full official place name when linking and naming files; expand short place names in prose when linking (Dhammasanti → Wat Pa Dhammasanti; Haripunchai → Wat Phra That Haripunchai Woramahawihan; Phrathat → Wat Phrathat Duang Diao; Pha Lad → Wat Pha Lad).
 - Keep ids, link targets, and place spelling consistent. `Wat Pha Lat` was corrected to `Wat Pha Lad` in captions, alt text, and place blocks; check all occurrences when a place name changes.
 - Place links use a normal anchor jump to the matching `.place` div. Keep the ids and classes in sync; every `#place-…` link must resolve, and every `.place` block should be linked where relevant. `.place[id]` has `scroll-margin-top` for the sticky header.
-- Figures photographed at a listed place carry `data-place="<place-id-without-place-prefix>"` and a short `data-name="<thing>"` on the `.figure` div (e.g. `data-place="wat-pha-lad" data-name="Thep Phanom"` matches `id="place-wat-pha-lad"`). `setupPlaceFigures` in `extra.js` reads these attributes and appends a `.place-figures` paragraph to each matching `.place` block with compact native `#figure-N` links labelled as `N. <short name>` (e.g. `2. Buddha shrine`, `17. Thep Phanom`); keep the values aligned with the place ids, figure numbers, and captions.
+- Figures photographed at a listed place carry `data-place="<place-id-without-place-prefix>"` and a short `data-name="<thing>"` on the `.figure` div (e.g. `data-place="wat-pha-lad" data-name="Thep Phanom"` matches `id="place-wat-pha-lad"`). `setupPlaceFigures` in `extra.js` reads these attributes and appends a `.place-figures` paragraph to each matching `.place` block with compact native `#figure-N` links labelled as `N. <short name>` (e.g. `2. Buddha shrine`, `28. Thep Phanom`); keep the values aligned with the place ids, figure numbers, and captions.
 - Do **not** reintroduce the abandoned modal approach. A JS modal/overlay was tried and removed after clicks still failed/jumped for the user; native anchor links are the intended simple behavior. Styling for `.place-link` lives in `extra.css` only.
 
 ## Interactive Places map
@@ -216,6 +216,13 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: default` at scale 1 with `grab`/`grabbing` when zoomed; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2027-01-01)
+
+- Processed 4 `incoming/` photographs into paired `-orig.jpg`/`-960px.jpg` files with `-thumb.jpg` gallery thumbnails; all four inputs required EXIF orientation normalization (orientations 3 and 6), and the originals were kept byte-for-byte. Emptied `incoming/`.
+- Added `buddha-above-erawan-at-wat-phra-that-doi-wisutthaya` (Figure 9, new entry “Buddha seated above Erawan” after the Nāga-protected Buddha entries) and `four-buddha-footprints-at-wat-loet-sawat-khao-chan-ngam` (Figure 86, new entry “Four overlapping Buddha footprints” at the start of `## Dhammacakka, pillars and sacred markers`).
+- Added a new `## Deities and celestial beings` entry “Viṣṇu riding Garuḍa above Nāga staircase guardians” as Figures 39–40 using `naga-staircase-at-wat-phra-that-doi-wisutthaya` and `vishnu-on-garuda-at-wat-phra-that-doi-wisutthaya`. New appendix anchors are `#app-hindu-figures` (Erawan, Viṣṇu, Garuḍa and construction customs, with sources) and `#app-footprints` (Wat Loet Sawat footprints); sources were added to the main list.
+- Renumbered all later figures: old 9–37 → 10–38, old 38–82 → 41–85, old 83–93 → 87–97, and fixed every caption, gallery item, id, `#figure-N` link, prose reference, and Timeline `extra.js` figure link (several long-standing stale Timeline references were corrected against the current captions). Total 97 figures, 205 notes/toggles, 36 places, 88 `.place-link` links, 97 gallery items, 269 top-level JPEGs (78 `-960px`, 75 `-orig`, 97 `-thumb`). `extra.js` cache-buster bumped to `?v=26`; `node --check docs/javascripts/extra.js` and `mkdocs build --strict` pass. Interactive browser behavior was not re-tested here.
 
 ## Session notes (2026-12-31, Phra Malai update)
 
