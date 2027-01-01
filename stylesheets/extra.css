@@ -686,7 +686,7 @@
 
 .md-typeset .timeline-map-viewport {
   position: relative;
-  max-height: 22.5vh;
+  max-height: 60vh;
   overflow: hidden;
 }
 
@@ -741,7 +741,7 @@
 
 .md-typeset .trw .trw-title {
   margin: 0 0 6px;
-  font-size: 1.05rem;
+  font-size: 0.98rem;
   line-height: 1.25;
 }
 
@@ -796,12 +796,12 @@
 .md-typeset .trw .cap {
   min-height: 7.4em;
   margin: 6px 0;
-  font-size: 0.82rem;
+  font-size: 0.76rem;
   line-height: 1.35;
 }
 
 .md-typeset .trw .cap h3 {
-  font-size: 0.9rem;
+  font-size: 0.84rem;
   line-height: 1.3;
 }
 
@@ -851,13 +851,10 @@
 }
 
 .md-typeset .trw .legend {
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  max-width: 48%;
+  margin: 0 auto 6px;
   padding: 3px 6px;
   color: #1d2a35;
-  font-size: 0.65rem;
+  font-size: 0.58rem;
   line-height: 1.35;
   background: #fffffff0;
   border: 1px solid #70807a;
