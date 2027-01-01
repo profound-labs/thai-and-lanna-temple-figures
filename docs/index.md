@@ -367,36 +367,44 @@ An illustrated guide to venerable monks, sacred beings and mythical creatures.
       <span class="gallery-desc">89. Carved stone pillar, a large circular stone base and the Dhammacakka wheel in the museum at Wat Thammachak Semaram, beside an interpretive diagram showing how the wheel was mounted on a pillar.</span>
     </a>
     <a class="gallery-item" href="#figure-90">
-      <img alt="Museum display with a carved stone Dhammacakka above and a small arched relief of a standing Buddha above a Vanaspati below." loading="lazy" src="images/dvaravati-dhammacakka-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">90. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at Phimai Historical Park. The Dhammacakka has a square mortise and concentric carved bands.</span>
+      <img alt="Fragment of a dark grey circular stone object with incised Pallava letters, resting on two metal brackets in a museum display." loading="lazy" src="images/paccayakara-circular-inscription-at-si-thep-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">90. Paccayakara circular inscription, a fragment of a circular stone object inscribed in Pallava letters with part of the Paccayakara (paṭiccasamuppāda) text, found at Si Thep, Si Thep Historical Park, Phetchabun.</span>
     </a>
     <a class="gallery-item" href="#figure-91">
-      <img alt="Tall white-sandstone Khmer sanctuary tower with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and a lower mandapa in front, under a blue sky." loading="lazy" src="images/prang-prathan-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">91. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, Phimai Historical Park, Nakhon Ratchasima.</span>
+      <img alt="Interpretive plaque in Thai and English for the Paccayakara Circular Inscription, with transliterations and translations of the Pali text on both sides." loading="lazy" src="images/paccayakara-circular-inscription-plaque-at-si-thep-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">91. Interpretive plaque at Si Thep Historical Park for the Paccayakara Circular Inscription, with the Pali text and translations of both inscribed sides.</span>
     </a>
     <a class="gallery-item" href="#figure-92">
-      <img alt="Weathered sandstone lintel relief with five standing Buddhas in pointed niches, flanked by kneeling figures, displayed outdoors at Phimai." loading="lazy" src="images/five-buddhas-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">92. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, Phimai Historical Park.</span>
+      <img alt="Museum display with a carved stone Dhammacakka above and a small arched relief of a standing Buddha above a Vanaspati below." loading="lazy" src="images/dvaravati-dhammacakka-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">92. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at Phimai Historical Park. The Dhammacakka has a square mortise and concentric carved bands.</span>
     </a>
     <a class="gallery-item" href="#figure-93">
-      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows a standing Buddha in a niche with seated Buddhas and dancing figures; the lower one shows a seated Buddha above a Kala face." loading="lazy" src="images/standing-buddha-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">93. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, Phimai Historical Park.</span>
+      <img alt="Tall white-sandstone Khmer sanctuary tower with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and a lower mandapa in front, under a blue sky." loading="lazy" src="images/prang-prathan-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">93. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, Phimai Historical Park, Nakhon Ratchasima.</span>
     </a>
     <a class="gallery-item" href="#figure-94">
-      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows Krishna standing on the naga Galiya amid foliage; the lower one shows a figure standing on a lion's back with other lions and foliage." loading="lazy" src="images/krishna-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">94. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), Phimai Historical Park.</span>
+      <img alt="Weathered sandstone lintel relief with five standing Buddhas in pointed niches, flanked by kneeling figures, displayed outdoors at Phimai." loading="lazy" src="images/five-buddhas-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">94. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, Phimai Historical Park.</span>
     </a>
     <a class="gallery-item" href="#figure-95">
-      <img alt="A monk in an orange robe walks through a stone doorway beneath a carved lintel at Phimai, with the lintel and its central figure visible above." loading="lazy" src="images/shiva-nataraja-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
-      <span class="gallery-desc">95. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, Phimai Historical Park.</span>
+      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows a standing Buddha in a niche with seated Buddhas and dancing figures; the lower one shows a seated Buddha above a Kala face." loading="lazy" src="images/standing-buddha-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">95. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, Phimai Historical Park.</span>
     </a>
     <a class="gallery-item" href="#figure-96">
-      <img alt="Detail of a weathered sandstone lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures." loading="lazy" src="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="144">
-      <span class="gallery-desc">96. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, Phimai Historical Park.</span>
+      <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows Krishna standing on the naga Galiya amid foliage; the lower one shows a figure standing on a lion's back with other lions and foliage." loading="lazy" src="images/krishna-lintels-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="240">
+      <span class="gallery-desc">96. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), Phimai Historical Park.</span>
     </a>
     <a class="gallery-item" href="#figure-97">
+      <img alt="A monk in an orange robe walks through a stone doorway beneath a carved lintel at Phimai, with the lintel and its central figure visible above." loading="lazy" src="images/shiva-nataraja-lintel-at-phimai-historical-park-thumb.jpg" decoding="async" width="240" height="320">
+      <span class="gallery-desc">97. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, Phimai Historical Park.</span>
+    </a>
+    <a class="gallery-item" href="#figure-98">
+      <img alt="Detail of a weathered sandstone lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures." loading="lazy" src="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-thumb.jpg" decoding="async" width="320" height="144">
+      <span class="gallery-desc">98. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, Phimai Historical Park.</span>
+    </a>
+    <a class="gallery-item" href="#figure-99">
       <img alt="Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong is the pilgrimage temple." loading="lazy" src="images/User_20261223_120737-thumb.jpg" decoding="async" width="320" height="240">
-      <span class="gallery-desc">97. Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong Worawihan is the pilgrimage temple.</span>
+      <span class="gallery-desc">99. Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong Worawihan is the pilgrimage temple.</span>
     </a>
     </div>
   </div>
@@ -2831,7 +2839,7 @@ ton chan ngām • Sacred tree • Living witness
 
 ## Dhammacakka, pillars and sacred markers
 
-Early Buddhist sites in Thailand preserve the Dhammacakka (wheel of the law), freestanding stone pillars, boundary stones, Buddha footprints and tree shrines as markers of sacred space. These are not merely decorative antiquities: they show how the Buddha's teaching was made present at a site before and alongside figural images. The entries below bring together a four-footprint monument at Wat Loet Sawat, the Dvaravati monuments at Wat Thammachak Semaram and Phimai, and the later Khmer stone carving of Prasat Hin Phimai.
+Early Buddhist sites in Thailand preserve the Dhammacakka (wheel of the law), freestanding stone pillars, boundary stones, Buddha footprints and tree shrines as markers of sacred space. These are not merely decorative antiquities: they show how the Buddha's teaching was made present at a site before and alongside figural images. The entries below bring together a four-footprint monument at Wat Loet Sawat, the Dvaravati monuments at Wat Thammachak Semaram and Phimai, the Paccayakara circular inscription from Si Thep, and the later Khmer stone carving of Prasat Hin Phimai.
 
 ### Four overlapping Buddha footprints
 
@@ -2982,20 +2990,77 @@ thammachak • Buddhist emblem • Wheel of the Law
 </div>
 
 
+### Paccayakara circular inscription (Dhammacakka with paṭiccasamuppāda)
+
+**จารึกวงล้อปัจจัยการ : ปฏิจจสมุปบาท**
+
+čhārik wong lǭ patčhayākān : paṭiccasamuppāda • Buddhist inscription • Dependent origination
+
+<div class="figure" id="figure-90" data-place="si-thep-historical-park" data-name="Paccayakara inscription">
+  <div class="figure-body">
+    <a href="images/paccayakara-circular-inscription-at-si-thep-historical-park-orig.jpg" target="_blank">
+      <img alt="Fragment of a dark grey circular stone object with incised Pallava letters, resting on two metal brackets in a museum display." src="images/paccayakara-circular-inscription-at-si-thep-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 90. The Paccayakara circular inscription, a fragment of a circular stone object inscribed in <a href="https://en.wikipedia.org/wiki/Pallava_script">Pallava letters</a> with part of the <a href="https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da">paṭiccasamuppāda</a> text, found at <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, Phetchabun.
+  </div>
+</div>
+
+<div class="figure" id="figure-91" data-place="si-thep-historical-park" data-name="Paccayakara inscription plaque">
+  <div class="figure-body">
+    <a href="images/paccayakara-circular-inscription-plaque-at-si-thep-historical-park-orig.jpg" target="_blank">
+      <img alt="Interpretive plaque in Thai and English for the Paccayakara Circular Inscription, with transliterations and translations of the Pali text on both sides." src="images/paccayakara-circular-inscription-plaque-at-si-thep-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
+    </a>
+  </div>
+  <div class="figure-caption">
+    Figure 91. Interpretive plaque for the Paccayakara Circular Inscription at <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a>, giving the Thai and English description and the Pali text and translations of both inscribed sides.
+  </div>
+</div>
+
+<div class="note" markdown="1">
+**Cultural origin.** A fragmentary inscription in [Pallava letters](https://en.wikipedia.org/wiki/Pallava_script) in Pali, engraved on the two sides of a circular stone object. The stone was found at the archaeological site of Si Thep, now [Si Thep Historical Park](https://en.wikipedia.org/wiki/Si_Thep_Historical_Park) in Phetchabun Province. The site plaque identifies it as the “Paccayakara Circular Inscription” and associates it with a Buddhist community in the 6th–7th century CE (11th–12th Buddhist century). The function of the object is not clear, but the inscription seems to have been drawn from a canonical Buddhist text.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Meaning and symbolism.** [Paṭiccasamuppāda](https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da) (dependent origination; also paccayākāra) is the Buddha's teaching that phenomena arise in dependence on conditions and cease when their conditions cease. The plaque gives these fragments and translations:<br>**Side 1:** `....mam yamam paticcasamuppadam anulomapatilomam(ma)...` — “...(The Blessed One) contemplated dependent origination at night...”; the Thai explanation says the Buddha contemplated dependent origination in forward and reverse order throughout the first watch of the night.<br>**Side 2:** `....(v)anti evam etassa kevalassa dukkhakkhandhas(sa)....` — “...come to be. Such is the origin of this whole mass of suffering.” The second fragment is the closing formula of the dependent-origination sequence, stating how the whole mass of suffering comes to be.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Role.** The plaque states that the function of the object is not clear. The circular fragment may have belonged to a larger stone object, but its original use cannot be determined from the surviving piece; the inscription shows that it was associated with a Buddhist community at Si Thep. It is now displayed in the site museum at Si Thep Historical Park. Compare the stone Dhammacakka wheels from Wat Thammachak Semaram (Figures [88](#figure-88)–[89](#figure-89)) and Phimai (Figure [92](#figure-92)), which also use circular stone forms and Buddhist teaching, although the plaque does not identify this fragment as a wheel.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+<div class="note" markdown="1">
+**Visual identification.** A thick, dark grey stone fragment from a circular object, curved along its outer edge and broken along the other; a smooth concave cutout at the top suggests the edge of a central opening or recess. One face is incised with lines of Pallava characters, clearest on the left, while the surface is heavily pitted and abraded elsewhere. The piece rests on two metal brackets in a display case. Its interpretive plaque (Figure 91) is headed “Paccayakara Circular Inscription : paticcasamuppada” and gives Thai and English text with transliterations and translations.
+{: .note-text }
+
+<button class="note-toggle" type="button" aria-expanded="false">more...</button>
+</div>
+
+
 ### Dvaravati stone Dhammacakka and Buddha above a Vanaspati
 
 **ธรรมจักรหิน และพระพุทธรูปยืนเหนือพนัสบดี**
 
 thammachak hin lae phra phuttharūp yuen nuea phanatsabadi • Dvaravati sculptures • Wheel of the Law and tree lord
 
-<div class="figure" id="figure-90" data-place="phimai-historical-park" data-name="Dvaravati stone Dhammacakka">
+<div class="figure" id="figure-92" data-place="phimai-historical-park" data-name="Dvaravati stone Dhammacakka">
   <div class="figure-body">
     <a href="images/dvaravati-dhammacakka-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Museum display with a carved stone Dhammacakka above and a small arched relief of a standing Buddha above a Vanaspati below." src="images/dvaravati-dhammacakka-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 90. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>. The Dhammacakka has a square mortise and concentric carved bands.
+    Figure 92. Dvaravati stone Dhammacakka (above) and a standing Buddha above a Vanaspati (below), both found at Phimai and displayed at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>. The Dhammacakka has a square mortise and concentric carved bands.
   </div>
 </div>
 
@@ -3038,14 +3103,14 @@ Prasat Hin Phimai is the largest and most important Khmer temple complex in what
 
 prāng prathān • Khmer sanctuary tower • Mount Meru
 
-<div class="figure" id="figure-91" data-place="phimai-historical-park" data-name="Prang Prathan">
+<div class="figure" id="figure-93" data-place="phimai-historical-park" data-name="Prang Prathan">
   <div class="figure-body">
     <a href="images/prang-prathan-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Tall white-sandstone Khmer sanctuary tower with a stepped, diminishing roof and lotus-bud summit rising behind a lower carved mandapa, under a blue sky." src="images/prang-prathan-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 91. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>, Nakhon Ratchasima.
+    Figure 93. The white-sandstone Prang Prathan, the main sanctuary tower of Prasat Hin Phimai, with naga ornaments at the corners of its diminishing tiered roof, a lotus-bud summit and the lower mandapa in front, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>, Nakhon Ratchasima.
   </div>
 </div>
 
@@ -3084,14 +3149,14 @@ prāng prathān • Khmer sanctuary tower • Mount Meru
 
 thap lang phāp phra phuttharūp hā ong • Khmer sandstone lintel • Five Buddhas
 
-<div class="figure" id="figure-92" data-place="phimai-historical-park" data-name="Five Buddhas lintel">
+<div class="figure" id="figure-94" data-place="phimai-historical-park" data-name="Five Buddhas lintel">
   <div class="figure-body">
     <a href="images/five-buddhas-lintel-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Weathered sandstone lintel relief with five standing Buddhas in pointed niches, flanked by kneeling figures, displayed outdoors at Phimai." src="images/five-buddhas-lintel-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 92. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 94. Sandstone lintel carved with five standing Buddhas in ornamental niches, flanked by kneeling figures, from Prasat Hin Phimai. The plaque names them as Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3130,14 +3195,14 @@ thap lang phāp phra phuttharūp hā ong • Khmer sandstone lintel • Five Bud
 
 thap lang phāp phra phuttharūp yuen pāng sadet tham lae thap lang phāp phra phuttharūp prathap nuea kīattimuk • Khmer-style sandstone lintels • Teaching and protection
 
-<div class="figure" id="figure-93" data-place="phimai-historical-park" data-name="Standing Buddha lintels">
+<div class="figure" id="figure-95" data-place="phimai-historical-park" data-name="Standing Buddha lintels">
   <div class="figure-body">
     <a href="images/standing-buddha-lintels-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows a standing Buddha in a niche with seated Buddhas and dancing figures; the lower one shows a seated Buddha above a Kala face." src="images/standing-buddha-lintels-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 93. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 95. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows a standing Buddha giving a sermon, with seated Buddhas above and dancing women below; the lower lintel shows a seated Buddha above a Kala face. Both are Lopburi art influenced by Khmer art, 11th–13th centuries, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3176,14 +3241,14 @@ thap lang phāp phra phuttharūp yuen pāng sadet tham lae thap lang phāp phra 
 
 thap lang phāp lao rueang kritsana ton prap nāk kālīya lae thap lang phāp phra kritsana pralong kamlang kap sing • Khmer-style sandstone lintels • Krishna narratives
 
-<div class="figure" id="figure-94" data-place="phimai-historical-park" data-name="Krishna lintels">
+<div class="figure" id="figure-96" data-place="phimai-historical-park" data-name="Krishna lintels">
   <div class="figure-body">
     <a href="images/krishna-lintels-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Two weathered sandstone lintels on a museum stand: the upper one shows Krishna standing on the naga Galiya amid foliage; the lower one shows a figure standing on a lion's back with other lions and foliage." src="images/krishna-lintels-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 94. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 96. Two sandstone lintels from Prasat Hin Phimai: the upper lintel shows Krishna subduing the Nāga Galiya, and the lower shows Krishna fighting a lion (a motif the plaque notes is unique to Khmer culture). Both are Lopburi art influenced by Khmer art, mid-11th to mid-12th century (about 900 years old), <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3222,25 +3287,25 @@ thap lang phāp lao rueang kritsana ton prap nāk kālīya lae thap lang phāp p
 
 thap lang phāp phra siwa nātrāt • Khmer sandstone lintel • Shiva as Lord of the Dance
 
-<div class="figure" id="figure-95" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel">
+<div class="figure" id="figure-97" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel">
   <div class="figure-body">
     <a href="images/shiva-nataraja-lintel-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="A monk in an orange robe walks through a stone doorway beneath a carved lintel at Phimai, with the lintel and its central figure visible above." src="images/shiva-nataraja-lintel-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="720" height="960">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 95. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 97. A monk in an orange robe walks through a stone doorway beneath a carved lintel at Prasat Hin Phimai; the lintel bears a central multi-armed figure in a dancing posture, probably Shiva Nataraja, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
-<div class="figure" id="figure-96" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel detail">
+<div class="figure" id="figure-98" data-place="phimai-historical-park" data-name="Shiva Nataraja lintel detail">
   <div class="figure-body">
     <a href="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-orig.jpg" target="_blank">
       <img alt="Detail of a weathered sandstone lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures." src="images/shiva-nataraja-lintel-detail-at-phimai-historical-park-960px.jpg" loading="lazy" decoding="async" width="960" height="431">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 96. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
+    Figure 98. Detail of the lintel: a crowned, multi-armed central figure in a dancing pose, flanked by rows of attendant figures, probably Shiva Nataraja, Prasat Hin Phimai, <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a>.
   </div>
 </div>
 
@@ -3281,14 +3346,14 @@ thap lang phāp phra siwa nātrāt • Khmer sandstone lintel • Shiva as Lord 
 
 sip-sǭng naksat • Calendrical system • Pilgrimage and merit
 
-<div class="figure" id="figure-97" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Zodiac rats">
+<div class="figure" id="figure-99" data-place="wat-phra-that-si-chom-thong-worawihan" data-name="Zodiac rats">
   <div class="figure-body">
     <a href="images/User_20261223_120737.jpg" target="_blank">
       <img alt="Gilded rats in a gesture of respect, the animal of the Rat year, for which Wat Phra That Si Chom Thong is the pilgrimage temple." src="images/User_20261223_120737.jpg" loading="lazy" decoding="async" width="960" height="720">
     </a>
   </div>
   <div class="figure-caption">
-    Figure 97. Gilded <a href="https://en.wikipedia.org/wiki/Rat_(zodiac)">rats</a> in a gesture of respect, the animal of the Rat year, for which <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a> is the pilgrimage temple.
+    Figure 99. Gilded <a href="https://en.wikipedia.org/wiki/Rat_(zodiac)">rats</a> in a gesture of respect, the animal of the Rat year, for which <a class="place-link" href="#place-wat-phra-that-si-chom-thong-worawihan">Wat Phra That Si Chom Thong Worawihan</a> is the pilgrimage temple.
   </div>
 </div>
 
@@ -3642,7 +3707,7 @@ In older **poi lo** (ปอยล้อ) processions, the structure rested on co
 
 **The temple and its tower.** Prasat Hin Phimai (ปราสาทหินพิมาย), at Phimai in Nakhon Ratchasima, is the largest ancient Khmer temple in Thailand. The main sanctuary, Prang Prathan, was built of white sandstone and faces south, an unusual orientation. The Arts in Southeast Asia record dates the complex principally to the 11th–12th centuries and describes Baphuon and Angkor Wat elements; an older brick tower lies beneath the present sanctuary. It was a Mahayana Buddhist foundation, though its sculpture also includes Hindu mythology. The temple was restored in the 1960s using anastylosis, and the SAC record notes that its curving tower and high base moulding reflect local Khmer-Thai aesthetics shared with Prasat Phanom Rung.
 
-**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of [Figure 91](#figure-91); the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga ([Figure 7](#figure-7)); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in [Figure 91](#figure-91), and that specific makara or naga identifications on the foreground mandapa require closer evidence.
+**Architecture and ornaments.** The tower has an indented square plan, a curved superstructure and diminishing stepped roofs, each tier repeating a miniature sanctuary. Roof ridges carry finials (brali), and the corners have projecting antefixes and naga ornaments. A lotus-bud/kalasa finial tops the tower; a metal nine-tiered trident is believed to have stood above it and is now lost. The southern antarala connects the tower to the rectangular mandapa seen in the foreground of [Figure 93](#figure-93); the mandapa's pediment carvings are weathered and should not be individually identified without closer photographs. The inner chamber (garbhagrha) contains a Bayon-style Buddha sheltered by a Nāga ([Figure 7](#figure-7)); the Arts in Southeast Asia record notes that this image is later than the original sanctuary. The wider complex has a cruciform entrance terrace with naga balustrades, carved pediments and Hindu imagery including Garuda. The original research note stresses that the naga balustrades belong to the wider complex and are not clearly visible in [Figure 93](#figure-93), and that specific makara or naga identifications on the foreground mandapa require closer evidence.
 
 **Nāga-protected Buddha ([Figure 7](#figure-7)).** The seated stone Buddha in the inner chamber is a Bayon-style Khmer Buddhist image sheltered by a Nāga, associated with the late 12th–early 13th century and Jayavarman VII. It should not be confused with the crowned, bejewelled Nāga-protected Buddha in royal attire at Wat Tham Pakpiang ([Figure 8](#figure-8)).
 
@@ -3654,7 +3719,7 @@ In older **poi lo** (ปอยล้อ) processions, the structure rested on co
 
 ### Dvaravati sculptures from Phimai
 
-Two Dvaravati objects in the Phimai museum are shown in [Figure 90](#figure-90). The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
+Two Dvaravati objects in the Phimai museum are shown in [Figure 92](#figure-92). The museum label for the upper carved stone has an oddly translated English heading, “Stone (boundary markers),” but its text identifies it as a Dharmachakra (Wheel of the Law), a prominent Dvaravati Buddhist artifact in central Thailand; its presence in northeastern Thailand is presented as evidence of Dvaravati culture spreading from the central region. The object is a carved stone wheel with a square mortise, raised hub and concentric bands of carved petals and beads, weathered and chipped at the edge.
 
 The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati art, 8th–10th centuries (1,100–1,300 years old), found at Phimai Temple, Phimai district, Nakhon Ratchasima. The label calls the Buddha-above-Vanaspati a distinctive Dvaravati feature and evidence for the transmission of Dvaravati influence from the central region to the Khorat Plateau. The stele shows a central standing Buddha in a long robe, flanked by two standing figures and standing on a crouching Vanaspati face or mask. Vanaspati is a tree or vegetation deity (“lord of plants”), so the image is generally read as the Buddha's teaching surpassing nature spirits and is linked to tree veneration.
 
@@ -3664,17 +3729,17 @@ The lower object is labelled “Buddha Standing above a Vanaspati,” Dvaravati 
 
 ### Prasat Hin Phimai lintels: plaques, iconography and sources
 
-The lintels in Figures [92](#figure-92)–[96](#figure-96) are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
+The lintels in Figures [94](#figure-94)–[98](#figure-98) are sandstone architectural reliefs found at Prasat Phimai and recorded at Phimai Historical Park. Their site plaques describe them as Lopburi art influenced by Ancient Khmer art; dates and details given on the plaques are collected here.
 
-**Five Buddhas ([Figure 92](#figure-92)).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
+**Five Buddhas ([Figure 94](#figure-94)).** Plaque: “Lintel with Relief of the Five Buddhas”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The five names are Kakusandha, Koṇāgamana, Kassapa, Gautama and Maitreya. The relief shows five standing Buddhas in individual ornamental frames, wearing long, vertically pleated robes and displaying teaching gestures (vitarka mudra), with smaller kneeling figures at the ends. A published study of Phimai's standing-Buddha lintels describes their preaching gestures and unusual clothing (Thai–Cambodian Culture, p. 180), while Pia Conti provides the broader context of Tantric Buddhist iconography and possible mandala symbolism at the sanctuary. The most defensible reading is a Khmer Buddhist lintel depicting five standing Buddhas; association with Tantric Buddhism is historically meaningful, but the precise identity and symbolism of the five figures should remain open rather than being presented as definitively established. The figures should not automatically be identified as the Five Dhyani Buddhas.
 
-**Standing Buddha and Buddha above Kala's face ([Figure 93](#figure-93)).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
+**Standing Buddha and Buddha above Kala's face ([Figure 95](#figure-95)).** Upper plaque: “Lintel with Relief of Standing Buddha Giving a Sermon”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. The relief shows the Buddha standing inside a niche with both hands raised in a gesture of giving a sermon; his monk's upper robe covers his body, the ends of the inner robe look like fishtails, and his belt is decorated with garland tassels, which the plaque compares to Baphuon-style women's dress. On the top row are cross-legged seated Buddhas, three on each side; on the bottom row are dancing women, three on each side. Lower plaque: “Sandstone Lintel with Relief of Buddha Image Above Kala's Face”; Lopburi art influenced by Ancient Khmer art, mid-12th to mid-13th century (about 800 years ago); found at Prasat Phimai. It states that lintels of the 18th Buddhist century usually depicted the Buddha sitting on Kala's face, a distinguishing feature of the period.
 
-**Krishna lintels ([Figure 94](#figure-94)).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
+**Krishna lintels ([Figure 96](#figure-96)).** Upper plaque: “Lintel with Relief of Krishna Subduing the Naga Galiya”; Lopburi art influenced by Ancient Khmer art, mid-11th to mid-12th century (about 900 years ago); found at Prasat Phimai. It describes Krishna standing on the Nāga Galiya's back: Krishna, the eighth avatar of Narayana, descends to subdue the Nāga Galiya in the Yamuna river because Galiya has been poisoning the river with its venom, killing many cattlemen who take their cows to drink and bathe there. When Krishna hears the news, he travels there, subdues the Nāga and restores the Yamuna to its pristine state.
 
 Lower plaque: “Lintel with Relief of Krishna Fighting A Lion”; same date and provenance. It describes a person standing on a lion's back and ripping off its hind leg, while two other lions spit floral garlands from their mouths. The garland ends are carved with the kan to dok pattern; above the garlands are standing leaves, and below them are downward-curled leaves. The plaque says it is speculated that this relief depicts Krishna, the eighth avatar of Narayana, but notes that he never fights a lion in Indian Krishna legends, so the depiction of his fight against a lion is unique to ancient Khmer culture.
 
-**Shiva Nataraja (Figures [95](#figure-95)–[96](#figure-96)).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
+**Shiva Nataraja (Figures [97](#figure-97)–[98](#figure-98)).** The doorway lintel has a central crowned, multi-armed figure in a dance-like pose, surrounded by registers of attendants. No explanatory plaque is visible in the photographs, so identification as Shiva Nataraja is probable from the iconography and the temple's documented Shiva imagery, but remains provisional.
 
 **Sources.** Site plaques at Phimai; [Thai–Cambodian Culture: Relationship Through Arts, p. 180](https://www.buddhistelibrary.org/en/albums/userpics/10005/thai_cambodian_art.pdf#page=180); [Pia Conti, Tantric Buddhism in Phimai](https://angkordatabase.asia/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message); [Pia Conti, Tantric Buddhism in Phimai (PDF)](https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf#page=1); [Photographic documentation of the standing-Buddha lintel](https://commons.wikimedia.org/wiki/File:Phimai-pano-5.jpg); [Phimai Historical Park – Thailand Tourism Directory](https://www.thailandtourismdirectory.go.th/en/attraction/747); [The Main Sanctuary of Prasat Phimai – Arts in Southeast Asia](https://seaarts.sac.or.th/artwork/70?lang=en); [The Phimai Sanctuary – Muang Boran Museum](https://www.muangboran.co.th/en/landmark/the-phimai-sanctuary/); [Wikipedia, Nataraja](https://en.wikipedia.org/wiki/Nataraja).
 
@@ -3738,6 +3803,9 @@ The links attached to individual entries provide focused further reading. The so
 - Wikipedia, “Mihintale” — <https://en.wikipedia.org/wiki/Mihintale>
 - “Artistic Connectivity between Amarāvatī and Sri Lanka” — <https://www.wisdomlib.org/history/essay/amaravati-art-study/d/doc1147548.html>
 - Khao Khlang Nai site information sign, Si Thep Historical Park.
+- Si Thep Historical Park, “Paccayakara Circular Inscription : paticcasamuppada” site plaque.
+- [Wikipedia, “Pratītyasamutpāda”](https://en.wikipedia.org/wiki/Prat%C4%ABtyasamutp%C4%81da).
+- [Wikipedia, “Pallava script”](https://en.wikipedia.org/wiki/Pallava_script).
 - Wikipedia, “Himavanta” — <https://en.wikipedia.org/wiki/Himavanta>
 - Fine Arts Department, Thailand, “Garuda” — <https://www.finearts.go.th/main/view/40440>
 - Chiang Mai University, Lanna Traditional House Museum, “Mom” (ตัวมอม) — <https://accl.cmu.ac.th/Knowledge/details/2549>

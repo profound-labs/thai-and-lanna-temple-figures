@@ -12,11 +12,11 @@ MkDocs Material site for the illustrated guide **Thai and Lanna Temple Figures**
 ## Layout
 
 - `docs/index.md` — the entire guide, converted from Typst to Markdown/HTML.
-- `docs/images/` — all photographs used by `docs/index.md` (269 JPEG files at the top level: 78 `-960px.jpg` display images, 75 `-orig.jpg` originals, 97 `-thumb.jpg` gallery thumbnails, plus other Wikimedia-sourced photos).
+- `docs/images/` — all photographs used by `docs/index.md` (275 JPEG files at the top level: 80 `-960px.jpg` display images, 77 `-orig.jpg` originals, 99 `-thumb.jpg` gallery thumbnails, plus other Wikimedia-sourced photos).
 - `docs/images/svg/Thailand_location_map.svg` — Wikimedia Commons location map used by the interactive Places map and the Timeline map.
 - `docs/stylesheets/extra.css` — cover image, numbered figure frames, note/button styling, gallery masonry, Timeline map, interactive Places map, place figure lists, per-place mini maps, dark-mode overrides.
 - `docs/javascripts/extra.js` — note `more...` / `less...` toggles, gallery masonry/toggle, Timeline map toggle/carousel, place figure lists, per-place mini maps, and interactive Places map (zoom, pan, labels, clickable markers).
-- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=19` cache-buster), `attr_list` and `md_in_html`.
+- `mkdocs.yml` — Material theme, custom CSS/JS (`extra.js?v=27` cache-buster), `attr_list` and `md_in_html`.
 - `Makefile` — production build goes to `../thai-and-lanna-temple-figures_gh-pages/`.
 - `incoming/` — local-only staging for unprocessed photos; gitignored and should be emptied after processing. Never commit it.
 
@@ -38,10 +38,10 @@ For local preview, use `poetry run mkdocs serve` (or `.venv/bin/mkdocs serve`). 
 
 Always run `mkdocs build --strict` after changes and confirm:
 
-- 97 numbered figure frames (`.figure`) and captions remain.
-- 205 notes (`class="note"`) and 205 toggles remain.
-- 269 JPEG files at the top of `docs/images/`: 78 `-960px.jpg` display images, 75 `-orig.jpg` originals, and 97 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
-- 36 `.place` blocks and 88 `.place-link` links; every `#place-…` target resolves.
+- 99 numbered figure frames (`.figure`) and captions remain.
+- 209 notes (`class="note"`) and 209 toggles remain.
+- 275 JPEG files at the top of `docs/images/`: 80 `-960px.jpg` display images, 77 `-orig.jpg` originals, and 99 `-thumb.jpg` gallery thumbnails; `docs/images/svg/Thailand_location_map.svg` is copied into the built site.
+- 36 `.place` blocks and 90 `.place-link` links; every `#place-…` target resolves.
 - All `src` / `href` image paths exist in `docs/images/` (the map SVG uses `images/svg/Thailand_location_map.svg`, never `/images/...`).
 - The map remains at the top of `## Places`; it has 4 controls (`zoom-in`, `zoom-out`, `labels`, `reset`), and all 36 `.place` blocks carry `data-province`, `data-lat`, and `data-lon`.
 - Built HTML references the current `javascripts/extra.js?v=…` cache-buster from `mkdocs.yml`.
@@ -105,8 +105,8 @@ Every photo uses this HTML structure (no blank lines inside the frame):
 - Gallery images use dedicated `-thumb.jpg` files (long edge at most 320 px) derived from the figure display image; figure frames keep the full `-960px.jpg` (or original display) image. When replacing a figure photo, regenerate its gallery thumbnail as well and update the gallery `<img>` `src` and natural `width`/`height`.
 - Captions include the full `Figure N.` text; `alt` omits the figure number.
 - Links inside `.figure-caption` must be raw `<a href="...">` HTML. The `.figure` markup does **not** use `markdown="1"`, so Markdown link syntax there will not render.
-- Figure numbering is sequential 1–97 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
-- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–97 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
+- Figure numbering is sequential 1–99 and is referenced throughout the prose (`Figure 20`, `Figures 63–64`, etc.). Do not renumber without auditing all cross-references.
+- Figure 1 is the annotated shrine illustration; Figures 2–6 are the example shrines; Figures 7–99 belong to entries across the shrine, Dhammacakka, and Khmer art sections.
 
 ## Entry structure
 
@@ -142,7 +142,7 @@ Markup for each note:
 ## JavaScript, caching, and browser checks
 
 - `docs/javascripts/extra.js` handles note toggles, gallery masonry/toggle, place figure lists, the Timeline map toggle/carousel, and the interactive Places map (markers, labels, zoom, pan, and controls). Place links and map marker/label links are native HTML anchor jumps; do not add click interception or modal/overlay behavior without an explicit request and real-browser testing.
-- `mkdocs.yml` loads `javascripts/extra.js?v=19` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
+- `mkdocs.yml` loads `javascripts/extra.js?v=27` as a cache-buster. If `extra.js` is edited, bump the `?v=` value and confirm the built HTML references the new URL. The query string is only a cache-buster; MkDocs still serves the real `docs/javascripts/extra.js` file.
 - `mkdocs build --strict` and `node --check` do not prove interactive behavior. This environment had no browser or jsdom; do not report click/drag/pinch/scroll behavior as verified without testing in a real browser. If a user reports stale behavior, inspect the built `<script src>` and browser cache/console before changing logic.
 - After JS changes, also run `node --check docs/javascripts/extra.js`; after CSS/JS changes, re-run the strict build and check that the built HTML has the current `?v=` URL.
 
@@ -216,6 +216,12 @@ Markup for each note:
 - The map wrapper has `overflow: hidden`, `user-select: none`, and `cursor: default` at scale 1 with `grab`/`grabbing` when zoomed; the image has `pointer-events: none` so gestures and wheel events land on the wrapper. Overlay and leader lines use `pointer-events: none`; dots/labels/controls re-enable pointer events. Keep those rules when editing CSS.
 - `setupPlacesMap` attaches listeners once per map via `map.dataset.mapBound`; `document$.subscribe` re-runs setup after Material instant navigation, `image.load` triggers initial render, and the shared resize handler re-renders maps after viewport changes. Preserve the `document$` pattern.
 - After any `extra.js` edit, bump `javascripts/extra.js?v=N` in `mkdocs.yml` and verify the built HTML points at the new version. `extra.css` is not cache-busted by a query string; hard-refresh/re-test in a browser when checking CSS changes.
+
+## Session notes (2027-01-01, Paccayakara inscription)
+
+- Processed 2 `incoming/` photographs of the Paccayakara circular inscription and its site plaque at Si Thep Historical Park into paired `-orig.jpg`/`-960px.jpg` files with `-thumb.jpg` gallery thumbnails; both inputs needed EXIF orientation normalization (orientations 3 and 6), and the originals were kept byte-for-byte. Emptied `incoming/`.
+- Added a new entry “Paccayakara circular inscription (Dhammacakka with paṭiccasamuppāda)” after “Dhammacakka wheel” in `## Dhammacakka, pillars and sacred markers`, using `paccayakara-circular-inscription-at-si-thep-historical-park` (Figure 90) and `paccayakara-circular-inscription-plaque-at-si-thep-historical-park` (Figure 91), both at `#place-si-thep-historical-park`. Notes record the Pallava-script Pali inscription, its 6th–7th century CE (11th–12th Buddhist century) context, the plaque’s uncertain function, and both fragment texts and translations: Side 1 `....mam yamam paticcasamuppadam anulomapatilomam(ma)...` and Side 2 `....(v)anti evam etassa kevalassa dukkhakkhandhas(sa)....`.
+- Renumbered old Figures 90–97 to 92–99 across captions, ids, gallery items/descriptions, prose cross-references, appendix links, and Timeline `extra.js` links; added plaque and general sources. Totals: 99 figures, 209 notes/toggles, 36 places, 90 `.place-link` links, 99 gallery items, 275 top-level JPEGs (80 `-960px`, 77 `-orig`, 99 `-thumb`). `extra.js` cache-buster bumped to `?v=27`; `node --check docs/javascripts/extra.js` and `mkdocs build --strict` pass. Interactive browser behavior was not re-tested here.
 
 ## Session notes (2027-01-01)
 
