@@ -132,7 +132,7 @@ function setupTimelineMap(root) {
         z: [[103, 17, 70, 50, "#8a7a55"], [100, 13.5, 45, 75, "#c77d2e"]],
         c: "Local spirit and ancestor beliefs meet Indian traders and monks from eastern and southern India, bringing early Buddhist and Brahmanical ideas.",
         b: [
-          'Ancestor and nature spirits, later woven into Buddhism; sacred-tree and Vanaspati images are documented in Figures <a href="#figure-85">85</a> and <a href="#figure-90">90</a>',
+          'Ancestor and nature spirits, later woven into Buddhism; sacred-tree and Vanaspati images are documented in Figures <a href="#figure-85">85</a> and <a href="#figure-92">92</a>',
           "Indian traders and monks from the Andhra and Tamil coasts and eastern India bring Brahmanical and Buddhist ideas across the Bay of Bengal",
           "Buddha images in Amaravati (Andhra), Gupta and early Sri Lankan (Anuradhapura) styles, some probably imported, have been found in Thailand",
           "The story of Ashoka’s missionaries to Suvarnabhumi is tradition, not proven history"
@@ -146,7 +146,7 @@ function setupTimelineMap(root) {
         z: [[100.5, 14.6, 70, 80, "#d69a00"], [102.9, 16.2, 70, 45, "#d69a00"]],
         c: "Mon-speaking towns spread Theravada, with Hindu rites present; their art blends Indian Gupta and post-Gupta (Amaravati, Sarnath) and Sri Lankan models with local Mon skill.",
         b: [
-          'Stone wheels of the Law, large stupas and sacred boundary stones (sema), as at Phu Phrabat; documented examples include the Dhammacakka at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a> and the Dvaravati sculptures at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> (Figures <a href="#figure-88">88</a>, <a href="#figure-89">89</a> and <a href="#figure-90">90</a>)',
+          'Stone wheels of the Law, large stupas and sacred boundary stones (sema), as at Phu Phrabat; documented examples include the Dhammacakka at <a class="place-link" href="#place-wat-thammachak-semaram">Wat Thammachak Semaram</a> (Figures <a href="#figure-88">88</a> and <a href="#figure-89">89</a>), the Paccayakara circular inscription at <a class="place-link" href="#place-si-thep-historical-park">Si Thep Historical Park</a> (Figures <a href="#figure-90">90</a> and <a href="#figure-91">91</a>) and the Dvaravati sculptures at <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> (Figure <a href="#figure-92">92</a>)',
           'Dvaravati Buddha images combine late Gupta and post-Gupta Indian models (Amaravati/Andhra and Sarnath) with Sri Lankan (Anuradhapura) and local Mon features; later Pala influence appears',
           '<a class="place-link" href="#place-si-thep-historical-park">Si Thep</a> shows religious diversity, not Buddhism alone; its Khao Khlang Nai stucco bearers are traced mainly to South Indian art, with related Sri Lankan (<a href="https://en.wikipedia.org/wiki/Mihintale">Mihintale</a>) parallels (Figures <a href="#figure-65">65</a> and <a href="#figure-66">66</a>)',
           'Haripunchai at Lamphun continues Mon Buddhist traditions and later absorbs Sri Lankan and Pala (via Pagan) art, as at <a class="place-link" href="#place-wat-phra-that-haripunchai-woramahawihan">Wat Phra That Haripunchai Woramahawihan</a> (Figures <a href="#figure-3">3</a> and <a href="#figure-4">4</a>)',
@@ -176,7 +176,7 @@ function setupTimelineMap(root) {
         c: "Angkor’s power brings Hindu (Shaiva, Vaishnava) and Mahayana Buddhist traditions of Indian origin; Lopburi blends Khmer and local styles, while Haripunchai (Lamphun) stays a Mon Buddhist centre.",
         b: [
           'Stone temples: <a class="place-link" href="#place-phimai-historical-park">Phimai Historical Park</a> was a Mahayana Buddhist foundation with Hindu imagery (Krishna, Shiva Nataraja); Phanom Rung (Shaiva), both drawing on Indian Puranic and epic sources in Khmer style',
-          'At Phimai the Prang Prathan, Bayon-style Nāga-protected Buddha and five Buddhist/Hindu lintels are documented in Figures <a href="#figure-7">7</a>, <a href="#figure-91">91</a>, <a href="#figure-92">92</a>, <a href="#figure-93">93</a>, <a href="#figure-94">94</a>, <a href="#figure-95">95</a> and <a href="#figure-96">96</a>',
+          'At Phimai the Prang Prathan, Bayon-style Nāga-protected Buddha and five Buddhist/Hindu lintels are documented in Figures <a href="#figure-7">7</a>, <a href="#figure-93">93</a>, <a href="#figure-94">94</a>, <a href="#figure-95">95</a>, <a href="#figure-96">96</a>, <a href="#figure-97">97</a> and <a href="#figure-98">98</a>',
           "Lopburi style and prang towers show Khmer forms adapted locally; Theravada persists",
           'Haripunchai at Lamphun stays a Mon Buddhist centre; its art shows Dvaravati roots with Sri Lankan and Pala (via Pagan) and Khmer influences (<a class="place-link" href="#place-wat-phra-that-haripunchai-woramahawihan">Wat Phra That Haripunchai Woramahawihan</a>, Figures <a href="#figure-3">3</a> and <a href="#figure-4">4</a>)',
           'Lan Na’s founder Mangrai took Haripunchai in 1292'
